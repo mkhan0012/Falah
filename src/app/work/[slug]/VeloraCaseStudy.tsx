@@ -81,7 +81,7 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
 
         <div className="fade-up max-w-5xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <span>CONCEPT PROJECT · REAL ESTATE</span>
+            <span>CONCEPT PROJECT — SELF-INITIATED DESIGN EXPLORATION · REAL ESTATE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
@@ -93,18 +93,18 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
         </div>
 
         {/* Project DNA / Quick Specs Bar */}
-        <div className="fade-up grid grid-cols-2 lg:grid-cols-4 gap-4 p-5 sm:p-6 rounded-2xl bg-white border border-mist-blue shadow-xs mb-12">
+        <div className="fade-up grid grid-cols-2 lg:grid-cols-4 gap-4 p-5 sm:p-6 rounded-2xl bg-white border border-mist-blue shadow-xs mb-6">
           <div className="flex flex-col gap-1 border-r border-mist-blue pr-4">
             <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Sector</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Ultra-Luxury Real Estate</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Residential Real Estate (Concept)</span>
           </div>
           <div className="flex flex-col gap-1 lg:border-r border-mist-blue pr-4">
             <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Scope</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Brand Experience · Editorial Web · HNW Funnel</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Concept Brand · Editorial UI · Web Prototype</span>
           </div>
           <div className="flex flex-col gap-1 border-r border-mist-blue pr-4">
-            <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Timeline</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">10 Weeks to Launch</span>
+            <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Format</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Self-Initiated Exploration</span>
           </div>
           <div className="flex flex-col gap-1">
             <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Project Type</span>
@@ -113,6 +113,10 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
               Concept Project
             </span>
           </div>
+        </div>
+
+        <div className="rounded-2xl bg-mist-blue/40 border border-sky-slate/30 p-4 sm:p-5 text-xs sm:text-sm font-sans text-deep-atmosphere mb-12">
+          <strong>Concept Exploration Notice:</strong> Velora is a self-initiated real-estate UI exploration built by Vyoma Media—not a paid commercial development or active residential listing. Any buyer persona, residence tier, and enquiry flow below are illustrative design examples.
         </div>
       </div>
       
@@ -141,11 +145,11 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
                 02 / THE BUSINESS
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold tracking-tight mb-4 text-deep-atmosphere">
-                Masterpieces of luxury living and private residences.
+                Design Concept: Private Residence Presentation.
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              Velora develops ultra-exclusive private residential penthouses and architectural properties. Their clientele comprises high-net-worth individuals who buy into an aspirational lifestyle, not merely square footage.
+              Velora is a self-initiated real-estate UI concept exploring how residential developments can present light, layout, and RERA-aligned project information without cluttered portal templates.
             </p>
           </div>
 

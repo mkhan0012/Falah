@@ -3,6 +3,7 @@
 import { useState, Suspense } from "react";
 import Link from "next/link";
 import { submitContact } from "../actions/submitContact";
+import { trackEvent } from "@/lib/analytics";
 import {
   ArrowRight,
   ArrowLeft,
@@ -131,6 +132,7 @@ function RfpForm() {
       });
 
       if (res.success) {
+        trackEvent("request_proposal", { budget: formData.budget || "unspecified" });
         setIsSuccess(true);
       } else {
         setError(res.error || "Submission failed. Please try again or reach out directly.");
@@ -157,7 +159,7 @@ function RfpForm() {
           Proposal Inquiry Received.
         </h3>
         <p className="text-[#30383D] font-sans text-sm md:text-base leading-relaxed mb-8">
-          Thank you for sharing your project details. A partner at VYOMA Media will review your requirements and prepare a tailored proposal within 24 hours.
+          Thank you for sharing your project details. We will review your requirements and reply within 1–2 business days to confirm scope and schedule a call before preparing your proposal.
         </p>
 
         <div className="p-6 rounded-2xl bg-[#DCE6EB]/40 border border-[#7899B0]/25 text-left mb-8 space-y-3 font-mono text-xs">
@@ -547,7 +549,7 @@ export default function RequestProposalPage() {
           </h1>
 
           <p className="mt-4 text-[#30383D] font-sans text-base md:text-lg max-w-xl leading-relaxed">
-            Tell us about your brand goals, target business outcomes, and timeline. Our team will review your requirements and prepare a clear proposal within 24 hours.
+            Tell us about your brand goals, target business outcomes, and timeline. Our team will review your brief and reply within 1–2 business days with next steps toward a written proposal.
           </p>
         </div>
 

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { CheckCircle2, MessageSquare, Mail, Download, AlertCircle } from "lucide-react";
 import { submitContact } from "@/app/actions/submitContact";
 import { siteConfig } from "@/config/site";
+import { trackEvent } from "@/lib/analytics";
 
 export default function SummitClient() {
   const [name, setName] = useState("");
@@ -43,6 +44,7 @@ export default function SummitClient() {
       if (result.error) {
         setError(result.error);
       } else {
+        trackEvent("summit_audit_request", { source: "summit" });
         setIsSuccess(true);
       }
     } catch {
@@ -66,7 +68,7 @@ export default function SummitClient() {
                 Free online presence audit for Invest Telangana delegates
               </h1>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                Send us your website. In 24 hours we will tell you what is stopping customers from finding and trusting you.
+                Send us your website. Within 1–2 business days we will share practical notes on what is stopping customers from finding and trusting your business online.
               </p>
             </div>
 
@@ -76,7 +78,7 @@ export default function SummitClient() {
                   <CheckCircle2 size={26} />
                 </div>
                 <p className="text-xl sm:text-2xl font-display font-bold text-[#172B3A]">
-                  Thank you. We will message you on WhatsApp within 24 hours.
+                  Thank you. We will message you on WhatsApp within 1–2 business days.
                 </p>
                 <button
                   type="button"

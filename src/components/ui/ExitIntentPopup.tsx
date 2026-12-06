@@ -58,11 +58,11 @@ export default function ExitIntentPopup() {
           </div>
 
           <p className="text-3xl md:text-4xl font-primary font-bold tracking-tight leading-tight">
-            Want to see how your competitors are ranking?
+            Mapping what buyers search in your industry?
           </p>
 
           <p className="text-background/70 font-primary text-base leading-relaxed">
-            Use our free SEO intelligence tool to uncover high-intent search gaps in your industry within 30 seconds.
+            Use our free Keyword &amp; Intent Planner to group commercial, comparison, and question-based search topics for your website.
           </p>
 
           <div className="pt-2">
@@ -71,7 +71,7 @@ export default function ExitIntentPopup() {
               onClick={closePopup}
               className="w-full flex items-center justify-center gap-2 bg-accent text-foreground font-mono font-bold text-xs uppercase tracking-wider py-4 px-6 rounded-full hover:bg-background hover:text-foreground transition-all group"
             >
-              RUN FREE KEYWORD SCAN
+              OPEN KEYWORD PLANNER
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </TransitionLink>
           </div>

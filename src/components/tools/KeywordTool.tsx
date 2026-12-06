@@ -1,192 +1,206 @@
 "use client";
 
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
-import { Search, Loader2, TrendingUp, BarChart3, AlertCircle, CheckCircle2, ArrowRight } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Search, AlertCircle, CheckCircle2, ArrowRight, Copy, Check } from "lucide-react";
 import Link from "next/link";
 import EmptyState from "@/components/ui/EmptyState";
 
-interface KeywordData {
+type IntentStage = "Commercial & Local" | "Comparison & Cost" | "Problem & AI Questions";
+
+interface KeywordIdea {
   keyword: string;
-  volume: string;
-  difficulty: number;
-  cpc: string;
-  intent: "Informational" | "Navigational" | "Commercial" | "Transactional";
+  stage: IntentStage;
+  recommendedPage: string;
 }
 
-const mockGenerateData = (query: string): { main: KeywordData; related: KeywordData[] } | null => {
+const buildKeywordPlan = (query: string, location: string): KeywordIdea[] | null => {
   const clean = query.trim().toLowerCase();
-  if (clean === "noresults" || clean === "empty") {
+  if (!clean || clean === "noresults" || clean === "empty") {
     return null;
   }
 
-  const intents = ["Informational", "Navigational", "Commercial", "Transactional"] as const;
-  
-  const generateRandomStat = () => {
-    const vol = Math.floor(Math.random() * 50000) + 1000;
-    const diff = Math.floor(Math.random() * 100);
-    const cpcVal = (Math.random() * 15).toFixed(2);
-    const intent = intents[Math.floor(Math.random() * intents.length)];
-    
-    return {
-      volume: vol > 10000 ? `${(vol / 1000).toFixed(1)}k` : vol.toString(),
-      difficulty: diff,
-      cpc: `$${cpcVal}`,
-      intent
-    };
-  };
+  const city = location.trim() || "Hyderabad";
 
-  const mainStats = generateRandomStat();
+  return [
+    { keyword: `${clean} in ${city}`, stage: "Commercial & Local", recommendedPage: "Local landing / service page" },
+    { keyword: `best ${clean} company ${city}`, stage: "Commercial & Local", recommendedPage: "Case study & service overview" },
+    { keyword: `${clean} services India`, stage: "Commercial & Local", recommendedPage: "Core offering page" },
+    { keyword: `hire ${clean} agency`, stage: "Commercial & Local", recommendedPage: "Service + contact CTA page" },
 
-  return {
-    main: {
-      keyword: clean,
-      ...mainStats
-    },
-    related: [
-      { keyword: `best ${clean}`, ...generateRandomStat() },
-      { keyword: `${clean} architecture`, ...generateRandomStat() },
-      { keyword: `how to optimize ${clean}`, ...generateRandomStat() },
-      { keyword: `${clean} agency hyderabad`, ...generateRandomStat() },
-      { keyword: `enterprise ${clean}`, ...generateRandomStat() },
-    ]
-  };
+    { keyword: `${clean} cost in ${city}`, stage: "Comparison & Cost", recommendedPage: "Pricing factors & FAQ section" },
+    { keyword: `${clean} vs in-house team`, stage: "Comparison & Cost", recommendedPage: "Comparison guide" },
+    { keyword: `how to choose a ${clean} partner`, stage: "Comparison & Cost", recommendedPage: "Buyer checklist article" },
+    { keyword: `${clean} deliverables and timeline`, stage: "Comparison & Cost", recommendedPage: "Process & scope breakdown" },
+
+    { keyword: `how does ${clean} work`, stage: "Problem & AI Questions", recommendedPage: "Educational guide (FAQ schema)" },
+    { keyword: `common ${clean} mistakes`, stage: "Problem & AI Questions", recommendedPage: "Diagnostic blog article" },
+    { keyword: `what results to expect from ${clean}`, stage: "Problem & AI Questions", recommendedPage: "Honest expectation guide" },
+    { keyword: `${clean} checklist before starting`, stage: "Problem & AI Questions", recommendedPage: "Download / prep checklist" },
+  ];
 };
 
-function KeywordToolInner() {
-  const searchParams = useSearchParams();
-  const initialQuery = searchParams.get("q") || "";
-
-  const [query, setQuery] = useState(initialQuery);
-  const [isSearching, setIsSearching] = useState(false);
+export default function KeywordTool() {
+  const [query, setQuery] = useState("");
+  const [location, setLocation] = useState("Hyderabad");
+  const [activeStage, setActiveStage] = useState<"ALL" | IntentStage>("ALL");
   const [hasSearched, setHasSearched] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [successMsg, setSuccessMsg] = useState<string | null>(null);
-  const [results, setResults] = useState<{ main: KeywordData; related: KeywordData[] } | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [ideas, setIdeas] = useState<KeywordIdea[] | null>(null);
 
-  const executeSearch = (targetQuery: string) => {
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (!q || q.trim().length < 2) return;
+
+    const frameId = window.requestAnimationFrame(() => {
+      setQuery(q);
+      setHasSearched(true);
+      setIdeas(buildKeywordPlan(q, "Hyderabad"));
+    });
+    return () => window.cancelAnimationFrame(frameId);
+  }, []);
+
+  const runPlanner = (targetQuery: string, targetLocation: string) => {
     const trimmed = targetQuery.trim();
     if (!trimmed) {
-      setErrorMsg("Please enter a valid keyword or industry term to analyze.");
-      setSuccessMsg(null);
+      setErrorMsg("Please enter a service, product, or industry keyword to map query ideas.");
       return;
     }
-
     if (trimmed.length < 2) {
-      setErrorMsg("Keyword query must be at least 2 characters long.");
-      setSuccessMsg(null);
+      setErrorMsg("Please enter at least 2 characters.");
       return;
     }
 
     setErrorMsg(null);
-    setIsSearching(true);
     setHasSearched(true);
-    
-    setTimeout(() => {
-      const data = mockGenerateData(trimmed);
-      setResults(data);
-      setIsSearching(false);
-      if (data) {
-        setSuccessMsg(`Intelligence discovered: 6 verified keyword gaps analyzed for "${trimmed}".`);
-      } else {
-        setSuccessMsg(null);
-      }
-    }, 1200);
+    setActiveStage("ALL");
+    setIdeas(buildKeywordPlan(trimmed, targetLocation));
   };
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
-    executeSearch(query);
+    runPlanner(query, location);
   };
 
-  useEffect(() => {
-    if (initialQuery) {
-      const timer = setTimeout(() => {
-        setQuery(initialQuery);
-        executeSearch(initialQuery);
-      }, 0);
-      return () => clearTimeout(timer);
-    }
-  }, [initialQuery]);
+  const filteredIdeas = ideas
+    ? activeStage === "ALL"
+      ? ideas
+      : ideas.filter((item) => item.stage === activeStage)
+    : [];
 
-  const getDifficultyColor = (diff: number) => {
-    if (diff < 35) return "text-emerald-700 bg-emerald-50 border-emerald-200";
-    if (diff < 70) return "text-amber-700 bg-amber-50 border-amber-200";
-    return "text-rose-700 bg-rose-50 border-rose-200";
+  const handleCopyAll = async () => {
+    if (!filteredIdeas.length) return;
+    const text = filteredIdeas
+      .map((item) => `${item.keyword} [${item.stage}] -> ${item.recommendedPage}`)
+      .join("\n");
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard API unavailable in restricted browsers
+    }
+  };
+
+  const getStageColor = (stage: IntentStage) => {
+    if (stage === "Commercial & Local") return "text-emerald-800 bg-emerald-50 border-emerald-200";
+    if (stage === "Comparison & Cost") return "text-sky-slate bg-mist-blue/40 border-sky-slate/30";
+    return "text-amber-800 bg-amber-50 border-amber-200";
   };
 
   return (
     <section className="relative py-24 md:py-32 bg-cloud-white text-deep-atmosphere min-h-screen overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
-        
         {/* Header Section */}
-        <div className="max-w-4xl mx-auto mb-16 md:mb-20 text-center">
+        <div className="max-w-4xl mx-auto mb-14 md:mb-16 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-xs font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            FREE SEO KEYWORD TOOL
+            FREE KEYWORD &amp; INTENT PLANNER
           </div>
-          
+
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 leading-[1.05] uppercase">
-            Discover Keywords That <span className="text-sky-slate">Drive Revenue.</span>
+            Map Buyer Search <span className="text-sky-slate">Intent &amp; Topics.</span>
           </h1>
-          
+
           <p className="text-base sm:text-lg text-graphite/80 max-w-2xl mx-auto leading-relaxed">
-            Stop guessing what your customers are searching for. Use our keyword intelligence tool to uncover high-intent search terms, analyze ranking difficulty, and prepare for AI Answer Engine citations.
+            Enter a service or product category and target city to organize commercial, comparison, and question-based search queries across your website pages.
           </p>
         </div>
 
+        {/* Limitations & Transparency Notice */}
+        <div className="max-w-3xl mx-auto mb-8 rounded-2xl bg-white border border-mist-blue p-4 sm:p-5 text-xs font-sans text-graphite/80 leading-relaxed shadow-xs">
+          <strong className="text-deep-atmosphere">Data Scope Note:</strong> This free planner generates structured query patterns instantaneously without connecting to Google Ads Keyword Planner or a paid clickstream API—so exact monthly search volume, difficulty scores, and CPC bids are intentionally omitted rather than estimated randomly. For verified regional search volumes, combine these queries with Google Keyword Planner or Google Search Console.
+        </div>
+
         {/* Search Input Bar */}
-        <div className="max-w-3xl mx-auto mb-16">
-          <form onSubmit={handleSearch} className="relative flex flex-col sm:flex-row items-center gap-3">
-            <div className="relative w-full">
+        <div className="max-w-3xl mx-auto mb-14">
+          <form onSubmit={handleSearch} className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div className="relative flex-1">
+              <label htmlFor="keyword-seed-input" className="sr-only">
+                Seed keyword or industry
+              </label>
               <Search size={20} className="absolute left-5 top-1/2 -translate-y-1/2 text-graphite/50" />
-              <input 
-                type="text" 
+              <input
+                id="keyword-seed-input"
+                type="text"
                 value={query}
                 onChange={(e) => {
                   setQuery(e.target.value);
                   if (errorMsg) setErrorMsg(null);
                 }}
-                placeholder="Enter a seed keyword (e.g., industrial hydraulics, b2b saas)"
-                className="w-full bg-white border border-mist-blue hover:border-sky-slate/50 focus:border-sky-slate focus:ring-2 focus:ring-sky-slate/20 rounded-full py-4 sm:py-5 pl-14 pr-6 text-base sm:text-lg text-deep-atmosphere placeholder-graphite/40 outline-none transition-all shadow-xs"
+                placeholder="Enter a service or product (e.g., industrial hydraulics, dental clinic)"
+                className="w-full bg-white border border-mist-blue hover:border-sky-slate/50 focus:border-sky-slate focus:ring-2 focus:ring-sky-slate/20 rounded-full py-4 pl-14 pr-6 text-base text-deep-atmosphere placeholder-graphite/40 outline-none transition-all shadow-xs"
               />
             </div>
-            <button 
+
+            <div className="sm:w-44">
+              <label htmlFor="keyword-city-input" className="sr-only">
+                Target city or region
+              </label>
+              <input
+                id="keyword-city-input"
+                type="text"
+                value={location}
+                onChange={(e) => setLocation(e.target.value)}
+                placeholder="City (Hyderabad)"
+                className="w-full bg-white border border-mist-blue hover:border-sky-slate/50 focus:border-sky-slate focus:ring-2 focus:ring-sky-slate/20 rounded-full py-4 px-5 text-base text-deep-atmosphere placeholder-graphite/40 outline-none transition-all shadow-xs"
+              />
+            </div>
+
+            <button
               type="submit"
-              disabled={isSearching}
-              className="w-full sm:w-auto shrink-0 bg-deep-atmosphere hover:bg-sky-slate text-white font-mono font-bold text-xs uppercase tracking-widest px-8 py-4 sm:py-5 rounded-full transition-all flex items-center justify-center gap-2 shadow-md disabled:opacity-50"
+              className="shrink-0 bg-deep-atmosphere hover:bg-sky-slate text-white font-mono font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-full transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer"
             >
-              {isSearching ? <Loader2 size={18} className="animate-spin" /> : "ANALYZE GAPS ↗"}
+              GENERATE PLAN ↗
             </button>
           </form>
 
-          {/* Inline Error Message */}
           {errorMsg && (
-            <div className="mt-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-mono flex items-center gap-2 animate-in fade-in duration-200">
+            <div className="mt-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-mono flex items-center gap-2">
               <AlertCircle size={16} className="shrink-0" />
               <span>{errorMsg}</span>
             </div>
           )}
 
-          {/* Inline Success Message */}
-          {successMsg && !isSearching && (
-            <div className="mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-mono flex items-center gap-2 animate-in fade-in duration-200">
+          {hasSearched && ideas && (
+            <div className="mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-mono flex items-center gap-2">
               <CheckCircle2 size={16} className="shrink-0" />
-              <span>{successMsg}</span>
+              <span>Generated {ideas.length} buyer-stage query templates for &ldquo;{query.trim()}&rdquo; ({location.trim() || "Hyderabad"}).</span>
             </div>
           )}
 
           {/* Quick Suggestion Pills */}
           <div className="flex flex-wrap items-center justify-center gap-2 mt-6">
-            <span className="text-xs font-mono text-graphite/60">Try:</span>
-            {["industrial hydraulics", "b2b pharma marketing", "next.js web design", "hyderabad seo"].map((chip) => (
+            <span className="text-xs font-mono text-graphite/60">Examples:</span>
+            {["industrial hydraulics", "orthopedic clinic", "next.js web design", "luxury real estate"].map((chip) => (
               <button
                 key={chip}
                 type="button"
                 onClick={() => {
                   setQuery(chip);
-                  executeSearch(chip);
+                  runPlanner(chip, location);
                 }}
-                className="text-xs font-mono px-3.5 py-1.5 rounded-full bg-white hover:bg-deep-atmosphere text-graphite hover:text-white border border-mist-blue shadow-xs transition-colors"
+                className="text-xs font-mono px-3.5 py-1.5 rounded-full bg-white hover:bg-deep-atmosphere text-graphite hover:text-white border border-mist-blue shadow-xs transition-colors cursor-pointer"
               >
                 {chip}
               </button>
@@ -196,153 +210,108 @@ function KeywordToolInner() {
 
         {/* Results Area */}
         {hasSearched && (
-          <div className="max-w-4xl mx-auto animate-in fade-in slide-in-from-bottom-6 duration-500">
-            {isSearching ? (
-              <div className="flex flex-col items-center justify-center py-24 text-graphite/60 space-y-4">
-                <Loader2 size={44} className="animate-spin text-sky-slate" />
-                <p className="font-mono text-xs tracking-widest uppercase">
-                  Checking keyword suggestions and search intent...
-                </p>
-              </div>
-            ) : results ? (
+          <div className="max-w-4xl mx-auto">
+            {ideas ? (
               <div className="space-y-8">
-                
-                {/* Main Seed Overview Bento Card */}
-                <div className="rounded-3xl bg-white border border-mist-blue p-6 sm:p-10 shadow-xs">
-                  <div className="flex items-center justify-between pb-4 mb-6 border-b border-mist-blue">
-                    <span className="text-xs font-mono uppercase tracking-widest text-graphite/60">
-                      CORE SEED OVERVIEW
-                    </span>
-                    <span className="text-sm font-mono font-bold text-sky-slate">
-                      &ldquo;{results.main.keyword}&rdquo;
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                    <div className="p-4 rounded-2xl bg-cloud-white border border-mist-blue">
-                      <div className="flex items-center gap-1.5 text-xs font-mono text-graphite/60 mb-1">
-                        <BarChart3 size={13} /> Vol /mo
-                      </div>
-                      <div className="text-2xl sm:text-3xl font-display font-bold text-deep-atmosphere">
-                        {results.main.volume}
-                      </div>
-                    </div>
-
-                    <div className="p-4 rounded-2xl bg-cloud-white border border-mist-blue">
-                      <div className="flex items-center gap-1.5 text-xs font-mono text-graphite/60 mb-1">
-                        <AlertCircle size={13} /> Difficulty
-                      </div>
-                      <div className={`text-2xl sm:text-3xl font-display font-bold ${getDifficultyColor(results.main.difficulty).split(" ")[0]}`}>
-                        {results.main.difficulty}<span className="text-sm text-graphite/50">/100</span>
-                      </div>
-                    </div>
-
-                    <div className="p-4 rounded-2xl bg-cloud-white border border-mist-blue">
-                      <div className="flex items-center gap-1.5 text-xs font-mono text-graphite/60 mb-1">
-                        <TrendingUp size={13} /> Est. CPC
-                      </div>
-                      <div className="text-2xl sm:text-3xl font-display font-bold text-sky-slate">
-                        {results.main.cpc}
-                      </div>
-                    </div>
-
-                    <div className="p-4 rounded-2xl bg-cloud-white border border-mist-blue">
-                      <div className="text-xs font-mono text-graphite/60 mb-1">
-                        Search Intent
-                      </div>
-                      <span className="inline-block px-2.5 py-1 text-xs font-mono font-semibold rounded-full bg-white border border-mist-blue text-deep-atmosphere">
-                        {results.main.intent}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Related Keywords Card */}
+                {/* Filter & Copy Controls */}
                 <div className="rounded-3xl bg-white border border-mist-blue overflow-hidden shadow-xs">
-                  <div className="p-6 border-b border-mist-blue flex items-center justify-between">
-                    <h3 className="font-display font-bold text-lg text-deep-atmosphere">
-                      High-Intent Ranking Opportunities
-                    </h3>
-                    <span className="text-xs font-mono font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
-                      + GEO OPTIMIZED
-                    </span>
+                  <div className="p-6 border-b border-mist-blue flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                      <h2 className="font-display font-bold text-lg text-deep-atmosphere">
+                        Structured Query Map for &ldquo;{query.trim()}&rdquo;
+                      </h2>
+                      <p className="text-xs font-sans text-graphite/70 mt-0.5">
+                        Grouped by funnel intent and suggested target page type.
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={handleCopyAll}
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-mist-blue bg-cloud-white hover:border-sky-slate text-xs font-mono font-bold text-deep-atmosphere transition-colors cursor-pointer self-start sm:self-auto"
+                    >
+                      {copied ? <Check size={14} className="text-emerald-700" /> : <Copy size={14} />}
+                      <span>{copied ? "COPIED" : "COPY LIST"}</span>
+                    </button>
+                  </div>
+
+                  {/* Stage Filters */}
+                  <div className="px-6 py-4 bg-cloud-white/60 border-b border-mist-blue flex flex-wrap gap-2">
+                    {(["ALL", "Commercial & Local", "Comparison & Cost", "Problem & AI Questions"] as const).map((stage) => (
+                      <button
+                        key={stage}
+                        type="button"
+                        onClick={() => setActiveStage(stage)}
+                        className={`text-xs font-mono px-3.5 py-1.5 rounded-full border transition-colors cursor-pointer ${
+                          activeStage === stage
+                            ? "bg-deep-atmosphere text-white border-deep-atmosphere font-bold"
+                            : "bg-white text-graphite/80 border-mist-blue hover:border-sky-slate"
+                        }`}
+                      >
+                        {stage}
+                      </button>
+                    ))}
                   </div>
 
                   <div className="divide-y divide-mist-blue">
-                    {results.related.map((item, i) => (
+                    {filteredIdeas.map((item, i) => (
                       <div
                         key={i}
-                        className="p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 hover:bg-cloud-white/60 transition-colors"
+                        className="p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 hover:bg-cloud-white/60 transition-colors"
                       >
                         <div className="space-y-1">
                           <div className="text-base font-sans font-semibold text-deep-atmosphere">
                             {item.keyword}
                           </div>
-                          <div className="text-xs font-mono text-graphite/60">
-                            Intent: {item.intent} · Est. CPC: {item.cpc}
+                          <div className="text-xs font-mono text-graphite/70">
+                            Suggested page: {item.recommendedPage}
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-4 self-end sm:self-auto">
-                          <span className="text-xs font-mono text-graphite/60">
-                            {item.volume} vol
-                          </span>
-                          <span className={`px-2.5 py-1 text-xs font-mono font-bold rounded-full border ${getDifficultyColor(item.difficulty)}`}>
-                            KD {item.difficulty}
-                          </span>
-                        </div>
+                        <span className={`px-3 py-1 text-xs font-mono font-semibold rounded-full border shrink-0 ${getStageColor(item.stage)}`}>
+                          {item.stage}
+                        </span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                {/* Free Action Plan Upsell */}
+                {/* Next Step CTA */}
                 <div className="rounded-3xl bg-white border border-mist-blue p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xs">
                   <div className="space-y-2 text-center md:text-left">
-                    <h4 className="text-xl sm:text-2xl font-display font-bold text-deep-atmosphere">
-                      Ready to dominate these keyword territories?
-                    </h4>
+                    <h3 className="text-xl sm:text-2xl font-display font-bold text-deep-atmosphere">
+                      Need real Google Search Console &amp; volume checks for your sector?
+                    </h3>
                     <p className="text-sm text-graphite/80 max-w-xl">
-                      Get a clear audit of your current organic search presence and AI answer citations.
+                      Request an SEO review and we will check live keyword demand, your existing Search Console baseline, and technical index health.
                     </p>
                   </div>
                   <Link
                     href="/contact"
                     className="shrink-0 bg-deep-atmosphere hover:bg-sky-slate text-white font-mono font-bold text-xs uppercase px-7 py-4 rounded-full transition-all flex items-center gap-2 shadow-md tracking-wider"
                   >
-                    REQUEST AUDIT <ArrowRight size={14} />
+                    REQUEST SEO REVIEW <ArrowRight size={14} />
                   </Link>
                 </div>
-
               </div>
             ) : (
-              /* Empty State Component Integration */
               <EmptyState
-                title={`No keyword data for "${query}"`}
-                description="We couldn't locate search volume data for this term. Try checking for typos or test one of our recommended high-intent category seeds."
+                title={`No plan generated for "${query}"`}
+                description="Enter a real product or service term (or choose an example below) to generate a grouped query structure."
                 onReset={() => {
                   setQuery("");
                   setHasSearched(false);
-                  setResults(null);
+                  setIdeas(null);
                 }}
                 onSelectSuggestion={(sug) => {
                   setQuery(sug);
-                  executeSearch(sug);
+                  runPlanner(sug, location);
                 }}
               />
             )}
           </div>
         )}
-
       </div>
     </section>
-  );
-}
-
-export default function KeywordTool() {
-  return (
-    <Suspense fallback={<div className="min-h-screen bg-cloud-white flex items-center justify-center text-xs font-mono text-graphite/60">Loading Search Intelligence Engine...</div>}>
-      <KeywordToolInner />
-    </Suspense>
   );
 }

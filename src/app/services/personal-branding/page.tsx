@@ -65,34 +65,34 @@ const process = [
     desc: "We distribute across the specific channels that actually reach your target decision-makers.",
   },
   {
-    title: "AMPLIFY",
-    desc: "Your authority compounds over time, making every commercial negotiation smoother and faster.",
+    title: "REVIEW & PUBLISH",
+    desc: "Every draft goes through your approval before publishing on LinkedIn, your personal website, or industry publications.",
   },
 ];
 
 const measure = [
-  "High-intent incoming consultation and partnership enquiries",
-  "Executive profile engagement and industry peer citations",
-  "Speaking invitations, media commentary quotes, and direct inbound dealflow",
-  "Shortened enterprise procurement cycles",
+  "Consistent monthly output (drafted vs. published posts and articles)",
+  "LinkedIn profile views and inbound messages from relevant industry buyers",
+  "Speaking, podcast, or partnership invitations tied to published pieces",
+  "Direct feedback from prospects referencing your writing on intro calls",
 ];
 
 const faqs = [
   {
+    q: "What concrete deliverables do I see each month?",
+    a: "We start with a LinkedIn/bio overhaul, a sample 4-week content calendar, and post formats (short operator breakdowns, project Q&As, and 1 long-form article draft). All copy comes to you for factual review before posting.",
+  },
+  {
     q: "How much time is required from the founder or specialist?",
-    a: "Typically 60 to 90 minutes of interview time per month. Our team handles the extraction, structuring, drafting, and distribution.",
+    a: "Typically 60 to 90 minutes of recorded interview time per month. We turn your real client stories and technical perspective into structured drafts.",
   },
   {
-    q: "Will the writing actually sound like me?",
-    a: "Yes. We transcribe and analyze your natural cadence, vocabulary, and core beliefs to ensure every piece sounds genuinely authentic.",
+    q: "Does personal branding guarantee faster sales cycles?",
+    a: "No marketing service can guarantee shorter sales cycles on its own. Clear, authentic writing helps buyers verify your expertise before a call, which often makes early conversations more productive.",
   },
   {
-    q: "Does personal branding directly impact business revenue?",
-    a: "People buy from people they trust. An authoritative founder or specialist voice significantly shortens decision cycles and builds immediate goodwill.",
-  },
-  {
-    q: "What sectors do you work with for personal branding?",
-    a: "Clinic founders, real estate developers, industrial enterprise leaders, political candidates, and technical founders in Hyderabad and nationwide.",
+    q: "What is not included?",
+    a: "We do not use automated engagement pods, fake followers, or unapproved AI posts published straight to your profile without human review.",
   },
 ];
 

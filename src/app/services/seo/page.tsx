@@ -6,97 +6,97 @@ import ServiceSelector from "@/components/sections/ServiceSelector";
 export const metadata: Metadata = {
   title: "Organic Search & Technical SEO | VYOMA Media",
   description:
-    "Earning top positions on Google and generative AI engine citations without paying per click. Technical SEO and content clusters that compound in Hyderabad.",
+    "Technical SEO, monthly crawl and indexation fixes, keyword mapping, local SEO, and clear Search Console reporting in Hyderabad—without ranking guarantees.",
   alternates: {
     canonical: "https://vyomamedia.co.in/services/seo",
   },
 };
 
 const situations = [
-  "Are tired of rented traffic disappearing the moment ad spend pauses",
-  "Rank poorly for high-intent commercial keywords your buyers actually search for",
-  "Have a website that search engine crawlers struggle to index or parse correctly",
-  "Are invisible to modern AI search summaries (ChatGPT, Google AI Overviews, Perplexity)",
-  "Need regional dominance across clinics, developments, or industrial manufacturing zones",
+  "Have stagnant organic traffic despite publishing website pages",
+  "Don't rank clearly for the services or products buyers actually search for",
+  "Have technical crawl errors, broken redirects, or duplicate metadata",
+  "Need clearer structured content for traditional search and AI summaries",
+  "Operate clinics, real estate projects, or B2B manufacturing needing local/product search",
 ];
 
 const whatWeDo = [
   {
-    title: "ORGANIC SEARCH",
-    desc: "Earning top positions on Google without paying per click, by covering your subject thoroughly and credibly, in English, Telugu, Hindi, and Urdu.",
+    title: "MONTHLY TECHNICAL SEO",
+    desc: "Crawl and indexation audits, Core Web Vitals checks (LCP, INP, CLS), broken links, canonical tags, and sitemap upkeep.",
   },
   {
-    title: "TECHNICAL SEO",
-    desc: "The behind-the-scenes setup (site structure, schema markup, redirects, sitemaps) that lets search engines and AI tools read and understand you properly.",
+    title: "KEYWORD MAPPING & ON-PAGE WORK",
+    desc: "Matching service pages to buyer search intent with clear titles, headings, internal links, and updated copy.",
   },
   {
-    title: "LOCAL SEO",
-    desc: "Google Business Profile, localized schema, and location pages so nearby customers find clinics, builders, and neighbourhood enterprises.",
+    title: "STRUCTURED DATA & LOCAL SEO",
+    desc: "JSON-LD schema where relevant (Organization, Service, LocalBusiness, FAQ) plus Google Business Profile optimization.",
   },
   {
-    title: "CONTENT STRATEGY",
-    desc: "Every page and article mapped to a stage of the buying journey: awareness, consideration, or commercial decision.",
+    title: "CONTENT BRIEFS & LINK EARNING",
+    desc: "Practical editorial briefs reviewed with your team, plus agreed digital PR or directory submissions—no paid link schemes.",
   },
 ];
 
 const deliverables = [
-  "Complete Technical Crawl, Core Web Vitals & Indexation Audit",
-  "High-Intent Commercial Keyword & Entity Topic Map",
-  "Rich Schema Markup (Medical, RealEstate, Organization, FAQ)",
-  "Quarterly Content Cluster Strategy & Buyer-Stage Briefs",
-  "Live Visibility Dashboard & Google Search Console Integration",
+  "Monthly Technical Crawl, Indexation & Broken-Link Report",
+  "Commercial Keyword Mapping & Internal Linking Plan",
+  "On-Page Title, Meta, Heading & JSON-LD Schema Updates",
+  "Monthly Content Briefs + Google Business Profile Optimization",
+  "Monthly Search Console & GA4 Report (Branded vs. Non-Branded Clicks)",
 ];
 
 const process = [
   {
-    title: "AUDIT",
-    desc: "We identify crawling bottlenecks, toxic links, slow server response times, and content gaps.",
+    title: "BASELINE AUDIT",
+    desc: "We export Search Console and GA4 baselines, run a full site crawl, and fix immediate indexation blockers.",
   },
   {
-    title: "STRUCTURE",
-    desc: "We build clean URL taxonomies, schema markup, and internal linking structures that search bots prioritize.",
+    title: "PAGE & SCHEMA CLEANUP",
+    desc: "We refine existing service and category pages, canonicals, internal links, and structured data.",
   },
   {
-    title: "AUTHOR",
-    desc: "We write clear, thorough content addressing the exact questions your buyers type into Google.",
+    title: "CONTENT PUBLISHING",
+    desc: "We write clear, human-reviewed guides and service explanations (and regional language variants where needed).",
   },
   {
-    title: "OPTIMIZE",
-    desc: "We tune for Core Web Vitals, speed, and mobile responsiveness to ensure strong technical indexing.",
+    title: "LOCAL & CITATION WORK",
+    desc: "We align business listings, location details, and verifiable facts across your site and public profiles.",
   },
   {
-    title: "GROW",
-    desc: "As topical authority builds, your rankings climb and organic enquiries arrive steadily every month.",
+    title: "MONTHLY REVIEW",
+    desc: "We separate branded vs. non-branded clicks, track impressions and enquiries, and share transparent progress notes.",
   },
 ];
 
 const measure = [
-  "Page 1 keyword rankings in target commercial categories",
-  "Qualified organic inbound enquiries and consultation bookings",
-  "Citation frequency in AI Answer Engines (ChatGPT, Gemini, Perplexity)",
-  "Decreasing blended customer acquisition cost (CAC)",
+  "Search Console clicks & impressions (explicitly separating branded vs. non-branded terms)",
+  "Indexed page health, crawl errors resolved, and Core Web Vitals trends",
+  "Organic enquiry form, phone, and WhatsApp events (verified via GA4)",
+  "Dependencies noted upfront: client sign-off and CMS publishing access required",
 ];
 
 const faqs = [
   {
-    q: "How long does organic SEO take to show results?",
-    a: "SEO builds momentum over time. Early technical and content improvements can show movement within a few months, while ranking in competitive categories usually takes longer, and we set honest timelines before starting.",
+    q: "Do you guarantee number 1 Google rankings or AI citations?",
+    a: "No. Neither Google Search rankings, Map Pack top-3 spots, nor third-party AI citations (ChatGPT, Gemini, Perplexity) can be controlled or guaranteed by any agency. We focus on controllable fundamentals: clean HTML/schema, accurate facts, internal links, and useful pages.",
   },
   {
-    q: "Do you guarantee number 1 rankings?",
-    a: "No honest agency guarantees #1 spots because search algorithms change continuously. What we commit to is thorough technical work, accurate editorial content, and transparent reporting.",
+    q: "What is included vs. excluded in monthly SEO?",
+    a: "Included: technical crawl checks, on-page optimizations, keyword mapping, content briefs/writing, schema updates, Google Business Profile maintenance, and monthly reporting. Excluded: paid Google Ads budgets, third-party link buying, and major web redesigns outside scope.",
+  },
+  {
+    q: "How long does organic SEO take to show traction?",
+    a: "Technical fixes and indexation cleanups can take weeks to re-crawl; meaningful non-branded traffic movement typically takes 3 to 6+ months depending on competition, domain history, and publishing cadence.",
   },
   {
     q: "Do you support regional Indian languages?",
-    a: "Yes. In Hyderabad and across India, we optimize search presence in Telugu, Hindi, and Urdu where your audience searches in those languages.",
-  },
-  {
-    q: "What is AI Engine / GEO Optimization?",
-    a: "More people now get answers from AI tools and search summaries. Those tools draw on clear, credible, well-structured sources. We build content and site structure so you are easy to find and easy to cite.",
+    a: "Yes. Where your buyers search in Telugu, Hindi, or Urdu, we prepare localized landing pages and FAQ sections reviewed with native speakers.",
   },
 ];
 
-const flowNodes = ["DEMAND AUDIT", "TECH FOUNDATION", "CONTENT CLUSTERS", "OWNED REVENUE"];
+const flowNodes = ["BASELINE AUDIT", "TECH FIXES", "CONTENT & LOCAL", "MONTHLY REPORT"];
 
 export default function SeoServicePage() {
   return (
@@ -119,7 +119,7 @@ export default function SeoServicePage() {
               Organic Search & Technical SEO<span className="text-[#3B5B72]">.</span>
             </h1>
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed max-w-3xl mb-10">
-              Earning top positions on Google and AI engine citations without paying per click. Technical SEO and content clusters that compound into lasting commercial visibility.
+              Practical technical SEO, structured content updates, and Search Console reporting focused on non-branded demand and real buyer enquiries.
             </p>
             <Link
               href="/contact"

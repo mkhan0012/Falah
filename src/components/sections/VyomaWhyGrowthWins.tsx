@@ -212,7 +212,7 @@ export default function VyomaWhyGrowthWins() {
 
           <div className="mt-8 pt-6 border-t border-[#7899B0]/20 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-xs font-mono text-[#3B5B72] font-semibold">
-              Have a project in mind? Share a few details and we will reply within 24 hours.
+              Have a project in mind? Share a few details and we will reply within 1–2 business days.
             </p>
             <TransitionLink
               href="/request-proposal"

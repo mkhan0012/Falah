@@ -4,99 +4,99 @@ import { ArrowLeft, ArrowUpRight, ArrowRight, CheckCircle2, ChevronRight } from 
 import ServiceSelector from "@/components/sections/ServiceSelector";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Strategy & Organic Growth Studio | VYOMA Media",
+  title: "Digital Marketing Strategy & Attribution | VYOMA Media",
   description:
-    "Growth you own, not growth you rent. Brand positioning, Next.js websites, and organic search work built for long-term business value in Hyderabad.",
+    "Structured search, paid campaign management, GA4 conversion tracking, and transparent reporting in Hyderabad—scoped around clear channels and measurable enquiries.",
   alternates: {
     canonical: "https://vyomamedia.co.in/services/digital-marketing",
   },
 };
 
 const situations = [
-  "Are burning capital on paid ads that stop delivering the moment budget ends",
-  "Lack accurate conversion attribution across customer touchpoints",
-  "Need to expand organic acquisition channels beyond Google blue links into AI citations",
-  "Have fragmented messaging across marketing and sales teams",
-  "Need to turn digital presence into enduring commercial value",
+  "Are running ads or SEO without knowing which channels generate qualified enquiries",
+  "Lack working GA4, Search Console, or form/WhatsApp conversion event tracking",
+  "Need search and campaign coordination rather than disconnected freelance vendors",
+  "Have unclear messaging across landing pages and sales follow-ups",
+  "Want realistic testing phases instead of vague exponential growth promises",
 ];
 
 const whatWeDo = [
   {
-    title: "DIGITAL STRATEGY",
-    desc: "The specific high-leverage channels that matter for your commercial goals and budget, instead of trying to be everywhere.",
+    title: "CHANNEL & CAMPAIGN SETUP",
+    desc: "Audience, keyword, and placement setup across Google Search and social ad accounts alongside organic SEO priorities.",
   },
   {
-    title: "MARKET RESEARCH",
-    desc: "Real search demand evidence on your audience, competitors, and keyword intent behind every strategic decision.",
+    title: "LANDING PAGE & FUNNEL QA",
+    desc: "Ensuring every campaign lands on a clear, fast page matched to the ad or search query instead of a generic homepage.",
   },
   {
-    title: "ATTRIBUTION MODELING",
-    desc: "Setting up closed-loop tracking so you always see what is working, cut what isn't, and scale what is.",
+    title: "CONVERSION & GA4 TRACKING",
+    desc: "Tracking form submissions, proposal requests, phone clicks, and WhatsApp taps—while clearly noting cross-device attribution limits.",
   },
   {
-    title: "SEARCH ENGINE CITATION",
-    desc: "Content and entity schema structure so you are easily found on Google and reliably cited by generative AI engines.",
+    title: "TESTING & MONTHLY REPORTING",
+    desc: "Phased execution: measurement baseline, creative/keyword testing, landing page learning, and monthly reporting on cost per enquiry.",
   },
 ];
 
 const deliverables = [
-  "Custom Digital Growth Strategy Document",
-  "Multi-Channel Demand Audit & Competitive Gap Analysis",
-  "Qualified Lead Definition & Funnel Conversion Criteria",
-  "Google Analytics 4 & Server-Side Event Attribution Setup",
-  "Quarterly Performance Reviews & Growth Sprints",
+  "Channel Mix Plan & Monthly Testing Roadmap",
+  "Keyword, Audience & Negative-Match Setup (Where Ads Run)",
+  "GA4, Search Console & Enquiry Conversion Event Setup",
+  "Landing Page Copy & Creative Iteration Briefs",
+  "Monthly Report: Spend, Enquiries, Cost per Lead & Next Actions",
 ];
 
 const process = [
   {
-    title: "STUDY",
-    desc: "We study your market, your competitors, and what people actually search for, so we know where demand already exists.",
+    title: "MEASUREMENT",
+    desc: "Audit analytics, fix broken conversion tags, and verify baseline traffic and enquiry counts first.",
   },
   {
-    title: "POSITION",
-    desc: "Then we set your positioning, the one idea that makes you different, and agree on what a qualified lead means.",
+    title: "TESTING",
+    desc: "Launch structured keyword/audience tests and align landing page copy with buyer questions.",
   },
   {
-    title: "BUILD",
-    desc: "We build owned attention: a brand people remember, a site that converts, and rankings that keep working.",
+    title: "LEARNING",
+    desc: "Review early search terms, click-through behaviour, and enquiry quality after 30–60 days.",
   },
   {
-    title: "MEASURE",
-    desc: "We set up tracking so you always see what is working, cut what isn't, and put more into what is.",
+    title: "OPTIMIZATION",
+    desc: "Cut wasted spend or low-converting pages and double down on what actually produces conversations.",
   },
   {
-    title: "SCALE",
-    desc: "Owned visibility grows over time, reducing your dependency on paid customer acquisition.",
+    title: "SCALING",
+    desc: "Expand working channels carefully—always depending on market competition, offer quality, and ad budget.",
   },
 ];
 
 const measure = [
-  "Inbound qualified leads and pipeline contribution",
-  "Cost-per-acquisition reduction as organic traffic scales",
-  "AI engine recommendation share and direct brand search volume",
-  "Multi-touch conversion pathway visibility",
+  "Qualified form, proposal, phone, and WhatsApp enquiries (verified in DebugView)",
+  "Cost per enquiry and wasted spend cut from search term reports",
+  "Branded vs. non-branded organic clicks in Google Search Console",
+  "Note on limits: multi-touch offline closes still require CRM feedback from your sales team",
 ];
 
 const faqs = [
   {
-    q: "Do you run paid advertising campaigns too?",
-    a: "Where they make strategic sense, such as supporting a major launch or a time-sensitive release, yes. But we never make them the primary foundation of your growth.",
+    q: "Do you manage paid advertising budgets directly?",
+    a: "Ad spend is paid directly by you to Google or Meta so you always keep full account ownership. Our fee covers strategy, setup, landing page alignment, tracking, and ongoing optimization.",
   },
   {
-    q: "What is the difference between branding and digital growth?",
-    a: "Branding decides who you are and why buyers should trust you. Digital growth gets that brand in front of the right people at the moment of intent. Each works far better with the other.",
+    q: "Can you guarantee a specific ROI or growth timeline?",
+    a: "No. Results depend on your offer, pricing, market competition, sales follow-up speed, and budget. We work in transparent testing and optimization phases rather than promising fixed outcomes.",
   },
   {
-    q: "How long does organic growth take to show results?",
-    a: "Owned visibility compounds over time. Initial improvements appear within 60 to 90 days, with exponential gains realized over 6 to 12 months.",
+    q: "How is this service different from your standalone SEO work?",
+    a: "Standalone SEO focuses on technical health, content clusters, and organic search. Digital Growth coordinates paid search/social testing, attribution setup, and landing page conversion alongside SEO.",
   },
   {
-    q: "What sectors do you focus on?",
-    a: "Healthcare, real estate, manufacturing, B2B technology, consumer brands, politics, and film across Hyderabad and pan-India.",
+    q: "What do we need to provide to start?",
+    a: "Access to Google Analytics, Search Console, any ad accounts, clarity on your margins/ideal enquiry, and regular feedback on which leads converted into real sales.",
   },
 ];
 
-const flowNodes = ["RESEARCH", "POSITION", "ACQUIRE", "ATTRIBUTE"];
+const flowNodes = ["MEASURE", "TEST", "LEARN", "SCALE"];
 
 export default function DigitalMarketingServicePage() {
   return (
@@ -113,13 +113,13 @@ export default function DigitalMarketingServicePage() {
           {/* Hero */}
           <div className="mb-20 md:mb-24 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-              <span>DISCIPLINE 04 · GROWTH & ATTRIBUTION</span>
+              <span>DISCIPLINE 04 · CHANNELS &amp; ATTRIBUTION</span>
             </div>
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-6 uppercase leading-[1.02]">
               Digital Growth & Attribution<span className="text-[#3B5B72]">.</span>
             </h1>
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed max-w-3xl mb-10">
-              Growth you own, not growth you rent. Clear positioning and steady organic search work designed to build lasting pipeline.
+              Channel planning, landing page testing, and clear GA4 conversion tracking so you know what each rupee and hour actually brings in.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link

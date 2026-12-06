@@ -51,6 +51,8 @@ export default async function InsightDetailPage({ params }: Props) {
           <span>{insight.readingTime}</span>
           <span className="w-1 h-1 bg-mist-blue rounded-full" />
           <span>{insight.date}</span>
+          <span className="w-1 h-1 bg-mist-blue rounded-full" />
+          <span>By {insight.author}</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold tracking-tight mb-10 uppercase text-deep-atmosphere leading-[1.05]">
@@ -78,10 +80,10 @@ export default async function InsightDetailPage({ params }: Props) {
         <div className="mt-20 pt-10 border-t border-mist-blue flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
             <div className="text-xs font-mono font-bold text-sky-slate uppercase tracking-wider mb-1">
-              VYOMA MEDIA PERSPECTIVE
+              AUTHOR · {insight.author.toUpperCase()} ({insight.authorRole})
             </div>
             <p className="text-sm font-sans text-graphite/80">
-              Written by our brand strategy and organic growth engineering team in Hyderabad.
+              Written and reviewed for practical accuracy by {insight.author} at Vyoma Media, Hyderabad.
             </p>
           </div>
 
@@ -89,7 +91,7 @@ export default async function InsightDetailPage({ params }: Props) {
             href="/contact"
             className="inline-flex items-center gap-2 bg-deep-atmosphere text-white font-mono text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-full hover:bg-sky-slate transition-all shadow-md group"
           >
-            <span>ENGINEER YOUR SYSTEM</span>
+            <span>DISCUSS YOUR WEBSITE OR SEO</span>
             <ArrowUpRight size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </Link>
         </div>

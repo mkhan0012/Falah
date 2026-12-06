@@ -13,6 +13,26 @@ export default function CookieConsent() {
     marketing: false,
   });
 
+  const syncConsentMode = (prefs: { necessary: boolean; analytics: boolean; marketing: boolean }) => {
+    if (typeof window === "undefined") return;
+    const win = window as Window & { dataLayer?: unknown[] };
+    win.dataLayer = win.dataLayer || [];
+    const gtag = (...args: unknown[]) => {
+      win.dataLayer?.push(args);
+    };
+    gtag("consent", "update", {
+      analytics_storage: prefs.analytics ? "granted" : "denied",
+      ad_storage: prefs.marketing ? "granted" : "denied",
+      ad_user_data: prefs.marketing ? "granted" : "denied",
+      ad_personalization: prefs.marketing ? "granted" : "denied",
+    });
+    win.dataLayer.push({
+      event: "vyoma_consent_updated",
+      analytics_consent: prefs.analytics,
+      marketing_consent: prefs.marketing,
+    });
+  };
+
   useEffect(() => {
     // Check if consent has already been given
     const consent = localStorage.getItem("vyoma_cookie_consent");
@@ -22,7 +42,9 @@ export default function CookieConsent() {
     } else {
       try {
         const parsed = JSON.parse(consent);
-        setPreferences((prev) => ({ ...prev, ...parsed }));
+        const merged = { necessary: true, analytics: Boolean(parsed.analytics), marketing: Boolean(parsed.marketing) };
+        setPreferences(merged);
+        syncConsentMode(merged);
       } catch {
         // ignore JSON parse error
       }
@@ -43,6 +65,7 @@ export default function CookieConsent() {
     const prefs = { necessary: true, analytics: true, marketing: true };
     localStorage.setItem("vyoma_cookie_consent", JSON.stringify(prefs));
     setPreferences(prefs);
+    syncConsentMode(prefs);
     setIsVisible(false);
   };
 
@@ -50,11 +73,13 @@ export default function CookieConsent() {
     const prefs = { necessary: true, analytics: false, marketing: false };
     localStorage.setItem("vyoma_cookie_consent", JSON.stringify(prefs));
     setPreferences(prefs);
+    syncConsentMode(prefs);
     setIsVisible(false);
   };
 
   const handleSavePreferences = () => {
     localStorage.setItem("vyoma_cookie_consent", JSON.stringify(preferences));
+    syncConsentMode(preferences);
     setIsVisible(false);
   };
 

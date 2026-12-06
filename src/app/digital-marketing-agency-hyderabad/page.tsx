@@ -198,29 +198,29 @@ export default function DigitalMarketingAgencyHyderabad() {
                 href="/keyword-tool"
                 className="inline-flex items-center gap-2 bg-white border border-[#7899B0]/30 text-[#172B3A] px-7 py-4 rounded-full font-mono text-xs md:text-sm font-bold hover:border-[#172B3A] transition-all uppercase shadow-xs group tracking-wider"
               >
-                <span>EXPLORE KEYWORD TOOL</span>
+                <span>OPEN KEYWORD PLANNER</span>
                 <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform text-[#3B5B72]" />
               </Link>
             </div>
           </div>
 
-          {/* Quick Metrics Bar */}
+          {/* Quick Scope Bar */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs mb-20">
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">0 ₹</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Rented Cost-Per-Click</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">SEO + ADS</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Aligned Channel Testing</div>
             </div>
             <div className="p-4 md:border-r border-[#7899B0]/15">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">PAGE 1</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Commercial Google Inbound</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">GA4 + GSC</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Verified Conversion Events</div>
             </div>
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">GEO + AI</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Perplexity & SGE Citations</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">HYDERABAD</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Remote &amp; By-Appointment</div>
             </div>
             <div className="p-4">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">100%</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Owned Growth Assets</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">OWNED</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Client Ad Accounts &amp; Assets</div>
             </div>
           </div>
 
@@ -315,7 +315,7 @@ export default function DigitalMarketingAgencyHyderabad() {
                 </div>
                 <div className="pt-6 border-t border-white/10 mt-6">
                   <span className="text-xs font-mono text-[#93B2C8] uppercase tracking-wider block">
-                    FULL OWNERSHIP: Everything we build belongs 100% to your company.
+                    CONTRACTED OWNERSHIP: Final client deliverables transfer on completion per your SOW.
                   </span>
                 </div>
               </div>

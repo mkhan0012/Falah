@@ -12,8 +12,9 @@ type Insight = {
   title: string; 
   category: string; 
   date: string; 
+  author?: string;
   heroImage?: string; 
-  readTime?: string;
+  readingTime?: string;
   excerpt?: string;
 };
 
@@ -21,7 +22,7 @@ export default function InsightsList({ insights }: { insights: Insight[] }) {
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState("ALL");
 
-  const categories = ["ALL", "BRANDING", "WEBSITES", "SEO", "DIGITAL MARKETING", "SOCIAL MEDIA", "INDUSTRIES"];
+  const categories = ["ALL", "STRATEGY", "DESIGN", "SEO", "PERSONAL BRANDING"];
 
   const filteredInsights = insights.filter(insight => {
     const matchesSearch = insight.title.toLowerCase().includes(search.toLowerCase()) || 
@@ -88,6 +89,12 @@ export default function InsightsList({ insights }: { insights: Insight[] }) {
                   <span className="text-sky-slate font-semibold">{insight.category}</span>
                   <span className="w-1 h-1 bg-mist-blue rounded-full" />
                   <span>{insight.date}</span>
+                  {insight.author && (
+                    <>
+                      <span className="w-1 h-1 bg-mist-blue rounded-full" />
+                      <span>By {insight.author}</span>
+                    </>
+                  )}
                 </div>
                 
                 <h3 className="text-xl sm:text-2xl font-display font-bold text-deep-atmosphere group-hover:text-sky-slate transition-colors leading-snug mb-4">
@@ -96,7 +103,7 @@ export default function InsightsList({ insights }: { insights: Insight[] }) {
               </div>
 
               <div className="pt-4 border-t border-mist-blue flex items-center justify-between text-xs font-mono text-graphite/60 group-hover:text-deep-atmosphere transition-colors">
-                <span>READ PERSPECTIVE</span>
+                <span>READ ARTICLE</span>
                 <ArrowUpRight size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-sky-slate transition-transform" />
               </div>
             </Link>
@@ -110,7 +117,7 @@ export default function InsightsList({ insights }: { insights: Insight[] }) {
             setSearch("");
             setActiveCategory("ALL");
           }}
-          suggestions={["SEO", "Branding", "Websites", "Healthcare"]}
+          suggestions={["SEO", "Strategy", "Design", "Personal Branding"]}
           onSelectSuggestion={(sug) => {
             setSearch(sug);
           }}

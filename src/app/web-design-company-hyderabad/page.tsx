@@ -208,64 +208,64 @@ export default function WebDesignHyderabad() {
                 WEB PLATFORM COMPARISON
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
-                Why Hyderabad Businesses Choose Custom Next.js Over WordPress.
+                Choosing the Right Stack: Custom Next.js vs. WordPress.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                In competitive markets across HITEC City and Gachibowli, slow websites hemorrhage high-value leads. Here is how modern Next.js engineering outperforms legacy template builders.
+                Both platforms can power a fast, secure business website when engineered cleanly. Here is how we help Hyderabad teams choose based on editing workflow, integrations, maintenance capacity, and budget—with engagements available remotely or by appointment in Hyderabad.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="rounded-3xl bg-white border border-[#172B3A] p-8 shadow-md relative overflow-hidden">
                 <div className="absolute top-0 right-0 bg-[#172B3A] text-white text-[10px] font-mono px-4 py-1.5 rounded-bl-xl font-bold uppercase tracking-widest">
-                  VYOMA STANDARD
+                  CUSTOM BUILD
                 </div>
                 <h3 className="text-xl font-display font-bold text-[#172B3A] mb-4">
-                  Custom Next.js Web Systems
+                  When Custom Next.js Fits Best
                 </h3>
                 <ul className="space-y-4 text-sm text-[#30383D]">
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>Fast Edge Delivery:</strong> Hosted on edge servers with automated image optimization and minimal render-blocking scripts.</span>
+                    <span><strong>Tailored UI &amp; Speed Control:</strong> Ideal when you need custom layouts, strict image/font optimization, and edge caching without unnecessary third-party script bloat.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>100% Custom Code:</strong> Written in modular TypeScript and Tailwind CSS, tailored directly to your buyer conversion flow.</span>
+                    <span><strong>100% Custom Code:</strong> Written in modular TypeScript and Tailwind CSS tailored to your buyer conversion flow (typical custom sites start around ₹1.5L+, 4–8 weeks).</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>Native SEO & GEO:</strong> Schema.org entity graphs, automatic XML sitemaps, OpenGraph tags, and semantic HTML built directly into the codebase.</span>
+                    <span><strong>Structured SEO Foundation:</strong> JSON-LD schema, automatic XML sitemaps, OpenGraph tags, and semantic HTML built cleanly into templates.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>Impenetrable Security:</strong> No exposed SQL databases or vulnerable WordPress plugins. Zero maintenance downtime.</span>
+                    <span><strong>Low Attack Surface (With Maintenance):</strong> No exposed CMS login on static routes, though dependencies, hosting configs, and forms still require ongoing security updates.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="rounded-3xl bg-white/70 border border-[#7899B0]/25 p-8 shadow-xs">
+              <div className="rounded-3xl bg-white/80 border border-[#7899B0]/25 p-8 shadow-xs">
                 <div className="text-[10px] font-mono text-[#3B5B72] uppercase font-bold tracking-widest mb-2">
-                  LEGACY APPROACH
+                  EDITORIAL / PLUGIN CMS
                 </div>
-                <h3 className="text-xl font-display font-bold text-[#30383D]/80 mb-4">
-                  Off-The-Shelf WordPress / Elementor
+                <h3 className="text-xl font-display font-bold text-[#172B3A] mb-4">
+                  When WordPress Fits Best (Trade-Offs)
                 </h3>
-                <ul className="space-y-4 text-sm text-[#30383D]/70">
+                <ul className="space-y-4 text-sm text-[#30383D]">
                   <li className="flex items-start gap-3">
-                    <span className="text-red-500 font-bold shrink-0 mt-0.5">✕</span>
-                    <span><strong>4-6 Second Load Latency:</strong> Dragged down by 40+ plugins, uncompressed assets, and heavy database queries that fail Core Web Vitals.</span>
+                    <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0 mt-0.5" />
+                    <span><strong>Fast Publishing Teams:</strong> A well-built WordPress theme on managed hosting performs cleanly when non-technical staff publish daily articles or WooCommerce catalogues.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-red-500 font-bold shrink-0 mt-0.5">✕</span>
-                    <span><strong>Template Clutter:</strong> Looks identical to dozens of other Hyderabad agency sites with no brand differentiation.</span>
+                    <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0 mt-0.5" />
+                    <span><strong>Lower Initial Setup Budget:</strong> Rich plugin ecosystem can reduce custom backend costs when standard blog/store workflows fit out of the box.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-red-500 font-bold shrink-0 mt-0.5">✕</span>
-                    <span><strong>Fragile SEO Plugins:</strong> Inconsistent metadata, broken canonical tags, and crawling traps that hurt rankings during updates.</span>
+                    <CheckCircle2 size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
+                    <span><strong>Watch Plugin Overhead:</strong> Slow WordPress sites are usually caused by piling on dozens of visual page-builder plugins—a disciplined build avoids this.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-red-500 font-bold shrink-0 mt-0.5">✕</span>
-                    <span><strong>Frequent Vulnerabilities:</strong> Constant security breaches, brute-force spam, and unexpected plugin compatibility breakage.</span>
+                    <CheckCircle2 size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
+                    <span><strong>Scheduled Updates Required:</strong> Core, theme, and plugin patches plus automated backups should be maintained monthly to keep sites reliable and secure.</span>
                   </li>
                 </ul>
               </div>
@@ -276,10 +276,10 @@ export default function WebDesignHyderabad() {
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] font-semibold uppercase tracking-wider mb-4">
-                THE ENGINEERING METHOD
+                WEB DEVELOPMENT PROCESS
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
-                How We Build Category-Dominant Web Systems.
+                How We Plan, Build, and Test Websites.
               </h2>
             </div>
 

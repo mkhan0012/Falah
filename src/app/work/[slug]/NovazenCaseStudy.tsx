@@ -83,7 +83,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
 
         <div className="fade-up max-w-5xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <span>CONCEPT PROJECT · PHARMACEUTICAL &amp; HEALTHCARE</span>
+            <span>CONCEPT PROJECT — SELF-INITIATED DESIGN EXPLORATION · HEALTHCARE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
@@ -95,26 +95,30 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
         </div>
 
         {/* Project DNA / Quick Specs Bar */}
-        <div className="fade-up grid grid-cols-2 lg:grid-cols-4 gap-4 p-5 sm:p-6 rounded-2xl bg-white border border-mist-blue shadow-xs mb-12">
+        <div className="fade-up grid grid-cols-2 lg:grid-cols-4 gap-4 p-5 sm:p-6 rounded-2xl bg-white border border-mist-blue shadow-xs mb-6">
           <div className="flex flex-col gap-1 border-r border-mist-blue pr-4">
             <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Sector</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Pharmaceutical & Healthcare</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Pharmaceutical & Healthcare (Concept)</span>
           </div>
           <div className="flex flex-col gap-1 lg:border-r border-mist-blue pr-4">
             <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Scope</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Brand System · Regulatory UI · Web</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Concept Identity · UI · Next.js Prototype</span>
           </div>
           <div className="flex flex-col gap-1 border-r border-mist-blue pr-4">
-            <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Timeline</span>
-            <span className="text-sm font-semibold text-deep-atmosphere font-sans">6 Weeks to Production</span>
+            <span className="text-[10px] font-mono text-graphite/60 uppercase tracking-wider">Format</span>
+            <span className="text-sm font-semibold text-deep-atmosphere font-sans">Self-Initiated Exploration</span>
           </div>
           <div className="flex flex-col gap-1">
             <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Project Type</span>
             <span className="text-sm font-semibold text-deep-atmosphere font-mono flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-sky-slate" />
-              Concept Project
+              Concept Project (Fictional Brief)
             </span>
           </div>
+        </div>
+
+        <div className="rounded-2xl bg-mist-blue/40 border border-sky-slate/30 p-4 sm:p-5 text-xs sm:text-sm font-sans text-deep-atmosphere mb-12">
+          <strong>Concept Exploration Notice:</strong> NovaZen is a self-initiated design exploration created by Vyoma Media. All company background details, product formulations, clinical trial data labels, and regulatory dossier examples shown on this page are fictional placeholders illustrating UI hierarchy — not actual medical claims or commercial pharmaceutical operations.
         </div>
       </div>
       
@@ -243,7 +247,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
           </div>
           <div>
             <p className="text-base sm:text-lg text-graphite/80 font-sans leading-relaxed">
-              We engineered a digital interface that balances strict scientific rigor with modern editorial standards. Next.js server components render clinical documentation in milliseconds, giving healthcare partners immediate confidence.
+              We designed an interface that pairs clean editorial typography with structured data tables so fictional clinical overview layouts read clearly on both desktop and mobile.
             </p>
           </div>
         </div>

@@ -10,8 +10,9 @@ export default function MobileStickyCTA() {
   const pathname = usePathname();
   const [isVisible, setIsVisible] = useState(false);
 
-  // Don't show on contact or RFP pages where they are already in the funnel
-  const isExcludedPage = pathname === "/contact" || pathname === "/request-proposal";
+  // Don't show on contact, proposal, or summit pages where they are already in the funnel
+  const isExcludedPage =
+    pathname === "/contact" || pathname === "/request-proposal" || pathname === "/summit";
 
   useEffect(() => {
     const handleScroll = () => {

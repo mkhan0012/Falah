@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     q: "Will we own the final logo and brand assets?",
-    a: "Completely. Upon final handover, you receive 100% intellectual property ownership and raw vector source files for all brand deliverables.",
+    a: "Yes, for all final project-specific deliverables. Upon final settlement under your Statement of Work, ownership of approved logos, brand guidelines, and final identity files transfers to you (subject to third-party font licences, where applicable).",
   },
   {
     q: "Do you design physical marketing collateral and packaging?",

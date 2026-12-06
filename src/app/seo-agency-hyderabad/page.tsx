@@ -160,7 +160,7 @@ export default function SeoAgencyHyderabad() {
             </h1>
 
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed mb-10 max-w-3xl">
-              Dominate category search across Google and AI Answer Engines. We engineer high-velocity SEO and GEO pipelines that put your brand directly in front of enterprise B2B buyers without recurring ad spend.
+              Technical SEO, local business profile hygiene, and structured pages built around how buyers search in Hyderabad—available remotely or by appointment, with honest monthly Search Console reporting.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -176,43 +176,43 @@ export default function SeoAgencyHyderabad() {
                 href="/keyword-tool"
                 className="inline-flex items-center gap-2 bg-white border border-[#7899B0]/30 text-[#172B3A] px-7 py-4 rounded-full font-mono text-xs md:text-sm font-bold hover:border-[#172B3A] transition-all uppercase shadow-xs group tracking-wider"
               >
-                <span>EXPLORE KEYWORD TOOL</span>
+                <span>OPEN KEYWORD PLANNER</span>
                 <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform text-[#3B5B72]" />
               </Link>
             </div>
           </div>
 
-          {/* Quick Metrics Bar */}
+          {/* SEO Scope Bar */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs mb-20">
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">PAGE 1</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">High-Intent Rankings</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">TECH SEO</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Crawl, Canonicals &amp; CWV</div>
             </div>
             <div className="p-4 md:border-r border-[#7899B0]/15">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">GEO + AI</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Perplexity & SGE Ready</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">GEO READY</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Entity Schema &amp; Clear Facts</div>
             </div>
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">100%</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Owned Organic Traffic</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">LOCAL</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">GBP Profile &amp; Consistency</div>
             </div>
             <div className="p-4">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">0 ₹</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Rented Cost-Per-Click</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">GA4 + GSC</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] tracking-wider mt-1">Monthly Branded vs. Non-Branded</div>
             </div>
           </div>
 
-          {/* The Shift to Generative Engine Optimization (GEO) */}
+          {/* Search & AI Readiness */}
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] uppercase tracking-wider mb-4">
-                THE 2026 SEARCH PARADIGM
+                WHAT WE CAN &amp; CANNOT CONTROL
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
-                Google Rankings + AI Answer Engine Citations.
+                Technical Search + AI Discovery Foundations.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                Modern B2B buyers no longer just click blue links. They ask ChatGPT, Perplexity, and Google AI Overviews: <em>&quot;Who are the top web design companies in Hyderabad?&quot;</em> We optimize your brand to be cited and recommended at every touchpoint.
+                No agency can guarantee a Google ranking, Map Pack slot, or ChatGPT citation—algorithms and local proximity stay outside anyone&apos;s control. What we control is technical clarity, factual accuracy, and helpful pages.
               </p>
             </div>
 
@@ -225,12 +225,12 @@ export default function SeoAgencyHyderabad() {
                   Generative Engine Optimization (GEO)
                 </h3>
                 <p className="text-sm text-[#30383D] leading-relaxed mb-4">
-                  We structure your company data, technical schema, and verifiable facts so LLMs index your business as the definitive answer for your sector.
+                  We organize verified company details, JSON-LD schema, and clear Q&amp;A pages so search crawlers and AI assistants can parse your offering accurately (citations are never guaranteed).
                 </p>
                 <ul className="space-y-2.5 text-xs font-mono text-[#172B3A]">
-                  <li className="flex items-center gap-2">✓ Entity Schema & Knowledge Graph Verification</li>
-                  <li className="flex items-center gap-2">✓ Direct Brand Citations on Perplexity & Gemini</li>
-                  <li className="flex items-center gap-2">✓ Structured Editorial Content</li>
+                  <li className="flex items-center gap-2">✓ Accurate Organization, Service &amp; FAQ Schema</li>
+                  <li className="flex items-center gap-2">✓ Verifiable Product/Service Pages Without Fluff</li>
+                  <li className="flex items-center gap-2">✓ Structured Editorial Content &amp; Regional Copy</li>
                 </ul>
               </div>
 
@@ -242,12 +242,12 @@ export default function SeoAgencyHyderabad() {
                   Local Hyderabad Map Pack SEO
                 </h3>
                 <p className="text-sm text-[#30383D] leading-relaxed mb-4">
-                  Capture high-intent searches from decision-makers searching locally in Hyderabad. We optimize your Google Business profile and localized geo-landing pages.
+                  Map Pack visibility depends on Google&apos;s relevance, user distance, business prominence, and local competition. We optimize every controllable factor accurately.
                 </p>
                 <ul className="space-y-2.5 text-xs font-mono text-[#30383D]">
-                  <li className="flex items-center gap-2">✓ Top-3 Google Local 3-Pack Placement</li>
-                  <li className="flex items-center gap-2">✓ Geo-Targeted Schemas for Hyderabad Corridors</li>
-                  <li className="flex items-center gap-2">✓ Consistent Local Name, Address &amp; Phone Listings</li>
+                  <li className="flex items-center gap-2">✓ Google Business Profile Category &amp; Services Audit</li>
+                  <li className="flex items-center gap-2">✓ Consistent Name, Address &amp; Phone Citations</li>
+                  <li className="flex items-center gap-2">✓ Helpful Service &amp; Area Pages Only Where Relevant</li>
                 </ul>
               </div>
             </div>

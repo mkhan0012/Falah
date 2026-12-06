@@ -221,7 +221,7 @@ export default function VyomaSpeedTelemetry() {
                   Want to see how your current website scores on mobile?
                 </h3>
                 <p className="text-xs font-sans text-[#DCE6EB] mt-0.5">
-                  Send us your link and we will share a straightforward speed and search check within 24 hours.
+                  Send us your URL and we will share a speed and search summary within 1–2 business days.
                 </p>
               </div>
 

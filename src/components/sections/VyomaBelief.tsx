@@ -93,8 +93,8 @@ export default function VyomaBelief() {
                   <div className="bg-[#7899B0] w-[100%] h-full rounded-full" />
                 </div>
                 <div className="flex items-center justify-between text-[11px] font-mono text-[#DCE6EB] pt-1">
-                  <span>Results that stay after you stop paying for ads</span>
-                  <span className="text-[#D3A56C] font-bold">→ 100% Yours</span>
+                  <span>Client deliverables you retain after final settlement</span>
+                  <span className="text-[#D3A56C] font-bold">→ Client-Owned</span>
                 </div>
               </div>
             </div>

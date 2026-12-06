@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { submitContact } from "@/app/actions/submitContact";
+import { trackEvent } from "@/lib/analytics";
 import { Send, CheckCircle2, AlertCircle } from "lucide-react";
 
 const SERVICE_OPTIONS = [
@@ -45,6 +46,7 @@ export default function QuickLeadQuery() {
       });
 
       if (result.success) {
+        trackEvent("quick_lead_query", { service: selectedService });
         setIsSuccess(true);
       } else {
         setErrorMessage(result.error || "Submission failed. Please try again or email us directly.");
@@ -96,7 +98,7 @@ export default function QuickLeadQuery() {
             </span>
           </div>
           <span className="text-[11px] font-mono text-[#7899B0]">
-            RESPONSE WITHIN 24 HOURS
+            REPLY IN 1–2 BUSINESS DAYS
           </span>
         </div>
 

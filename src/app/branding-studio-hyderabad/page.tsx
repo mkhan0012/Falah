@@ -161,7 +161,7 @@ export default function BrandingStudioHyderabad() {
             </h1>
 
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed mb-10 max-w-3xl">
-              We engineer brand identities that command authority. Comprehensive brand strategy, editorial visual systems, and category positioning for ambitious businesses in Hyderabad and beyond.
+              Brand positioning, clear messaging, visual identities, and practical guidelines for businesses in Hyderabad and across India—delivered online or via by-appointment sessions.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

@@ -80,32 +80,32 @@ const process = [
 ];
 
 const measure = [
-  "Google Core Web Vitals (LCP, INP, CLS)",
-  "Inquiry form conversion rate and lead qualification ratio",
-  "Organic crawl rate and AI answer engine indexation",
-  "Zero downtime and lightning-fast global asset delivery",
+  "Core Web Vitals: LCP (loading), INP (responsiveness, replacing FID), and CLS (visual stability)",
+  "Enquiry form submissions, validation errors, and phone/WhatsApp link clicks",
+  "Crawl health, broken links, canonical tags, and sitemap coverage",
+  "Browser, device, and accessibility testing across mobile and desktop widths",
 ];
 
 const faqs = [
   {
-    q: "Can you redesign an existing website without losing search rankings?",
-    a: "Yes. We audit your existing site, preserve all historical search equity and canonical redirects, and build a dramatically faster, higher-converting experience.",
+    q: "Should we choose Next.js or WordPress for our website?",
+    a: "It depends on your editing team, integrations, and budget. A clean WordPress build works well if your team wants a familiar plugin ecosystem or self-managed blog at lower upfront setup cost. Custom Next.js fits teams needing tailored UX, strict asset control, fast static/edge caching, and clean TypeScript codebases without heavy plugin maintenance.",
   },
   {
-    q: "What technology stack do you build on?",
-    a: "We primarily build custom solutions using Next.js, React, and Tailwind CSS for unmatched speed, paired with modern headless CMS systems.",
+    q: "How do you measure speed and Core Web Vitals?",
+    a: "We test both lab performance (Google PageSpeed Insights / Lighthouse with date and mobile device noted) and real-user field telemetry (LCP, INP — Interaction to Next Paint, and CLS). No honest developer can guarantee a fixed score across every network or third-party marketing script, so we optimize images, fonts, and scripts and report actual measurements.",
   },
   {
-    q: "Do you write the website copy?",
-    a: "Yes. Your content answers the questions your audience is already typing into Google. We structure every section around buyer psychology.",
+    q: "Can you show an example of how you build?",
+    a: "On Bharat Hydraulics (bharathydraulics.site), we built a Next.js App Router frontend with Tailwind CSS, structured product/service pages, responsive next/image assets, JSON-LD service schema, and direct WhatsApp + form enquiry routing.",
   },
   {
-    q: "Is technical SEO included?",
-    a: "Every site we build comes with native technical SEO: structured JSON-LD schema, dynamic XML sitemaps, semantic HTML5, and OpenGraph tags.",
+    q: "Can you redesign an existing site without losing search rankings?",
+    a: "Yes. We map existing URLs, configure 301 redirects for any changed slugs, preserve metadata and canonical tags, and verify indexation in Search Console after launch.",
   },
   {
-    q: "Will our internal team be able to update content?",
-    a: "Yes. With our headless CMS implementation, anyone on your team can edit text, publish articles, and update listings without touching code.",
+    q: "What is included vs. scoped separately?",
+    a: "Included: UI design, responsive Next.js build, accessibility/keyboard QA, technical schema, analytics setup, and launch support. Scoped separately: ongoing monthly retainers, third-party hosting/CMS subscriptions, and stock or photography production.",
   },
 ];
 

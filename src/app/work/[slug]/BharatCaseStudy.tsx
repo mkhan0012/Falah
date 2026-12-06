@@ -141,11 +141,11 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
                 02 / THE BUSINESS
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold tracking-tight mb-4 text-deep-atmosphere">
-                Engineering mastery with decades of industrial scale.
+                Precision hydraulic cylinders, power packs &amp; repair services.
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              Bharat Hydraulics manufactures mission-critical industrial cylinders, power packs, and hydraulic machinery. Their physical engineering commands immense authority, but online their scale was invisible.
+              Bharat Hydraulics supplies and services industrial hydraulic cylinders, power packs, and hydraulic machinery with 6+ years of workshop experience. Their technical capability was strong on the shop floor, but hard for online buyers to evaluate.
             </p>
           </div>
 
@@ -434,6 +434,29 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
           )}
 
           <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
+            <div className="w-full rounded-3xl bg-cloud-white border border-mist-blue p-6 sm:p-8 text-left mb-10 grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm font-sans text-graphite/80">
+              <div>
+                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-deep-atmosphere mb-2">
+                  VYOMA MEDIA SCOPE &amp; STACK
+                </h3>
+                <ul className="list-disc pl-5 space-y-1">
+                  <li>Site structure, product/service page layout, and UI design</li>
+                  <li>Frontend build using Next.js, TypeScript, and Tailwind CSS</li>
+                  <li>On-page SEO headings, service schema, and WhatsApp/RFQ forms</li>
+                </ul>
+              </div>
+              <div>
+                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-deep-atmosphere mb-2">
+                  CLIENT INPUTS &amp; REPORTING STATUS
+                </h3>
+                <ul className="list-disc pl-5 space-y-1">
+                  <li>Client provided product catalogue details, workshop capabilities, and business specifics</li>
+                  <li>Manufacturing and workshop operations are performed exclusively by Bharat Hydraulics</li>
+                  <li>Verified traffic/enquiry figures are omitted here until approved Search Console &amp; CRM baselines are published</li>
+                </ul>
+              </div>
+            </div>
+
             {project.clientQuote ? (
               <>
                 <Quote size={24} className="text-sky-slate mb-4" />

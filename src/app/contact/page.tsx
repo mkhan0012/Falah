@@ -5,6 +5,7 @@ import { submitContact } from "../actions/submitContact";
 import { ArrowRight, ArrowDown, Phone, Mail, MessageSquare, MapPin, CheckCircle2, Globe } from "lucide-react";
 import clsx from "clsx";
 import { siteConfig } from "@/config/site";
+import { trackEvent } from "@/lib/analytics";
 
 function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -63,6 +64,7 @@ function ContactForm() {
       setIsSubmitting(false);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } else {
+      trackEvent("generate_lead", { form_name: "contact_brief", services: formData.needs.join(", ") });
       setIsSuccess(true);
       setIsSubmitting(false);
     }
@@ -84,7 +86,7 @@ function ContactForm() {
         </h3>
 
         <p className="text-[#30383D] font-sans text-base sm:text-lg max-w-md mx-auto leading-relaxed">
-          Thank you for reaching out to VYOMA Media. Our senior strategists review all briefs manually. We will respond with an honest initial scoping review within <strong className="text-[#172B3A]">24 hours</strong>.
+          Thank you for reaching out to VYOMA Media. Our team reviews all briefs manually and replies within <strong className="text-[#172B3A]">1–2 business days</strong> with next steps.
         </p>
 
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -358,8 +360,11 @@ export default function ContactPage() {
                     <MapPin size={16} />
                   </div>
                   <div>
-                    <span className="text-[10px] font-mono text-[#3B5B72] uppercase block font-medium">Studio Headquarters</span>
-                    <span className="text-xs font-mono text-[#172B3A] font-semibold">{siteConfig.contact.address}</span>
+                    <span className="text-[10px] font-mono text-[#3B5B72] uppercase block font-medium">Location &amp; Consultations</span>
+                    <span className="text-xs font-mono text-[#172B3A] font-semibold block">
+                      {siteConfig.business.streetAddress || siteConfig.business.areaAddress}
+                    </span>
+                    <span className="text-[11px] font-sans text-[#30383D]">{siteConfig.contact.availability}</span>
                   </div>
                 </div>
 
@@ -369,7 +374,11 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-mono text-[#3B5B72] uppercase block font-medium">Direct Studio Line</span>
-                    <a href={`tel:${siteConfig.contact.phone.replace(/\s+/g, "")}`} className="text-xs font-mono text-[#172B3A] hover:underline font-bold">
+                    <a
+                      href={`tel:${siteConfig.contact.phone.replace(/\s+/g, "")}`}
+                      onClick={() => trackEvent("phone_click", { location: "contact_page" })}
+                      className="text-xs font-mono text-[#172B3A] hover:underline font-bold"
+                    >
                       {siteConfig.contact.phoneDisplay}
                     </a>
                   </div>
@@ -381,7 +390,11 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-mono text-[#3B5B72] uppercase block font-medium">Direct Email</span>
-                    <a href={`mailto:${siteConfig.contact.email}`} className="text-xs font-mono text-[#172B3A] hover:text-[#3B5B72] font-semibold transition-colors">
+                    <a
+                      href={`mailto:${siteConfig.contact.email}`}
+                      onClick={() => trackEvent("email_click", { location: "contact_page" })}
+                      className="text-xs font-mono text-[#172B3A] hover:text-[#3B5B72] font-semibold transition-colors"
+                    >
                       {siteConfig.contact.email}
                     </a>
                   </div>
@@ -399,6 +412,7 @@ export default function ContactPage() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() => trackEvent("whatsapp_click", { location: "contact_page" })}
                       className="text-xs font-mono text-[#172B3A] hover:underline font-bold inline-flex items-center gap-1"
                     >
                       Chat on WhatsApp ↗

@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/"],
+      disallow: ["/api/", "/empty-state"],
     },
     sitemap: "https://vyomamedia.co.in/sitemap.xml",
     host: "https://vyomamedia.co.in",

@@ -4,6 +4,7 @@ import TransitionLink from "@/components/ui/TransitionLink";
 import { VyomaBrandLogo } from "@/components/ui/LogoMark";
 import { ArrowUpRight, MessageSquare, Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -76,6 +77,7 @@ export default function Footer() {
               <li>
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
+                  onClick={() => trackEvent("email_click", { location: "footer" })}
                   className="hover:text-white transition-colors flex items-center gap-2.5 font-medium"
                 >
                   <Mail size={15} className="text-[#93B2C8]" />
@@ -85,6 +87,7 @@ export default function Footer() {
               <li>
                 <a
                   href={`tel:${siteConfig.contact.phone.replace(/\s+/g, "")}`}
+                  onClick={() => trackEvent("phone_click", { location: "footer" })}
                   className="hover:text-white transition-colors flex items-center gap-2.5 font-medium"
                 >
                   <Phone size={15} className="text-[#93B2C8]" />
@@ -98,6 +101,7 @@ export default function Footer() {
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackEvent("whatsapp_click", { location: "footer" })}
                   className="hover:text-[#FEB005] transition-colors flex items-center gap-2.5 font-semibold text-white group"
                 >
                   <MessageSquare size={15} className="text-[#93B2C8] group-hover:text-[#FEB005]" />
@@ -106,7 +110,7 @@ export default function Footer() {
               </li>
               <li className="pt-2 text-xs font-mono text-[#93B2C8]">
                 {siteConfig.contact.workingHours} <br />
-                In-person consultations in Hyderabad or via secure video.
+                {siteConfig.contact.availability}
               </li>
             </ul>
           </div>
@@ -170,7 +174,7 @@ export default function Footer() {
                   href="/keyword-tool"
                   className="text-[#FEB005] hover:text-white transition-colors inline-flex items-center gap-1.5 font-mono text-xs"
                 >
-                  <span>Free SEO Keyword Intelligence</span>
+                  <span>Free Keyword &amp; Intent Planner</span>
                   <span className="text-[9px] font-bold bg-[#7899B0]/20 text-[#FEB005] px-1.5 py-0.5 rounded border border-[#7899B0]/30">
                     FREE
                   </span>

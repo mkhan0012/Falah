@@ -2,8 +2,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free SEO Keyword Research Tool | Vyoma Media",
-  description: "Discover high-intent keywords, analyze search volume, and uncover ranking opportunities with our free SEO keyword research tool in Hyderabad.",
+  title: "Free SEO Keyword & Intent Planner | Vyoma Media",
+  description: "Organize buyer search queries across commercial, comparison, and informational stages with Vyoma Media's free keyword intent planner.",
   alternates: {
     canonical: "https://vyomamedia.co.in/keyword-tool",
   },
