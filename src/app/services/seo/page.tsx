@@ -42,7 +42,7 @@ const whatWeDo = [
 const deliverables = [
   "Complete Technical Crawl, Core Web Vitals & Indexation Audit",
   "High-Intent Commercial Keyword & Entity Topic Map",
-  "Rich Schema Architecture (Medical, RealEstate, Organization, FAQ)",
+  "Rich Schema Markup (Medical, RealEstate, Organization, FAQ)",
   "Quarterly Content Cluster Strategy & Buyer-Stage Briefs",
   "Live Visibility Dashboard & Google Search Console Integration",
 ];
@@ -53,20 +53,20 @@ const process = [
     desc: "We identify crawling bottlenecks, toxic links, slow server response times, and content gaps.",
   },
   {
-    title: "ARCHITECT",
+    title: "STRUCTURE",
     desc: "We build clean URL taxonomies, schema markup, and internal linking structures that search bots prioritize.",
   },
   {
     title: "AUTHOR",
-    desc: "We write authoritative, comprehensive content addressing the exact queries your buyers type into Google.",
+    desc: "We write clear, thorough content addressing the exact questions your buyers type into Google.",
   },
   {
     title: "OPTIMIZE",
-    desc: "We tune for Core Web Vitals, speed, and mobile responsiveness to ensure maximum index priority.",
+    desc: "We tune for Core Web Vitals, speed, and mobile responsiveness to ensure strong technical indexing.",
   },
   {
-    title: "COMPOUND",
-    desc: "As topical authority builds, your rankings climb and organic enquiries arrive automatically every month.",
+    title: "GROW",
+    desc: "As topical authority builds, your rankings climb and organic enquiries arrive steadily every month.",
   },
 ];
 
@@ -80,11 +80,11 @@ const measure = [
 const faqs = [
   {
     q: "How long does organic SEO take to show results?",
-    a: "SEO compounds over time. Early technical and content improvements can show movement within a few months, but ranking in competitive categories usually takes longer, and we'll tell you honestly what to expect before starting.",
+    a: "SEO builds momentum over time. Early technical and content improvements can show movement within a few months, while ranking in competitive categories usually takes longer, and we set honest timelines before starting.",
   },
   {
     q: "Do you guarantee number 1 rankings?",
-    a: "No honest agency guarantees #1 spots because algorithms change continuously. We guarantee rigorous technical execution, high-density editorial content, and a proven compounding methodology.",
+    a: "No honest agency guarantees #1 spots because search algorithms change continuously. What we commit to is thorough technical work, accurate editorial content, and transparent reporting.",
   },
   {
     q: "Do you support regional Indian languages?",
@@ -204,7 +204,7 @@ export default function SeoServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  OUR SEO PROCESS
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (
@@ -283,7 +283,7 @@ export default function SeoServicePage() {
 
                 <div className="p-6 rounded-3xl bg-[#172B3A] text-white border border-[#7899B0]/30 shadow-md">
                   <div className="font-mono text-xs uppercase tracking-widest text-[#D3A56C] font-semibold mb-2">
-                    COMPOUNDING EQUITY
+                    LONG-TERM ASSET VALUE
                   </div>
                   <p className="text-xs text-[#DCE6EB] leading-relaxed mb-4">
                     A page that ranks keeps bringing qualified enquiries month after month, with zero cost per click.

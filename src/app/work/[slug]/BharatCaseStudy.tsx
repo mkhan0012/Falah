@@ -5,8 +5,9 @@ import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowLeft, ArrowRight, ExternalLink, Sparkles, Layers, Search, Cpu } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Layers, Search, Cpu, Quote } from "lucide-react";
 import CaseStudyNav from "@/components/sections/CaseStudyNav";
+import BeforeAfterSlider from "@/components/ui/BeforeAfterSlider";
 import { Project } from "@/data/projects";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -78,8 +79,7 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
 
         <div className="fade-up max-w-5xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <Sparkles size={12} />
-            <span>CASE STUDY // 01 ✦ INDUSTRIAL & HEAVY MANUFACTURING</span>
+            <span>CLIENT CASE STUDY · INDUSTRIAL &amp; MANUFACTURING</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
@@ -107,8 +107,8 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
           <div className="flex flex-col gap-1">
             <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Focus</span>
             <span className="text-sm font-semibold text-deep-atmosphere font-mono flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-sky-slate animate-pulse"></span>
-              Digital System Architecture
+              <span className="w-2 h-2 rounded-full bg-sky-slate"></span>
+              Catalog UX &amp; Lead Capture
             </span>
           </div>
         </div>
@@ -164,18 +164,18 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
             </p>
           </div>
 
-          {/* 04 THE VYOMA ARCHITECTURE */}
+          {/* 04 THE VYOMA APPROACH */}
           <div className="fade-up rounded-3xl bg-white border-2 border-sky-slate/40 p-8 sm:p-10 flex flex-col justify-between shadow-[0_12px_36px_rgba(23,43,58,0.06)]">
             <div>
               <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase block mb-6">
-                04 / THE VYOMA ARCHITECTURE
+                04 / THE VYOMA APPROACH
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold tracking-tight mb-4 text-deep-atmosphere">
                 Organize complexity. Don&apos;t simplify it.
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              Industrial buyers don&apos;t want empty marketing buzzwords; they want specifications, tolerances, and proof. We architected a structured digital system that routes procurement teams straight to technical certainty.
+              Industrial buyers don&apos;t want empty marketing buzzwords; they want specifications, tolerances, and proof. We structured the site so procurement teams can go straight to technical specs.
             </p>
           </div>
 
@@ -187,13 +187,13 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
         <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px]">
           <div className="max-w-3xl mx-auto text-center mb-16 fade-up">
             <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-3 block">
-              05 / THE ARCHITECTURE
+              05 / SITE STRUCTURE
             </span>
             <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
-              Information Architecture as Growth Strategy.
+              Clear Navigation as a Sales Tool.
             </h2>
             <p className="text-sm sm:text-base text-graphite/80 mt-4 font-sans">
-              Organizing 40+ specialized capabilities into high-intent programmatic conversion silos.
+              Organizing 40+ product capabilities into clear search-indexed category pages.
             </p>
           </div>
 
@@ -202,7 +202,7 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
             <div className="flex justify-center mb-8">
               <div className="node px-6 sm:px-8 py-3.5 rounded-full bg-white border border-sky-slate/50 text-center shadow-xs">
                 <span className="text-xs font-mono font-bold text-deep-atmosphere uppercase tracking-widest">
-                  CORE ENTERPRISE // BHARAT HYDRAULICS
+                  BHARAT HYDRAULICS · WEBSITE STRUCTURE
                 </span>
               </div>
             </div>
@@ -252,12 +252,12 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
               06 / EXPLORE THE BUILD
             </span>
             <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
-              Industrial-Grade UI Architecture.
+              Industrial-Grade UI Design.
             </h2>
           </div>
           <div>
             <p className="text-base sm:text-lg text-graphite/80 font-sans leading-relaxed">
-              We engineered a high-contrast architectural interface that echoes the precision and heavy-gauge steel of their factory floor. Monospace indexing, rapid spec sheet previews, and direct WhatsApp RFPs build trust with enterprise engineers.
+              We built a high-contrast interface that reflects the precision of their factory floor. Structured indexing, fast spec sheet previews, and direct WhatsApp RFQs make enquiries straightforward for procurement engineers.
             </p>
           </div>
         </div>
@@ -332,14 +332,14 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
         </div>
       </section>
 
-      {/* 09 SYSTEM ARCHITECTURE & CAPABILITIES DELIVERED */}
+      {/* 09 DELIVERABLES */}
       <div className="container mx-auto px-5 sm:px-6 md:px-12 py-24 md:py-36 max-w-[1360px] relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16 fade-up">
           <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-3 block">
-            09 / SYSTEM DELIVERABLES
+            09 / DELIVERABLES
           </span>
           <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
-            Structured Engineering & Deployed Capabilities.
+            Technical Execution &amp; Deliverables.
           </h2>
         </div>
 
@@ -369,7 +369,7 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
             <div>
               <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">Organic Search Foundation</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Comprehensive programmatic SEO architecture and semantic schema indexing heavy manufacturing solutions for search engines and AI answer engines.
+                Structured SEO and schema markup indexing heavy manufacturing solutions cleanly for Google search and AI tools.
               </p>
             </div>
           </div>
@@ -382,35 +382,90 @@ export default function BharatCaseStudy({ project }: { project: Project }) {
               <span className="text-xs font-mono text-sky-slate uppercase font-semibold">FRONTEND</span>
             </div>
             <div>
-              <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">Conversion Routing Engine</h4>
+              <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">Enquiry &amp; RFQ Routing</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Sub-second response web frontend with seamless WhatsApp integration and tailored RFQ workflows engineered for pan-India procurement teams.
+                Fast Next.js frontend with direct WhatsApp integration and structured RFQ forms built for pan-India procurement teams.
               </p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* 10 LIVE PROJECT & 11 THE TAKEAWAY */}
+      {/* 10 BEFORE & AFTER, RESULTS & CLIENT QUOTE */}
       <section className="bg-white border-t border-mist-blue py-24 md:py-36 px-6 relative z-10">
-        <div className="container mx-auto max-w-4xl text-center fade-up flex flex-col items-center">
-          <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-6 block">
-            10 / THE TAKEAWAY
-          </span>
-          <blockquote className="text-2xl sm:text-4xl lg:text-5xl font-display font-medium leading-[1.2] tracking-tight text-deep-atmosphere mb-12">
-            &quot;A digital presence that accurately reflects the scale, precision, and physical engineering of their industrial operations.&quot;
-          </blockquote>
-          
-          <div className="flex flex-col sm:flex-row items-center gap-4 mt-2">
-            <a 
-              href={project.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-deep-atmosphere text-white font-semibold font-mono text-xs hover:bg-sky-slate transition-all uppercase shadow-md tracking-wider group"
-            >
-              <span>Explore Live Project</span>
-              <ExternalLink size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </a>
+        <div className="container mx-auto max-w-5xl space-y-12 fade-up">
+          {project.beforeAfter && (
+            <div className="space-y-4">
+              <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase block text-center">
+                BEFORE &amp; AFTER COMPARISON
+              </span>
+              <BeforeAfterSlider
+                beforeImage={project.beforeAfter.beforeImage}
+                afterImage={project.beforeAfter.afterImage}
+                beforeLabel="BEFORE"
+                afterLabel="AFTER"
+                beforeMetrics={project.beforeAfter.beforeCaption || ""}
+                afterMetrics={project.beforeAfter.afterCaption || ""}
+              />
+            </div>
+          )}
+
+          {project.results && (
+            <div className="rounded-3xl bg-cloud-white border border-mist-blue p-8 sm:p-10 text-center space-y-4">
+              <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase block">
+                MEASURED RESULTS
+              </span>
+              <div className="flex flex-wrap items-center justify-center gap-10 py-2">
+                {project.results.metrics.map((m) => (
+                  <div key={m.label}>
+                    <div className="text-3xl sm:text-5xl font-display font-extrabold text-deep-atmosphere">
+                      {m.value}
+                    </div>
+                    <div className="text-xs font-mono text-sky-slate uppercase mt-1">
+                      {m.label}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="text-xs font-mono text-graphite/70">
+                Source: {project.results.source}, {project.results.dateRange}
+              </p>
+            </div>
+          )}
+
+          <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
+            {project.clientQuote ? (
+              <>
+                <Quote size={24} className="text-sky-slate mb-4" />
+                <blockquote className="text-2xl sm:text-4xl font-display font-medium leading-[1.25] tracking-tight text-deep-atmosphere mb-6">
+                  &ldquo;{project.clientQuote.quote}&rdquo;
+                </blockquote>
+                <p className="text-sm font-mono text-sky-slate font-semibold mb-10">
+                  — {project.clientQuote.author}, {project.clientQuote.role}
+                </p>
+              </>
+            ) : (
+              <>
+                <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-6 block">
+                  10 / THE TAKEAWAY
+                </span>
+                <blockquote className="text-2xl sm:text-4xl lg:text-5xl font-display font-medium leading-[1.2] tracking-tight text-deep-atmosphere mb-12">
+                  &quot;A clear website that accurately reflects the scale and engineering capability of their workshop.&quot;
+                </blockquote>
+              </>
+            )}
+
+            <div className="flex flex-col sm:flex-row items-center gap-4 mt-2">
+              <a
+                href={project.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-deep-atmosphere text-white font-semibold font-mono text-xs hover:bg-sky-slate transition-all uppercase shadow-md tracking-wider group"
+              >
+                <span>Open Live Website</span>
+                <ExternalLink size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
+            </div>
           </div>
         </div>
       </section>

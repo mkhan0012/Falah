@@ -11,25 +11,25 @@ const navCategories = [
   {
     name: "STRATEGY",
     path: "/services",
-    description: "Market research, brand positioning, and demand architecture.",
+    description: "Market research, brand positioning, and finding what your customers search for.",
     items: siteConfig.services.strategy,
   },
   {
     name: "DESIGN",
     path: "/services/branding",
-    description: "Timeless visual identity, art direction, and high-conversion UX.",
+    description: "Clear visual identity, art direction, and straightforward user journeys.",
     items: siteConfig.services.design,
   },
   {
     name: "TECHNOLOGY",
     path: "/services/web-development",
-    description: "Ultra-fast Next.js engineering, headless CMS, and technical SEO.",
+    description: "Fast Next.js websites, flexible CMS, and technical SEO foundations.",
     items: siteConfig.services.technology,
   },
   {
     name: "GROWTH",
     path: "/services/seo",
-    description: "Compounding organic visibility, topical authority, and attribution.",
+    description: "Long-term search visibility, helpful content, and clear enquiry tracking.",
     items: siteConfig.services.growth,
   },
 ];
@@ -68,11 +68,13 @@ export default function Navbar() {
   }, []);
 
   // Gracefully close on route change
-  useEffect(() => {
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setActiveDropdown(null);
     setMobileMenuOpen(false);
-    setHoveredPill((prev) => ({ ...prev, opacity: 0 }));
-  }, [pathname]);
+    setHoveredPill({ left: 0, width: 0, opacity: 0 });
+  }
 
   // Clean timeout cleanup
   useEffect(() => {
@@ -474,7 +476,7 @@ export default function Navbar() {
                     onClick={() => setMobileMenuOpen(false)}
                     className="px-3.5 py-2 rounded-xl bg-white/5 border border-[#7899B0]/20 text-xs font-mono text-[#DCE6EB] hover:text-white flex items-center justify-between"
                   >
-                    <span>SEO &amp; GEO Architecture</span>
+                    <span>SEO &amp; GEO Strategy</span>
                     <ArrowUpRight size={13} className="text-[#93B2C8]" />
                   </TransitionLink>
                   <TransitionLink

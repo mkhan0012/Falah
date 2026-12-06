@@ -1,59 +1,59 @@
 "use client";
 
-import { Home, TrendingUp, Award, Zap, Bot, XCircle, CheckCircle2, ShieldAlert } from "lucide-react";
+import { Home, TrendingUp, Award, Zap, Bot, XCircle, CheckCircle2, Users } from "lucide-react";
 import TransitionLink from "@/components/ui/TransitionLink";
 
 const compoundingPillars = [
   {
     number: "01",
     icon: TrendingUp,
-    title: "Zero Cost-Per-Click Inbound",
+    title: "Enquiries Without Paying Per Click",
     headline: "A page that ranks brings qualified enquiries month after month, with zero cost per click.",
-    detail: "While competitors bid up paid auction costs every quarter, your organic rankings capture high-intent searchers at zero marginal acquisition cost.",
+    detail: "While competitors keep paying more for ads every quarter, your organic rankings bring in buyers looking for what you offer.",
   },
   {
     number: "02",
     icon: Award,
-    title: "Defensible Brand Equity",
+    title: "A Name People Trust",
     headline: "A brand people recognize gets chosen over cheaper competitors, because trust shortens every decision.",
-    detail: "Premium positioning eliminates destructive price wars. When decision makers already respect your name, sales cycles collapse from quarters to weeks.",
+    detail: "Clear positioning keeps you out of price wars. When buyers already trust how you present yourself, deals close faster.",
   },
   {
     number: "03",
     icon: Zap,
-    title: "High-Velocity Digital Foundation",
-    headline: "A fast, well-tracked web experience makes every future initiative work exponentially harder.",
-    detail: "Sub-second load times and rigorous event tracking maximize conversion rates for all incoming traffic, boosting the performance of every digital touchpoint.",
+    title: "A Fast, Trackable Website",
+    headline: "A fast, well-tracked website makes every marketing effort work harder.",
+    detail: "Quick page loads and clean enquiry tracking help more visitors become real leads.",
   },
   {
     number: "04",
     icon: Bot,
-    title: "AI Search & LLM Answer Citation (GEO)",
-    headline: "Search has expanded beyond blue links into AI answers and generative summaries.",
-    detail: "Modern AI platforms synthesize information from authoritative, structured sources. We engineer entity schema and topical maps so you are cited first.",
+    title: "Visibility in AI Search Tools",
+    headline: "Search now includes AI answers alongside standard Google links.",
+    detail: "Tools like ChatGPT, Perplexity, and Google AI Overviews pull from clear, well-structured websites. We organize your site so they can read and cite your business accurately.",
   },
 ];
 
 const comparisonMatrix = [
   {
-    metric: "Customer Acquisition Cost",
-    rented: "Rises every quarter as ad auctions grow more expensive.",
-    owned: "Decays toward zero as organic search authority compounds.",
+    metric: "Cost of Enquiries",
+    rented: "Rises every quarter as ad costs go up.",
+    owned: "Drops over time as organic search rankings grow.",
   },
   {
-    metric: "Traffic Continuity",
-    rented: "Drops to zero the day your paid ad budget runs out.",
-    owned: "Continues generating qualified RFPs 24/7 without recurring spend.",
+    metric: "When Budget Pauses",
+    rented: "Traffic and leads drop to zero the day ads stop.",
+    owned: "Your website and Google rankings keep bringing enquiries.",
   },
   {
-    metric: "Engineering & Speed",
-    rented: "Generic WordPress/Wix templates averaging 4.5s – 6s load latency.",
-    owned: "Custom Next.js App Router engineering with 100/100 Core Web Vitals (<0.4s).",
+    metric: "Website Speed & Build",
+    rented: "Heavy templates that load slowly on mobile networks.",
+    owned: "Clean, custom Next.js code built for fast mobile loading.",
   },
   {
-    metric: "Commercial Valuation",
-    rented: "Creates zero balance-sheet equity. Pure operational expense.",
-    owned: "Builds defensible brand IP, ranked digital real estate, and permanent enterprise value.",
+    metric: "Long-Term Value",
+    rented: "Pure monthly expense with nothing left behind.",
+    owned: "Lasting business value: a stronger brand and search presence you own.",
   },
 ];
 
@@ -64,12 +64,12 @@ export default function VyomaWhyGrowthWins() {
         {/* Section Header */}
         <div className="max-w-3xl space-y-5 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
-            <span>WHY GROWTH YOU OWN WINS</span>
+            <span>WHY THIS APPROACH WORKS</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold tracking-tight text-[#172B3A] leading-tight">
             Rented traffic stops. <br />
-            <span className="text-[#3B5B72]">Owned visibility compounds.</span>
+            <span className="text-[#3B5B72]">Owned visibility keeps working.</span>
           </h2>
 
           {/* Renting vs Buying Home Metaphor Callout */}
@@ -78,12 +78,12 @@ export default function VyomaWhyGrowthWins() {
               <Home size={20} />
             </div>
             <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-              <strong className="text-[#172B3A] font-semibold">Think about renting versus buying a home.</strong> Rent is easy to start and gone every month. Ownership takes more deliberate engineering at the beginning, then builds commercial equity for years.
+              <strong className="text-[#172B3A] font-semibold">Think about renting versus buying a home.</strong> Rent is quick to start, and gone every month. Buying takes deliberate work up front, then builds lasting business value for years.
             </p>
           </div>
         </div>
 
-        {/* 4 Compounding Pillars Bento Grid */}
+        {/* 4 Pillars Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-20">
           {compoundingPillars.map((pillar) => {
             const Icon = pillar.icon;
@@ -116,9 +116,9 @@ export default function VyomaWhyGrowthWins() {
                 </div>
 
                 <div className="pt-6 mt-6 border-t border-[#7899B0]/20 flex items-center justify-between text-xs font-mono text-[#3B5B72]">
-                  <span>COMPOUNDING EQUITY</span>
+                  <span>LASTING BUSINESS VALUE</span>
                   <span className="group-hover:text-[#172B3A] transition-colors font-bold">
-                    0{pillar.number} / 04 →
+                    {pillar.number} / 04
                   </span>
                 </div>
               </div>
@@ -126,22 +126,21 @@ export default function VyomaWhyGrowthWins() {
           })}
         </div>
 
-        {/* High-Contrast Architectural Comparison Table */}
+        {/* Comparison Card */}
         <div className="mb-20 rounded-3xl bg-[#172B3A] text-[#F1F3F1] border border-[#7899B0]/30 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
           <div className="max-w-3xl mb-10 space-y-3">
             <span className="text-[10px] font-mono tracking-widest uppercase text-[#D3A56C] font-bold block">
-              THE COMMERCIAL AUDIT
+              SIDE-BY-SIDE COMPARISON
             </span>
             <h3 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold text-white tracking-tight">
-              Commodity Agency Model vs. The VYOMA Owned System
+              Paid-Ad Dependency vs. Building Your Own Asset
             </h3>
             <p className="text-sm sm:text-base text-[#DCE6EB] leading-relaxed">
-              Why relying on recurring performance ads and template websites creates an escalating cash drain, while owned digital infrastructure compounds value.
+              Why relying only on monthly ad spend and template websites creates an ongoing cash drain, while a strong brand and search presence keep paying off.
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {/* The Rented Model Card */}
             <div className="rounded-2xl bg-white/5 border border-white/10 p-6 sm:p-8 space-y-6">
               <div className="flex items-center gap-2 pb-4 border-b border-white/10">
                 <XCircle size={18} className="text-red-400 shrink-0" />
@@ -161,18 +160,14 @@ export default function VyomaWhyGrowthWins() {
               </ul>
             </div>
 
-            {/* The Owned Model Card */}
             <div className="rounded-2xl bg-gradient-to-b from-[#7899B0]/20 to-[#172B3A] border border-[#7899B0]/40 p-6 sm:p-8 space-y-6 shadow-xl relative">
               <div className="flex items-center justify-between pb-4 border-b border-[#7899B0]/30">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 size={18} className="text-[#D3A56C] shrink-0" />
                   <span className="text-xs font-mono tracking-wider text-[#D3A56C] uppercase font-bold">
-                    VYOMA SYSTEM (OWNED ASSETS)
+                    VYOMA APPROACH (RESULTS THAT STAY)
                   </span>
                 </div>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#D3A56C]/10 text-[#D3A56C] border border-[#D3A56C]/30 font-bold uppercase">
-                  PERMANENT MOAT
-                </span>
               </div>
               <ul className="space-y-4 text-xs sm:text-sm text-white font-sans">
                 {comparisonMatrix.map((item, idx) => (
@@ -188,56 +183,42 @@ export default function VyomaWhyGrowthWins() {
           </div>
         </div>
 
-        {/* High-Status Partnership Criteria ("Who We Are NOT For") */}
+        {/* Who We Work Best With (Task 3: clean, welcoming, zero fake scarcity) */}
         <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 sm:p-12 shadow-sm">
           <div className="max-w-3xl mb-8 space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#DCE6EB]/60 border border-[#7899B0]/30 text-xs font-mono uppercase tracking-wider text-[#172B3A] font-bold">
-              <ShieldAlert size={14} className="text-[#D3A56C]" />
-              <span>ENGAGEMENT STANDARDS</span>
+              <Users size={14} className="text-[#3B5B72]" />
+              <span>OUR PARTNERSHIPS</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-display font-bold text-[#172B3A]">
-              We Are Highly Selective About Who We Partner With.
+              Who we work best with.
             </h3>
             <p className="text-sm sm:text-base text-[#30383D] leading-relaxed">
-              We operate as a high-conviction growth consultancy, taking on a strictly capped number of client transformations per quarter to guarantee direct partner attention and institutional execution.
+              We are a senior-led team that works directly with you. Because the people you meet are the people doing the work, we focus on clients who want steady, long-term results rather than quick vanity numbers.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-            <div className="p-6 rounded-2xl bg-red-50/50 border border-red-200/60 space-y-3">
-              <div className="text-xs font-mono font-bold text-red-700 uppercase tracking-wider flex items-center gap-1.5">
-                <XCircle size={15} />
-                <span>WHO WE ARE NOT FOR</span>
-              </div>
-              <ul className="space-y-2 text-xs sm:text-sm text-[#30383D]/90 list-disc pl-4 leading-relaxed">
-                <li>Companies looking for cheap, quick-turnaround graphic tasks or ad hoc flyer design.</li>
-                <li>Brands that view digital presence as a disposable expense rather than a commercial asset.</li>
-                <li>Vendors seeking superficial social media vanity metrics without revenue attribution.</li>
-              </ul>
+          <div className="p-6 sm:p-8 rounded-2xl bg-[#DCE6EB]/30 border border-[#7899B0]/30 space-y-4">
+            <div className="text-xs font-mono font-bold text-[#172B3A] uppercase tracking-wider flex items-center gap-1.5">
+              <CheckCircle2 size={15} className="text-[#D3A56C]" />
+              <span>Who we work with</span>
             </div>
-
-            <div className="p-6 rounded-2xl bg-[#DCE6EB]/30 border border-[#7899B0]/30 space-y-3">
-              <div className="text-xs font-mono font-bold text-[#172B3A] uppercase tracking-wider flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#D3A56C]" />
-                <span>WHO WE ARE BUILT FOR</span>
-              </div>
-              <ul className="space-y-2 text-xs sm:text-sm text-[#30383D] list-disc pl-4 leading-relaxed">
-                <li>Founders and enterprise executives building enduring category authority.</li>
-                <li>B2B manufacturers, healthcare leaders, and luxury firms requiring precision engineering.</li>
-                <li>Organizations ready to permanently own their search demand and inbound acquisition pathways.</li>
-              </ul>
-            </div>
+            <ul className="space-y-2.5 text-sm sm:text-base text-[#30383D] list-disc pl-5 leading-relaxed">
+              <li>Founders and business owners who want their brand to reflect the real quality of their work.</li>
+              <li>Healthcare clinics, real estate developers, manufacturers, and B2B companies across Hyderabad and India.</li>
+              <li>Teams ready to build a website and Google presence that keep bringing enquiries after ad spend stops.</li>
+            </ul>
           </div>
 
           <div className="mt-8 pt-6 border-t border-[#7899B0]/20 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-xs font-mono text-[#3B5B72] font-semibold">
-              Q4 Intake: Limited to 3 enterprise engagements per cycle.
+              Have a project in mind? Share a few details and we will reply within 24 hours.
             </p>
             <TransitionLink
               href="/request-proposal"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#172B3A] text-white font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#20394c] transition-colors"
             >
-              <span>SUBMIT STRATEGIC RFP ↗</span>
+              <span>REQUEST A PROPOSAL ↗</span>
             </TransitionLink>
           </div>
         </div>

@@ -54,7 +54,7 @@ export function GrowthBentoCard({
       <div className="relative z-10">
         <div className="flex items-center justify-between mb-5">
           <span className="font-mono text-[11px] sm:text-xs tracking-widest text-[#D4FF00] bg-[#D4FF00]/10 border border-[#D4FF00]/20 px-3 py-1 rounded-full uppercase">
-            {`${index} // ${pillarLabel}`}
+            {`${index} · ${pillarLabel}`}
           </span>
           <span className="text-white/40 group-hover:text-[#D4FF00] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform font-mono text-sm">
             ↗

@@ -2,13 +2,13 @@
 
 import { useState } from "react";
 import { submitContact } from "@/app/actions/submitContact";
-import { Send, CheckCircle2, AlertCircle, Sparkles } from "lucide-react";
+import { Send, CheckCircle2, AlertCircle } from "lucide-react";
 
 const SERVICE_OPTIONS = [
   "Brand Identity",
-  "Next.js Web System",
+  "Next.js Website",
   "Organic SEO & GEO",
-  "Full Growth Architecture",
+  "Full Growth Retainer",
 ];
 
 export default function QuickLeadQuery() {
@@ -205,7 +205,7 @@ export default function QuickLeadQuery() {
             className="w-full bg-[#FEB005] hover:bg-[#e09c04] disabled:opacity-60 text-[#02103D] font-mono font-bold text-xs uppercase tracking-wider py-4 rounded-xl transition-all shadow-lg shadow-[#FEB005]/20 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
           >
             {isPending ? (
-              <span>Transmitting Query...</span>
+              <span>Sending Query...</span>
             ) : (
               <>
                 <Send size={14} />

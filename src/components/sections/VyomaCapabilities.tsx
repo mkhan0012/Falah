@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Compass, Palette, Cpu, TrendingUp, Sparkles, ArrowUpRight } from "lucide-react";
+import { Compass, Palette, Cpu, TrendingUp, ArrowUpRight } from "lucide-react";
 import TransitionLink from "@/components/ui/TransitionLink";
 
 const capabilityCategories = [
@@ -22,11 +22,11 @@ const capabilityCategories = [
       },
       {
         title: "DIGITAL STRATEGY",
-        desc: "The specific channels that matter for your commercial goals and budget, instead of trying to be everywhere.",
+        desc: "Choosing the specific channels that bring real enquiries for your budget, instead of trying to be everywhere.",
       },
       {
         title: "MARKET RESEARCH",
-        desc: "Real evidence on your audience, competitors, and search demand behind every decision.",
+        desc: "Finding what your customers search for and seeing how you compare with your competitors before any design starts.",
       },
     ],
   },
@@ -64,7 +64,7 @@ const capabilityCategories = [
     items: [
       {
         title: "FRONTEND DEVELOPMENT",
-        desc: "Clean, responsive Next.js and TypeScript code that loads in under a second on all devices.",
+        desc: "Clean, responsive Next.js and TypeScript code built to load quickly on mobile and desktop.",
       },
       {
         title: "HEADLESS CMS",
@@ -72,18 +72,18 @@ const capabilityCategories = [
       },
       {
         title: "WEB PERFORMANCE",
-        desc: "Sub-second speed engineered to score 100/100 on Google’s Core Web Vitals benchmark.",
+        desc: "Fast loading speed tuned for Google Core Web Vitals and mobile visitors.",
       },
       {
         title: "TECHNICAL SEO",
-        desc: "Structured data schema, clean crawl architecture, and indexing pipelines so search engines and AI engines read you accurately.",
+        desc: "Clean site structure, schema markup, and sitemaps so Google and AI search tools read your pages properly.",
       },
     ],
   },
   {
     id: "growth",
     name: "Growth",
-    badge: "COMPOUNDING EQUITY",
+    badge: "LONG-TERM VISIBILITY",
     icon: TrendingUp,
     link: "/services/seo",
     items: [
@@ -120,17 +120,16 @@ export default function VyomaCapabilities() {
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
-            <Sparkles size={13} className="text-[#D3A56C]" />
             <span>FOUR CORE DISCIPLINES</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold tracking-tight text-[#172B3A] leading-tight">
-            Comprehensive Capabilities. <br />
-            <span className="text-[#3B5B72]">Unified Architecture.</span>
+            What We Do. <br />
+            <span className="text-[#3B5B72]">Built to Work Together.</span>
           </h2>
 
           <p className="text-base sm:text-lg text-[#30383D] leading-relaxed font-sans">
-            Every capability in our studio is designed to connect directly into the others. We build strategy that guides design, design that accelerates code, and code that powers organic visibility.
+            Every part of our work supports the next. Strategy guides the design, design guides the build, and clean code helps your business rank on Google.
           </p>
         </div>
 
@@ -177,7 +176,7 @@ export default function VyomaCapabilities() {
                         {cat.badge}
                       </span>
                       <h3 className="text-2xl sm:text-3xl font-display font-bold text-[#172B3A]">
-                        {cat.name} Architecture
+                        {cat.name} Services
                       </h3>
                     </div>
                   </div>

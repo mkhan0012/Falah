@@ -1,11 +1,11 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Industrial & Manufacturing Growth | VYOMA Media",
   description:
-    "Enterprise procurement teams research for weeks and decide as a committee. We build the credibility, product catalog architecture, and search presence that make you the supplier they shortlist.",
+    "Industrial procurement teams research for weeks and decide as a committee. We build the credibility, organized product catalog, and search presence that make you the supplier they shortlist.",
   alternates: {
     canonical: "https://vyomamedia.co.in/industries/manufacturing",
   },
@@ -24,8 +24,7 @@ export default function ManufacturingIndustryPage() {
 
         <div className="mb-20 md:mb-24">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
-            <span>INDUSTRIAL B2B & COMMITTEE PURCHASING</span>
+            <span>INDUSTRIAL B2B &amp; COMMITTEE PURCHASING</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[1.02]">
@@ -72,7 +71,7 @@ export default function ManufacturingIndustryPage() {
             <ul className="flex flex-col gap-4 text-sm sm:text-base font-sans text-[#172B3A] font-medium">
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Technical Product Catalog Architecture & Search</span>
+                <span>Structured Product Catalog &amp; Technical Search</span>
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />

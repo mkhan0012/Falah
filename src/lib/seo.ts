@@ -45,10 +45,11 @@ export function generateLocalBusinessSchema(options?: {
     paymentAccepted: "Bank Transfer, UPI, Credit Card",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Road No. 36, Jubilee Hills / HITEC City Corridor",
+      ...(siteConfig.business.streetAddress
+        ? { streetAddress: siteConfig.business.streetAddress }
+        : {}),
       addressLocality: "Hyderabad",
       addressRegion: "Telangana",
-      postalCode: "500081",
       addressCountry: "IN",
     },
     geo: {
@@ -84,7 +85,6 @@ export function generateLocalBusinessSchema(options?: {
     sameAs: [
       siteConfig.url,
       siteConfig.socials.twitter,
-      siteConfig.socials.github,
       siteConfig.socials.instagram,
       siteConfig.socials.linkedin,
     ].filter(Boolean),
@@ -105,7 +105,7 @@ export function generateLocalBusinessSchema(options?: {
           itemOffered: {
             "@type": "Service",
             name: "Custom Next.js Web Systems & UI/UX Design",
-            description: "High-speed custom Next.js web systems, headless CMS, and sub-second performance.",
+            description: "High-speed custom Next.js websites, headless CMS, and Core Web Vitals optimization.",
             url: `${siteConfig.url}/web-design-company-hyderabad`,
           },
         },
@@ -132,7 +132,7 @@ export function generateLocalBusinessSchema(options?: {
           itemOffered: {
             "@type": "Service",
             name: "Digital Marketing & Owned Acquisition Systems",
-            description: "Full-funnel digital marketing, organic search architecture, Generative Engine Optimization (GEO), and multi-touch revenue attribution.",
+            description: "Full-funnel digital marketing, organic SEO, Generative Engine Optimization (GEO), and clear revenue attribution.",
             url: `${siteConfig.url}/digital-marketing-agency-hyderabad`,
           },
         },

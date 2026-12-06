@@ -6,7 +6,7 @@ import ServiceSelector from "@/components/sections/ServiceSelector";
 export const metadata: Metadata = {
   title: "Digital Marketing Strategy & Organic Growth Studio | VYOMA Media",
   description:
-    "Growth you own, not growth you rent. Strategic brand positioning, Next.js web systems, and full-funnel organic search presence for compounding business value in Hyderabad.",
+    "Growth you own, not growth you rent. Brand positioning, Next.js websites, and organic search work built for long-term business value in Hyderabad.",
   alternates: {
     canonical: "https://vyomamedia.co.in/services/digital-marketing",
   },
@@ -40,11 +40,11 @@ const whatWeDo = [
 ];
 
 const deliverables = [
-  "Bespoke Digital Growth Architecture Blueprint",
+  "Custom Digital Growth Strategy Document",
   "Multi-Channel Demand Audit & Competitive Gap Analysis",
   "Qualified Lead Definition & Funnel Conversion Criteria",
   "Google Analytics 4 & Server-Side Event Attribution Setup",
-  "Quarterly Compounding Performance Reviews & Iteration Sprints",
+  "Quarterly Performance Reviews & Growth Sprints",
 ];
 
 const process = [
@@ -57,7 +57,7 @@ const process = [
     desc: "Then we set your positioning, the one idea that makes you different, and agree on what a qualified lead means.",
   },
   {
-    title: "ARCHITECT",
+    title: "BUILD",
     desc: "We build owned attention: a brand people remember, a site that converts, and rankings that keep working.",
   },
   {
@@ -65,8 +65,8 @@ const process = [
     desc: "We set up tracking so you always see what is working, cut what isn't, and put more into what is.",
   },
   {
-    title: "COMPOUND",
-    desc: "Owned visibility compounds over time, lowering customer acquisition costs quarter after quarter.",
+    title: "SCALE",
+    desc: "Owned visibility grows over time, reducing your dependency on paid customer acquisition.",
   },
 ];
 
@@ -119,7 +119,7 @@ export default function DigitalMarketingServicePage() {
               Digital Growth & Attribution<span className="text-[#3B5B72]">.</span>
             </h1>
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed max-w-3xl mb-10">
-              Growth you own, not growth you rent. Strategic positioning and full-funnel organic search presence engineered for compounding commercial value.
+              Growth you own, not growth you rent. Clear positioning and steady organic search work designed to build lasting pipeline.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
@@ -212,7 +212,7 @@ export default function DigitalMarketingServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  HOW WE WORK
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (
@@ -294,7 +294,7 @@ export default function DigitalMarketingServicePage() {
                     CLOSED-LOOP REVENUE
                   </div>
                   <p className="text-xs text-[#DCE6EB] leading-relaxed mb-4">
-                    Track every revenue opportunity back to its organic touchpoint with zero guesswork or rented dependency.
+                    Track every enquiry back to the page or search term that brought it, so you keep building results that stay after you stop paying for ads.
                   </p>
                   <Link
                     href="/contact"

@@ -1,7 +1,7 @@
 ﻿import { Metadata } from "next";
 import { services } from "@/data/services";
 import Link from "next/link";
-import { ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Disciplines & Services | VYOMA Media",
@@ -17,7 +17,6 @@ export default function ServicesPage() {
     <main className="pt-36 md:pt-44 pb-32 min-h-screen bg-[#F1F3F1] text-[#30383D] selection:bg-[#7899B0] selection:text-white relative overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] mb-20 relative z-10">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-          <Sparkles size={12} className="text-[#D3A56C]" />
           <span>FOUR INTEGRATED DISCIPLINES</span>
         </div>
 
@@ -53,7 +52,7 @@ export default function ServicesPage() {
                   href={service.link}
                   className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-[#172B3A] hover:text-[#3B5B72] transition-colors group"
                 >
-                  <span>EXPLORE {service.category} ARCHITECTURE</span>
+                  <span>EXPLORE {service.category} SERVICES</span>
                   <ArrowUpRight
                     size={14}
                     className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"

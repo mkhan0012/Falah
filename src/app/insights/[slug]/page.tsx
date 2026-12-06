@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `${insight.title} | Vyoma Media`,
-    description: insight.excerpt || `${insight.title} — strategic intelligence, positioning insights, and growth architecture from Vyoma Media Hyderabad.`,
+    description: insight.excerpt || `${insight.title} — positioning insights, SEO notes, and web strategy from Vyoma Media Hyderabad.`,
     alternates: {
       canonical: `https://vyomamedia.co.in/insights/${slug}`,
     },

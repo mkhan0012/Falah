@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { SearchX, ArrowRight, RefreshCw, Sparkles } from "lucide-react";
+import { SearchX, ArrowRight, RefreshCw } from "lucide-react";
 
 interface EmptyStateProps {
   title?: string;
@@ -31,8 +31,7 @@ export default function EmptyState({
 
       <div className="space-y-2">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cloud-white border border-sky-slate/30 text-[10px] font-mono text-sky-slate uppercase font-semibold">
-          <Sparkles size={11} className="text-sky-slate" />
-          <span>QUERY STATUS // ZERO MATCHES</span>
+          <span>NO MATCHES</span>
         </div>
         <h3 className="text-xl sm:text-2xl font-display font-bold text-deep-atmosphere uppercase">
           {title}

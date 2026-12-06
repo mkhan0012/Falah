@@ -12,13 +12,15 @@ import VyomaCapabilities from "@/components/sections/VyomaCapabilities";
 import VyomaIndustries from "@/components/sections/VyomaIndustries";
 import VyomaProjectSpotlight from "@/components/sections/VyomaProjectSpotlight";
 import VyomaSpeedTelemetry from "@/components/sections/VyomaSpeedTelemetry";
+import VyomaFounder from "@/components/sections/VyomaFounder";
+import VyomaTestimonials from "@/components/sections/VyomaTestimonials";
 import VyomaFaq from "@/components/sections/VyomaFaq";
 import VyomaClosingCTA from "@/components/sections/VyomaClosingCTA";
 
 export const metadata: Metadata = {
   title: "VYOMA Media | Branding, Web Design & SEO Studio in India",
   description:
-    "Growth you own, not growth you rent. VYOMA Media builds brands, high-performing websites and organic SEO visibility that create lasting commercial value.",
+    "We build your brand, your website and your Google ranking, so enquiries keep coming without paying for ads every month. Based in Hyderabad, India.",
   alternates: {
     canonical: "https://vyomamedia.co.in",
     languages: {
@@ -30,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "VYOMA Media | Branding, Web Design & SEO Studio in India",
     description:
-      "Growth you own, not growth you rent. VYOMA Media builds brands, high-performing websites and organic SEO visibility that create lasting commercial value.",
+      "We build your brand, your website and your Google ranking, so enquiries keep coming without paying for ads every month.",
     url: "https://vyomamedia.co.in",
     siteName: "Vyoma Media",
     locale: "en_IN",
@@ -47,46 +49,52 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
       />
-      {/* 1. HERO SECTION (Atmospheric Dark Hero in Deep Atmosphere #172B3A, Horizon Geometric Visual) */}
+      {/* 1. HERO SECTION */}
       <VyomaHero />
 
-      {/* Kinetic Infinite Tenet Ticker */}
+      {/* Ticker */}
       <VyomaTicker />
 
-      {/* THE DISCOVERY REALITY CHECK (Your customer just Googled you. What did they find? / Be found. Be trusted. Be chosen.) */}
+      {/* Discovery Reality Check */}
       <VyomaGoogleDiscovery />
 
-      {/* 2. THE VYOMA GROWTH SYSTEM (Interactive Visualization: Strategy → Brand → Digital → Visibility → Growth) */}
+      {/* 2. THE VYOMA GROWTH SYSTEM */}
       <VyomaGrowthSystem />
 
-      {/* 3. WHAT WE BELIEVE (Rented vs Owned Attention & The Vyoma Rule) */}
+      {/* 3. WHAT WE BELIEVE */}
       <VyomaBelief />
 
-      {/* 4. WHY GROWTH YOU OWN WINS (Homeownership Analogy & 4 Compounding Pillars) */}
+      {/* 4. WHY THIS APPROACH WINS */}
       <VyomaWhyGrowthWins />
 
-      {/* 5. MULTI-STAKEHOLDER TRUST (Healthcare, Real Estate, Industrial B2B, Consumer) */}
+      {/* 5. WHO READS YOUR WEBSITE */}
       <VyomaTrustAudiences />
 
-      {/* 6. HOW WE WORK (01 Strategy First, 02 Design Matters, 03 Systems Over Tactics) */}
+      {/* 6. HOW WE WORK */}
       <VyomaHowWeWork />
 
-      {/* 7. DISCIPLINES & CAPABILITIES (Strategy, Design, Technology, Growth) */}
+      {/* 7. DISCIPLINES & CAPABILITIES */}
       <VyomaCapabilities />
 
-      {/* 8. INDUSTRIES WE BUILD FOR (Healthcare, Real Estate, B2B, Consumer, Politics, Film) */}
+      {/* 8. INDUSTRIES WE BUILD FOR */}
       <VyomaIndustries />
 
-      {/* 9. CASE STUDY SPOTLIGHT & 3D PARALLAX HARDWARE SHOWCASE */}
+      {/* 9. CASE STUDY SPOTLIGHT & PREVIEWS */}
       <VyomaProjectSpotlight />
 
-      {/* 10. SPEED & CORE WEB VITALS TELEMETRY GAUGE (Sub-second Performance & Conversion Audit) */}
+      {/* 10. GOOGLE PAGESPEED INSIGHTS MOBILE REPORT */}
       <VyomaSpeedTelemetry />
 
-      {/* 11. FREQUENTLY ASKED QUESTIONS (Clear Answers, Zero Jargon) */}
+      {/* 11. MEET THE FOUNDER */}
+      <VyomaFounder />
+
+      {/* 12. WHAT CLIENTS SAY (renders when Google reviews are added) */}
+      <VyomaTestimonials />
+
+      {/* 13. FREQUENTLY ASKED QUESTIONS */}
       <VyomaFaq />
 
-      {/* 12. CLOSING STRATEGIC CTA (Cinematic Deep Atmosphere: Let's Build Something That Lasts) */}
+      {/* 14. CLOSING CTA */}
       <VyomaClosingCTA />
     </>
   );

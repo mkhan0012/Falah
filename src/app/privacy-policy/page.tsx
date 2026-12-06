@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-xl font-display font-bold uppercase text-deep-atmosphere">3. Use of Your Information</h2>
             <p>Information collected via this Site is utilized solely for authentic business purposes:</p>
             <ul className="list-disc pl-6 space-y-2 text-graphite/80">
-              <li>Reviewing project inquiries and delivering bespoke proposals.</li>
+              <li>Reviewing project inquiries and preparing tailored proposals.</li>
               <li>Executing contracted strategy, web development, and search optimization services.</li>
               <li>Preventing malicious bot traffic, spam submissions, or unauthorized system access.</li>
             </ul>

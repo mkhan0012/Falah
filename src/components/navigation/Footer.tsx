@@ -2,7 +2,7 @@
 
 import TransitionLink from "@/components/ui/TransitionLink";
 import { VyomaBrandLogo } from "@/components/ui/LogoMark";
-import { ArrowUpRight, MessageSquare, Mail, MapPin, Sparkles, Phone } from "lucide-react";
+import { ArrowUpRight, MessageSquare, Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 export default function Footer() {
@@ -30,25 +30,39 @@ export default function Footer() {
             </p>
 
             <div className="p-4 rounded-2xl bg-white/5 border border-[#7899B0]/25 space-y-1.5">
-              <div className="text-[11px] font-mono font-bold text-[#FEB005] flex items-center gap-1.5 uppercase tracking-wider">
-                <Sparkles size={12} />
-                <span>THE VYOMA GROWTH SYSTEM</span>
+              <div className="text-[11px] font-mono font-bold text-[#FEB005] uppercase tracking-wider">
+                <span>HOW WE WORK</span>
               </div>
               <p className="text-xs text-[#DCE6EB] font-mono">
-                STRATEGY → BRAND → DIGITAL → VISIBILITY → GROWTH
+                STRATEGY → BRAND → WEBSITE → SEARCH → GROWTH
               </p>
               <p className="text-[10px] text-[#93B2C8] uppercase font-mono">
-                One connected system. Built for long-term growth.
+                Built so enquiries keep coming without relying on ads.
               </p>
             </div>
 
-            <div className="flex items-center gap-2 text-xs font-mono text-[#DCE6EB]">
-              <MapPin size={14} className="text-[#93B2C8]" />
-              <span>{siteConfig.contact.address}</span>
+            <div className="space-y-1.5 text-xs font-mono text-[#DCE6EB]">
+              <div className="flex items-start gap-2">
+                <MapPin size={14} className="text-[#93B2C8] shrink-0 mt-0.5" />
+                <span>
+                  {siteConfig.business.streetAddress
+                    ? `${siteConfig.business.streetAddress}, ${siteConfig.business.areaAddress}`
+                    : siteConfig.business.areaAddress}
+                </span>
+              </div>
+              {siteConfig.business.registrationNumber && (
+                <p className="text-[11px] text-[#93B2C8] pl-5">
+                  {siteConfig.business.registeredName} ·{" "}
+                  {siteConfig.business.registrationLabel
+                    ? `${siteConfig.business.registrationLabel}: `
+                    : ""}
+                  {siteConfig.business.registrationNumber}
+                </p>
+              )}
             </div>
 
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FEB005]/10 border border-[#FEB005]/30 text-[11px] font-mono text-[#FEB005]">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FEB005] animate-pulse" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FEB005]" />
               <span>Be found · Be trusted · Be chosen</span>
             </div>
           </div>
@@ -116,7 +130,7 @@ export default function Footer() {
                   href="/services/web-development"
                   className="hover:text-white transition-colors block"
                 >
-                  Web Design & Next.js Architecture
+                  Web Design & Next.js Development
                 </TransitionLink>
               </li>
               <li>
@@ -132,7 +146,7 @@ export default function Footer() {
                   href="/services/digital-marketing"
                   className="hover:text-white transition-colors block"
                 >
-                  Growth Attribution & Content Strategy
+                  Content Strategy &amp; Enquiry Tracking
                 </TransitionLink>
               </li>
               <li>
@@ -263,31 +277,65 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar: Copyright, Verified Profiles & Location Badge */}
+        {/* Bottom Bar: Copyright, Social Profiles & Location Badge */}
         <div className="mt-8 pt-6 border-t border-[#7899B0]/20 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-[#93B2C8]">
           <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-            <p>© {currentYear} VYOMA MEDIA. ALL RIGHTS RESERVED.</p>
+            <p>© {currentYear} {siteConfig.business.registeredName.toUpperCase()}. ALL RIGHTS RESERVED.</p>
             <span className="hidden sm:inline text-[#7899B0]/40">|</span>
             <div className="flex items-center gap-3">
-              <a
-                href={siteConfig.socials.twitter}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
-                aria-label="VYOMA Media on X"
-              >
-                X (Twitter) ↗
-              </a>
-              <span className="text-[#7899B0]/40">·</span>
-              <a
-                href={siteConfig.socials.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
-                aria-label="VYOMA Media on GitHub"
-              >
-                GitHub ↗
-              </a>
+              {siteConfig.socials.twitter && (
+                <a
+                  href={siteConfig.socials.twitter}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                  aria-label="VYOMA Media on X"
+                >
+                  X (Twitter) ↗
+                </a>
+              )}
+              {siteConfig.socials.instagram && (
+                <>
+                  <span className="text-[#7899B0]/40">·</span>
+                  <a
+                    href={siteConfig.socials.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                    aria-label="VYOMA Media on Instagram"
+                  >
+                    Instagram ↗
+                  </a>
+                </>
+              )}
+              {siteConfig.socials.linkedin && (
+                <>
+                  <span className="text-[#7899B0]/40">·</span>
+                  <a
+                    href={siteConfig.socials.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                    aria-label="VYOMA Media on LinkedIn"
+                  >
+                    LinkedIn ↗
+                  </a>
+                </>
+              )}
+              {siteConfig.business.googleBusinessUrl && (
+                <>
+                  <span className="text-[#7899B0]/40">·</span>
+                  <a
+                    href={siteConfig.business.googleBusinessUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                    aria-label="VYOMA Media on Google"
+                  >
+                    Google Reviews ↗
+                  </a>
+                </>
+              )}
             </div>
           </div>
           <p className="tracking-widest uppercase text-[10px]">

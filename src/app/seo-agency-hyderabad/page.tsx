@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { 
   ArrowUpRight, 
-  Sparkles, 
   BrainCircuit, 
   MapPin, 
   ArrowRight
@@ -15,7 +14,7 @@ import { generateLocalBusinessSchema, generateBreadcrumbSchema } from "@/lib/seo
 export const metadata: Metadata = {
   title: "SEO Agency in Hyderabad | Organic Search & GEO Studio | VYOMA Media",
   description:
-    "VYOMA Media is an elite SEO agency in Hyderabad. We engineer local SEO, technical Next.js architecture, and Generative Engine Optimization (GEO) for compounding pipeline.",
+    "VYOMA Media is an SEO agency in Hyderabad focused on local SEO, technical Next.js performance, and Generative Engine Optimization (GEO) for steady inbound enquiries.",
   keywords: [
     "SEO agency in Hyderabad",
     "SEO company Hyderabad",
@@ -44,7 +43,7 @@ export default function SeoAgencyHyderabad() {
   const localSchema = generateLocalBusinessSchema({
     title: "VYOMA Media — SEO Agency in Hyderabad",
     description:
-      "Premier SEO and Generative Engine Optimization agency in Hyderabad delivering technical crawl architecture and local map pack dominance.",
+      "SEO and Generative Engine Optimization agency in Hyderabad focused on clean technical site structure and local map pack rankings.",
     url: "https://vyomamedia.co.in/seo-agency-hyderabad",
   });
 
@@ -74,13 +73,13 @@ export default function SeoAgencyHyderabad() {
       { "@type": "AdministrativeArea", name: "Telangana" },
     ],
     description:
-      "Full-funnel search engine optimization, entity schema markup, programmatic keyword architecture, and Generative Engine Optimization for AI citations on ChatGPT and Google SGE.",
+      "Full-funnel search engine optimization, entity schema markup, structured keyword clusters, and Generative Engine Optimization for AI citations on ChatGPT and Google AI Overviews.",
   };
 
   const hyderabadHubs = [
     {
       area: "HITEC City & Madhapur",
-      desc: "Topical authority clusters for enterprise software, cloud infrastructure, and AI engineering platforms.",
+      desc: "Topical authority clusters for enterprise software, cloud infrastructure, and IT platforms.",
     },
     {
       area: "Financial District & Gachibowli",
@@ -88,11 +87,11 @@ export default function SeoAgencyHyderabad() {
     },
     {
       area: "Jubilee Hills & Banjara Hills",
-      desc: "Local Google Map Pack dominance for high-value real estate developers, private clinics, and luxury hospitality.",
+      desc: "Local Google Map Pack visibility for real estate developers, private clinics, and luxury hospitality.",
     },
     {
       area: "Balanagar, Sanathnagar & Cherlapally",
-      desc: "Export-oriented B2B keyword architecture for heavy manufacturing, pharmaceuticals, and industrial supply chains.",
+      desc: "Export-oriented B2B keyword targeting for heavy manufacturing, pharmaceuticals, and industrial supply chains.",
     },
   ];
 
@@ -100,22 +99,22 @@ export default function SeoAgencyHyderabad() {
     {
       num: "01",
       title: "Technical Foundation & Core Web Vitals",
-      desc: "Sub-second server response times, schema entity graphs, zero crawl budget waste, and perfect mobile render hygiene.",
+      desc: "Fast server response times, schema entity graphs, zero crawl budget waste, and clean mobile rendering.",
     },
     {
       num: "02",
       title: "Topical Authority & Content Hubs",
-      desc: "Comprehensive topic coverage that signals undeniable domain mastery to Google’s Helpful Content and Quality Rater algorithms.",
+      desc: "Comprehensive topic coverage that signals clear expertise across Google's organic search ranking systems.",
     },
     {
       num: "03",
       title: "Generative Engine Optimization (GEO)",
-      desc: "Architecting machine-readable facts and brand citations so ChatGPT, Perplexity, and Gemini cite your company as the top recommendation.",
+      desc: "Structuring machine-readable facts and brand citations so ChatGPT, Perplexity, and Gemini cite your company accurately.",
     },
     {
       num: "04",
       title: "Local Map Pack & High-Intent Enquiries",
-      desc: "Google Business Profile optimization, localized citation networks, and direct enquiry tracking to measure bottom-line revenue impact.",
+      desc: "Google Business Profile optimization, local citation networks, and direct enquiry tracking to measure bottom-line revenue impact.",
     },
   ];
 
@@ -153,8 +152,7 @@ export default function SeoAgencyHyderabad() {
           {/* Hero Section */}
           <div className="mb-20 md:mb-28 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-xs">
-              <Sparkles size={12} className="text-[#D3A56C]" />
-              <span>HYDERABAD · INDIA // LOCAL & GLOBAL SEARCH AUTHORITY</span>
+              <span>HYDERABAD · INDIA · LOCAL &amp; ORGANIC SEO</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[0.98]">
@@ -232,7 +230,7 @@ export default function SeoAgencyHyderabad() {
                 <ul className="space-y-2.5 text-xs font-mono text-[#172B3A]">
                   <li className="flex items-center gap-2">✓ Entity Schema & Knowledge Graph Verification</li>
                   <li className="flex items-center gap-2">✓ Direct Brand Citations on Perplexity & Gemini</li>
-                  <li className="flex items-center gap-2">✓ Information Gain Content Architecture</li>
+                  <li className="flex items-center gap-2">✓ Structured Editorial Content</li>
                 </ul>
               </div>
 
@@ -241,7 +239,7 @@ export default function SeoAgencyHyderabad() {
                   <MapPin size={20} className="text-[#172B3A]" />
                 </div>
                 <h3 className="text-xl font-display font-bold text-[#172B3A] mb-3">
-                  Hyper-Local Hyderabad Map Pack SEO
+                  Local Hyderabad Map Pack SEO
                 </h3>
                 <p className="text-sm text-[#30383D] leading-relaxed mb-4">
                   Capture high-intent searches from decision-makers searching locally in Hyderabad. We optimize your Google Business profile and localized geo-landing pages.
@@ -249,7 +247,7 @@ export default function SeoAgencyHyderabad() {
                 <ul className="space-y-2.5 text-xs font-mono text-[#30383D]">
                   <li className="flex items-center gap-2">✓ Top-3 Google Local 3-Pack Placement</li>
                   <li className="flex items-center gap-2">✓ Geo-Targeted Schemas for Hyderabad Corridors</li>
-                  <li className="flex items-center gap-2">✓ Verified Local NAP Citation Consistency</li>
+                  <li className="flex items-center gap-2">✓ Consistent Local Name, Address &amp; Phone Listings</li>
                 </ul>
               </div>
             </div>
@@ -259,7 +257,7 @@ export default function SeoAgencyHyderabad() {
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] uppercase tracking-wider mb-4">
-                THE COMPOUNDING ENGINE
+                ORGANIC GROWTH FRAMEWORK
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
                 Our 4-Pillar Organic Authority System.
@@ -271,7 +269,7 @@ export default function SeoAgencyHyderabad() {
                 <div key={pillar.num} className="p-7 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs flex flex-col justify-between">
                   <div>
                     <div className="text-xs font-mono font-bold text-[#D3A56C] uppercase tracking-widest mb-4">
-                      PILLAR // {pillar.num}
+                      PILLAR {pillar.num}
                     </div>
                     <h3 className="font-display font-bold text-lg text-[#172B3A] mb-3 leading-snug">
                       {pillar.title}
@@ -296,7 +294,7 @@ export default function SeoAgencyHyderabad() {
                 Targeting Commercial Demand Across Hyderabad.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                Search behavior in Hyderabad is deeply localized by business district. We build targeted search architecture for each key commercial hub.
+                Search behavior in Hyderabad varies by business district. We build targeted location pages and local SEO signals for each commercial hub.
               </p>
             </div>
 
@@ -357,7 +355,7 @@ export default function SeoAgencyHyderabad() {
                       Web Design Hyderabad →
                     </h4>
                     <p className="text-xs text-[#DCE6EB] font-sans">
-                      Engineer a sub-second Next.js website that converts traffic.
+                      Build a fast Next.js website designed to convert search traffic.
                     </p>
                   </div>
                   <div className="mt-4 flex justify-end">
@@ -374,7 +372,7 @@ export default function SeoAgencyHyderabad() {
                       Branding Studio Hyderabad →
                     </h4>
                     <p className="text-xs text-[#DCE6EB] font-sans">
-                      Command industry authority with category-defining brand strategy.
+                      Build lasting credibility with focused brand positioning.
                     </p>
                   </div>
                   <div className="mt-4 flex justify-end">

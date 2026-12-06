@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import JobApplicationModal from "@/components/forms/JobApplicationModal";
 
 export default function CareersPage() {
@@ -20,8 +20,7 @@ export default function CareersPage() {
           
           <div className="mb-20 md:mb-28">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-              <Sparkles size={12} />
-              <span>CAREERS & PARTNERSHIPS</span>
+              <span>CAREERS &amp; PARTNERSHIPS</span>
             </div>
 
             <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-8 uppercase leading-[0.95]">
@@ -31,10 +30,10 @@ export default function CareersPage() {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 border-t border-mist-blue pt-8">
               <div className="md:col-span-8 lg:col-span-7">
                 <p className="text-xl sm:text-2xl text-graphite/80 font-sans leading-relaxed mb-6">
-                  Vyoma Media operates at the intersection of Brand Strategy, Next.js Web Systems, and Organic Search Growth. We engineer owned discoverability and compounding value for ambitious businesses.
+                  Vyoma Media operates at the intersection of Brand Strategy, Next.js Web Development, and Organic Search Growth. We build owned visibility and long-term digital value for growing businesses.
                 </p>
                 <p className="text-base sm:text-lg font-sans text-deep-atmosphere">
-                  We are always eager to collaborate with exceptional strategists, engineers, and art directors in Hyderabad and worldwide who care deeply about craft and systems.
+                  We are always open to working with thoughtful strategists, developers, and designers in Hyderabad and worldwide who care deeply about craft and practical execution.
                 </p>
               </div>
             </div>
@@ -48,7 +47,7 @@ export default function CareersPage() {
                   Open Roles
                 </h2>
                 <p className="text-sm font-sans text-graphite/80 mb-8 leading-relaxed">
-                  Don&apos;t see your exact role? We continuously scout senior talent across design engineering and organic search architecture. Submit a general portfolio application.
+                  Don&apos;t see your exact role? We welcome experienced applicants across frontend engineering and organic SEO strategy. Submit a general portfolio application.
                 </p>
                 <button 
                   onClick={() => openModal("General Application")}
@@ -72,7 +71,7 @@ export default function CareersPage() {
                       Senior Design Engineer (Next.js / Tailwind)
                     </h3>
                     <p className="text-sm font-sans text-graphite/80 max-w-xl leading-relaxed">
-                      Bridge editorial design and React engineering. Craft sub-second web applications with fluid motion, Core Web Vitals perfection, and clean typography.
+                      Bridge editorial design and React engineering. Build fast Next.js web applications with smooth interactions, strong Core Web Vitals, and clean typography.
                     </p>
                   </div>
                   <button 
@@ -95,7 +94,7 @@ export default function CareersPage() {
                       Technical SEO & Generative Search Lead
                     </h3>
                     <p className="text-sm font-sans text-graphite/80 max-w-xl leading-relaxed">
-                      Architect programmatic keyword clusters, technical site performance audits, and GEO strategies across Google and AI Answer Engines.
+                      Plan keyword clusters, run technical site audits, and implement GEO strategies across Google search and AI answer engines.
                     </p>
                   </div>
                   <button 

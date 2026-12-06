@@ -1,7 +1,7 @@
 "use client";
 
 import TransitionLink from "@/components/ui/TransitionLink";
-import { ArrowUpRight, Sparkles, ArrowRight } from "lucide-react";
+import { ArrowUpRight, ArrowRight } from "lucide-react";
 import QuickLeadQuery from "@/components/forms/QuickLeadQuery";
 
 export default function VyomaClosingCTA() {
@@ -17,8 +17,7 @@ export default function VyomaClosingCTA() {
         <div className="max-w-4xl mx-auto space-y-8">
           {/* Eyebrow badge */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-[#7899B0]/30 text-xs font-mono uppercase tracking-[0.2em] text-[#DCE6EB]">
-            <Sparkles size={13} className="text-[#D3A56C]" />
-            <span>START A STRATEGIC ENGAGEMENT</span>
+            <span>START A CONVERSATION</span>
           </div>
 
           {/* Giant Closing Headline */}
@@ -29,7 +28,7 @@ export default function VyomaClosingCTA() {
 
           {/* Body Narrative */}
           <p className="text-base sm:text-xl text-[#DCE6EB] leading-relaxed max-w-2xl mx-auto font-sans">
-            Tell us what you’re building, where you want to go and what you need to achieve. We’ll review your digital footprint and provide an honest architectural assessment of where to start.
+            Tell us what you’re building, where you want to go and what you need to achieve. We’ll review your current website and Google presence and give you an honest view of where to start.
           </p>
 
           {/* Direct Lead Query Form */}

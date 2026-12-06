@@ -40,11 +40,11 @@ const whatWeDo = [
 ];
 
 const deliverables = [
-  "Comprehensive Brand Positioning & Narrative Deck",
-  "Primary & Secondary Logo Architecture & Vector Source Files (SVG, AI, PDF)",
+  "Brand Positioning & Messaging Deck",
+  "Primary & Secondary Logo Suite + Vector Source Files (SVG, AI, PDF)",
   "Colour Systems & High-Legibility Typography Rules (Web & Print)",
-  "Digital & Print Brand Standards Guidelines (Comprehensive PDF)",
-  "Social Media, Presentation & Master Collateral Design Kits",
+  "Digital & Print Brand Standards Guidelines (PDF)",
+  "Social Media, Presentation & Collateral Design Kits",
 ];
 
 const process = [
@@ -88,7 +88,7 @@ const faqs = [
   },
   {
     q: "Do you provide naming services?",
-    a: "Yes, brand naming architecture can be included as an initial foundational phase prior to visual identity development.",
+    a: "Yes, brand naming can be included as an initial phase prior to visual identity design.",
   },
   {
     q: "Will we own the final logo and brand assets?",
@@ -208,7 +208,7 @@ export default function BrandingServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  HOW WE WORK
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (

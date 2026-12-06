@@ -16,10 +16,10 @@ interface BeforeAfterSliderProps {
 export default function BeforeAfterSlider({
   beforeImage,
   afterImage,
-  beforeLabel = "LEGACY SYSTEM (BEFORE)",
-  afterLabel = "VYOMA ARCHITECTURE (AFTER)",
-  beforeMetrics = "6.4s Load · Unstructured · 0 Inbound RFPs",
-  afterMetrics = "0.38s Load (100/100) · Direct WhatsApp RFQs · #1 SERP",
+  beforeLabel = "BEFORE",
+  afterLabel = "AFTER",
+  beforeMetrics = "",
+  afterMetrics = "",
   className = "",
 }: BeforeAfterSliderProps) {
   const [sliderPosition, setSliderPosition] = useState(50);
@@ -92,7 +92,7 @@ export default function BeforeAfterSlider({
         {/* After Badge (Top Right) */}
         <div className="absolute top-4 right-4 z-10 pointer-events-none">
           <div className="px-3.5 py-1.5 rounded-full bg-[#172B3A]/90 border border-[#7899B0]/40 backdrop-blur-md text-[10px] sm:text-xs font-mono font-bold tracking-wider text-[#D3A56C] uppercase shadow-lg flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D3A56C] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#D3A56C]" />
             <span>{afterLabel}</span>
           </div>
         </div>

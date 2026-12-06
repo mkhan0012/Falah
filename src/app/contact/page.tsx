@@ -2,7 +2,7 @@
 
 import { useState, Suspense } from "react";
 import { submitContact } from "../actions/submitContact";
-import { ArrowRight, ArrowDown, Phone, Mail, MessageSquare, MapPin, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowDown, Phone, Mail, MessageSquare, MapPin, CheckCircle2, Globe } from "lucide-react";
 import clsx from "clsx";
 import { siteConfig } from "@/config/site";
 
@@ -28,13 +28,13 @@ function ContactForm() {
 
   const needsOptions = [
     "Brand Positioning & Identity",
-    "High-Converting Web System",
-    "Organic Search & Technical SEO",
-    "Generative Engine Optimization (GEO)",
-    "Audience Research & Modeling",
-    "Multilingual SEO (TE, HI, UR, EN)",
+    "Custom Next.js Website",
+    "Google & Local SEO",
+    "AI Search Visibility (GEO)",
+    "Customer Search Research",
+    "Multilingual Content (TE, HI, UR, EN)",
     "Founder / Doctor Personal Brand",
-    "Other Commercial Growth Scope",
+    "Other Growth Scope",
   ];
 
   const budgetOptions = ["Under ₹1.5L", "₹1.5L - ₹3.5L", "₹3.5L - ₹7.5L", "₹7.5L+"];
@@ -76,8 +76,7 @@ function ContactForm() {
         </div>
 
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#DCE6EB] border border-[#7899B0]/30 text-[#172B3A] font-mono text-xs font-bold uppercase tracking-wider">
-          <Sparkles size={12} className="text-[#D3A56C]" />
-          BRIEF TRANSMITTED
+          BRIEF SENT
         </div>
 
         <h3 className="text-3xl sm:text-4xl font-display font-extrabold uppercase tracking-tight text-[#172B3A]">
@@ -312,7 +311,7 @@ function ContactForm() {
           disabled={isSubmitting || formData.needs.length === 0}
           className="w-full inline-flex items-center justify-center gap-2 bg-[#172B3A] text-white px-8 py-4 rounded-full text-xs md:text-sm font-mono font-bold uppercase tracking-wider hover:bg-[#20394c] transition-all shadow-md disabled:opacity-40 disabled:cursor-not-allowed group"
         >
-          {isSubmitting ? "TRANSMITTING BRIEF..." : "START A PROJECT"}
+          {isSubmitting ? "SENDING BRIEF..." : "START A PROJECT"}
           <ArrowRight
             size={16}
             className="text-[#93B2C8] group-hover:translate-x-1 transition-transform"
@@ -325,11 +324,11 @@ function ContactForm() {
 
 export default function ContactPage() {
   const steps = [
-    { num: "01", title: "YOU SUBMIT THE BRIEF", desc: "Share specifications, commercial objectives, and target audience." },
-    { num: "02", title: "WE STUDY SEARCH DEMAND", desc: "We uncover what buyers actually search for and where organic demand exists." },
-    { num: "03", title: "STRATEGIC SCOPING CALL", desc: "A focused 30-minute scoping discussion with our senior studio leads." },
-    { num: "04", title: "COMMERCIAL PROPOSAL", desc: "Clear positioning blueprint, milestones, and pre-agreed qualified enquiry metrics." },
-    { num: "05", title: "OWNED ENGINE DEPLOYMENT", desc: "Strategy First → Design Matters → Systems that Compound." },
+    { num: "01", title: "YOU SHARE YOUR BRIEF", desc: "Tell us what your business does, what you want to achieve, and who you want to reach." },
+    { num: "02", title: "WE CHECK SEARCH DEMAND", desc: "We review what your customers actually search for and how your current site performs." },
+    { num: "03", title: "30-MINUTE INTRO CALL", desc: "A focused conversation directly with Zain and the team working on your project." },
+    { num: "04", title: "CLEAR PROPOSAL", desc: "Written scope, timeline, pricing, and clear goals agreed up front." },
+    { num: "05", title: "BUILD & LAUNCH", desc: "Strategy first, clean design, fast website, and search visibility built to last." },
   ];
 
   return (
@@ -340,7 +339,6 @@ export default function ContactPage() {
           <div className="lg:col-span-5 flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-                <Sparkles size={12} className="text-[#D3A56C]" />
                 <span>HYDERABAD STUDIO CONTACT</span>
               </div>
 
@@ -403,8 +401,49 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="text-xs font-mono text-[#172B3A] hover:underline font-bold inline-flex items-center gap-1"
                     >
-                      Chat with Strategy Lead ↗
+                      Chat on WhatsApp ↗
                     </a>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-xl bg-white border border-[#7899B0]/30 flex items-center justify-center text-[#172B3A] shadow-sm">
+                    <Globe size={16} />
+                  </div>
+                  <div>
+                    <span className="text-[10px] font-mono text-[#3B5B72] uppercase block font-medium">Social Profiles</span>
+                    <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-[#172B3A] font-bold">
+                      {siteConfig.socials.instagram && (
+                        <a
+                          href={siteConfig.socials.instagram}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-[#3B5B72] hover:underline"
+                        >
+                          Instagram ↗
+                        </a>
+                      )}
+                      {siteConfig.socials.linkedin && (
+                        <a
+                          href={siteConfig.socials.linkedin}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-[#3B5B72] hover:underline"
+                        >
+                          LinkedIn ↗
+                        </a>
+                      )}
+                      {siteConfig.socials.twitter && (
+                        <a
+                          href={siteConfig.socials.twitter}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-[#3B5B72] hover:underline"
+                        >
+                          X ↗
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </div>

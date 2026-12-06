@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { 
   ArrowUpRight, 
-  Sparkles, 
   Compass, 
   Palette, 
   MapPin, 
@@ -16,7 +15,7 @@ import { generateLocalBusinessSchema, generateBreadcrumbSchema } from "@/lib/seo
 export const metadata: Metadata = {
   title: "Branding Studio in Hyderabad | Brand Strategy & Visual Identity | VYOMA Media",
   description:
-    "VYOMA Media is an elite branding studio in Hyderabad. We craft category positioning, editorial visual identities, and design systems for ambitious enterprises.",
+    "VYOMA Media is a brand strategy and visual identity studio in Hyderabad. We build clear positioning, editorial design systems, and brand guidelines for growing companies.",
   keywords: [
     "branding studio Hyderabad",
     "branding agency in Hyderabad",
@@ -75,7 +74,7 @@ export default function BrandingStudioHyderabad() {
       { "@type": "AdministrativeArea", name: "Telangana" },
     ],
     description:
-      "Bespoke brand identity systems, corporate monograms, brand positioning strategy, multilingual tone of voice, and comprehensive design systems.",
+      "Custom brand identity systems, corporate monograms, brand positioning strategy, multilingual tone of voice, and practical design guidelines.",
   };
 
   const hyderabadSectors = [
@@ -85,15 +84,15 @@ export default function BrandingStudioHyderabad() {
     },
     {
       sector: "B2B SaaS & Tech Startups",
-      desc: "Distinctive positioning and minimalist typography for venture-backed enterprise platforms headquartered in HITEC City.",
+      desc: "Distinctive positioning and clean typography for growing enterprise platforms headquartered in HITEC City.",
     },
     {
       sector: "Healthcare Institutions & Specialists",
-      desc: "Authoritative, empathetic visual identities for premium multi-specialty hospitals, fertility clinics, and surgical centers.",
+      desc: "Credible, patient-friendly visual identities for multi-specialty hospitals, fertility clinics, and surgical centers.",
     },
     {
       sector: "Industrial Exporters & Manufacturing",
-      desc: "Modernizing multi-generational family enterprises into world-class industrial brands commanding export price premiums.",
+      desc: "Modernizing established family-run manufacturers into recognizable industrial brands built for domestic and export buyers.",
     },
   ];
 
@@ -101,22 +100,22 @@ export default function BrandingStudioHyderabad() {
     {
       phase: "01",
       title: "Commercial Moat & Category Positioning",
-      desc: "We research customer decision models and competitors to define the singular idea that separates you from market commoditization.",
+      desc: "We research customer decision criteria and competitors to define the clear idea that separates you from commoditized competitors.",
     },
     {
       phase: "02",
       title: "Visual Identity & Monogram Craft",
-      desc: "Editorial logo design, custom iconography, distinctive color palettes, and typographic hierarchies built for high recall.",
+      desc: "Editorial logo design, custom iconography, distinctive color palettes, and clear typography built for high recall.",
     },
     {
       phase: "03",
-      title: "Verbal Architecture & Tone of Voice",
-      desc: "Clear copywriting frameworks in English, Telugu, Hindi, and Urdu to ensure every headline and pitch deck speaks with singular authority.",
+      title: "Brand Messaging & Tone of Voice",
+      desc: "Clear copywriting guidelines in English, Telugu, Hindi, and Urdu so every headline and pitch deck sounds consistent.",
     },
     {
       phase: "04",
       title: "Design Guidelines & Touchpoint Rollout",
-      desc: "Complete digital brand books, social media stylekits, executive stationery, packaging, and seamless Next.js website design tokens.",
+      desc: "Complete digital brand books, social media stylekits, executive stationery, packaging, and reusable Next.js UI design tokens.",
     },
   ];
 
@@ -154,8 +153,7 @@ export default function BrandingStudioHyderabad() {
           {/* Hero Section */}
           <div className="mb-20 md:mb-28 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-xs">
-              <Sparkles size={12} className="text-[#D3A56C]" />
-              <span>HYDERABAD · INDIA // STRATEGIC BRAND ARCHITECTURE</span>
+              <span>HYDERABAD · INDIA · BRANDING STUDIO</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[0.98]">
@@ -231,8 +229,8 @@ export default function BrandingStudioHyderabad() {
                   We define your commercial moat first. The visual assets, typography, and tone of voice become undeniable evidence of your market leadership.
                 </p>
                 <ul className="space-y-2.5 text-xs font-mono text-[#172B3A]">
-                  <li className="flex items-center gap-2">✓ Category-Dominant Positioning Thesis</li>
-                  <li className="flex items-center gap-2">✓ Bespoke Monograms & Typography Suites</li>
+                  <li className="flex items-center gap-2">✓ Clear Category Positioning Brief</li>
+                  <li className="flex items-center gap-2">✓ Custom Monograms & Typography Suites</li>
                   <li className="flex items-center gap-2">✓ Multilingual Regional Voice (EN, TE, HI, UR)</li>
                   <li className="flex items-center gap-2">✓ Direct Translation into Next.js Design Tokens</li>
                 </ul>
@@ -262,7 +260,7 @@ export default function BrandingStudioHyderabad() {
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] uppercase tracking-wider mb-4">
-                THE BRAND ARCHITECTURE METHOD
+                OUR BRANDING PROCESS
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
                 From Category Insight to Living Identity.
@@ -274,7 +272,7 @@ export default function BrandingStudioHyderabad() {
                 <div key={step.phase} className="p-7 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs flex flex-col justify-between">
                   <div>
                     <div className="text-xs font-mono font-bold text-[#D3A56C] uppercase tracking-widest mb-4">
-                      PHASE // {step.phase}
+                      PHASE {step.phase}
                     </div>
                     <h3 className="font-display font-bold text-lg text-[#172B3A] mb-3 leading-snug">
                       {step.title}
@@ -299,7 +297,7 @@ export default function BrandingStudioHyderabad() {
                 Branding for Hyderabad’s Most Demanding Leaders.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                We partner with founders, real estate developers, and corporate executives across Telangana seeking to build generational commercial equity.
+                We partner with founders, real estate developers, and business leaders across Telangana seeking to build lasting business value.
               </p>
             </div>
 
@@ -328,7 +326,7 @@ export default function BrandingStudioHyderabad() {
                   Translate Your New Brand into Code and Organic Search.
                 </h3>
                 <p className="text-sm sm:text-base text-[#DCE6EB] leading-relaxed">
-                  A timeless brand deserves an ultra-fast Next.js website and compounding organic visibility on Google.
+                  A strong brand deserves a fast Next.js website and steady organic visibility on Google.
                 </p>
               </div>
 

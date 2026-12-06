@@ -38,7 +38,7 @@ export const services: ServiceCategory[] = [
     id: "03",
     category: "TECHNOLOGY",
     title: "Technology",
-    description: "Engineer sub-second Next.js web systems and technical indexing foundations that convert visitors into revenue.",
+    description: "Build fast Next.js websites and clean technical indexing foundations that convert visitors into leads and sales.",
     link: "/services/web-development",
     items: [
       "Frontend Development",
@@ -51,7 +51,7 @@ export const services: ServiceCategory[] = [
     id: "04",
     category: "GROWTH",
     title: "Growth",
-    description: "Build compounding search discoverability and topical authority that generate high-value inbound leads.",
+    description: "Build steady search discoverability and topical authority that generate high-value inbound leads.",
     link: "/services/seo",
     items: [
       "Content Strategy",

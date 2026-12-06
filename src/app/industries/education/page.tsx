@@ -1,11 +1,11 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Education & Institutes | VYOMA Media",
   description:
-    "Driving qualified enrollments and institutional prestige through structured authority architecture and clear digital positioning in Hyderabad.",
+    "Driving qualified enrollments and institutional credibility through clear site structure and search positioning in Hyderabad.",
   alternates: {
     canonical: "https://vyomamedia.co.in/industries/education",
   },
@@ -24,8 +24,7 @@ export default function EducationIndustryPage() {
 
         <div className="mb-20 md:mb-24">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
-            <span>INSTITUTIONAL PRESTIGE & ENROLLMENTS</span>
+            <span>ACADEMIC CREDIBILITY &amp; ENROLLMENTS</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[1.02]">
@@ -33,17 +32,17 @@ export default function EducationIndustryPage() {
           </h1>
 
           <p className="text-lg sm:text-2xl text-[#30383D] max-w-3xl font-sans leading-relaxed">
-            Driving qualified student enrollment and institutional prestige through structured authority architecture, transparent curriculum navigation, and clear digital positioning.
+            Driving qualified student enrollment through clear course navigation, credible institutional positioning, and organic search visibility.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-[#7899B0]/20 pt-16 mb-24">
           <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 sm:p-12 space-y-6 shadow-sm">
             <h2 className="text-2xl sm:text-3xl font-display font-bold text-[#172B3A]">
-              HOW WE ELEVATE INSTITUTIONS.
+              HOW WE SUPPORT INSTITUTIONS.
             </h2>
             <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-              Parents and ambitious students judge academic stature by digital clarity, accessibility, and speed. We architect high-converting admissions funnels, comprehensive program directories, and research-backed positioning that signals uncompromising academic rigor.
+              Parents and prospective students judge an institution by clarity, accessibility, and site speed. We build straightforward admissions pathways, organized program directories, and research-backed positioning that showcase real academic standards.
             </p>
             <div className="pt-4">
               <Link
@@ -66,19 +65,19 @@ export default function EducationIndustryPage() {
             <ul className="flex flex-col gap-4 text-sm sm:text-base font-sans text-[#172B3A] font-medium">
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Academic Program Architecture & Curriculum Explorer</span>
+                <span>Academic Program Navigation &amp; Curriculum Explorer</span>
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Multi-Step Enrollment Funnels & Lead Qualification</span>
+                <span>Multi-Step Enrollment Funnels &amp; Lead Qualification</span>
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Regional & National Student Search Visibility</span>
+                <span>Regional &amp; National Student Search Visibility</span>
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Sub-Second Campus Portal & Course Directory Performance</span>
+                <span>Fast Campus Portal &amp; Course Directory Performance</span>
               </li>
             </ul>
           </div>

@@ -16,7 +16,7 @@ const situations = [
   "Are a founder, executive, or physician who needs high-trust market authority",
   "Want to establish industry thought leadership without corporate generic buzzwords",
   "Need to shorten sales and partnership cycles through authentic personal credibility",
-  "Are publishing irregularly across fragmented channels with no compounding presence",
+  "Are publishing irregularly across disconnected channels with no consistent build-up",
   "Want your expertise recognized and cited by search engines and AI answer tools",
 ];
 
@@ -44,7 +44,7 @@ const deliverables = [
   "Digital Profile Optimization (LinkedIn, Bio Pages, Author Markup)",
   "Monthly Editorial Publication Strategy & Thought Leadership Sprints",
   "Podcast & Speaking Keynote One-Sheet Collateral",
-  "Personal Domain Web Architecture & Entity Schema Integration",
+  "Personal Domain Setup & Entity Schema Integration",
 ];
 
 const process = [
@@ -204,7 +204,7 @@ export default function PersonalBrandingServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  HOW WE WORK
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (

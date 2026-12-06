@@ -4,9 +4,9 @@ import { ArrowLeft, ArrowUpRight, ArrowRight, CheckCircle2, ChevronRight } from 
 import ServiceSelector from "@/components/sections/ServiceSelector";
 
 export const metadata: Metadata = {
-  title: "Web Design & Next.js Architecture | VYOMA Media",
+  title: "Web Design & Next.js Development | VYOMA Media",
   description:
-    "Web design and front-end Next.js engineering in Hyderabad. Sub-second performance, headless CMS, and technical SEO built to convert visitors into revenue.",
+    "Web design and Next.js development in Hyderabad. Fast mobile performance, headless CMS, and technical SEO built to turn visitors into enquiries.",
   alternates: {
     canonical: "https://vyomamedia.co.in/services/web-development",
   },
@@ -17,13 +17,13 @@ const situations = [
   "Are embarrassed by a slow, outdated, or unresponsive digital experience",
   "Rely on rented ad traffic landing on an unoptimized funnel that leaks leads",
   "Need a headless CMS so team members can update content without calling a developer",
-  "Need lightning-fast mobile performance measured against Core Web Vitals (100/100)",
+  "Need fast mobile performance tuned for Google Core Web Vitals",
 ];
 
 const whatWeDo = [
   {
     title: "WEB DESIGN",
-    desc: "Swiss editorial grid website structure and calls to action built around the questions your buyers really ask.",
+    desc: "Clean grid website structure and calls to action built around the questions your buyers really ask.",
   },
   {
     title: "UI/UX DESIGN",
@@ -31,7 +31,7 @@ const whatWeDo = [
   },
   {
     title: "FRONTEND ENGINEERING",
-    desc: "Clean, responsive Next.js and TypeScript code that loads in under a second across all devices.",
+    desc: "Clean, responsive Next.js and TypeScript code engineered for fast loading across desktop and mobile.",
   },
   {
     title: "HEADLESS CMS",
@@ -39,20 +39,20 @@ const whatWeDo = [
   },
   {
     title: "WEB PERFORMANCE",
-    desc: "Sub-second speed engineered to score 100/100 on Google’s Core Web Vitals benchmark.",
+    desc: "Fast loading speed tuned for Google Core Web Vitals on mobile and desktop.",
   },
   {
     title: "TECHNICAL SEO",
-    desc: "Structured data schema, clean crawl architecture, and indexing pipelines so search engines and AI engines read you accurately.",
+    desc: "Structured data schema, clean site structure, and clean indexing setup so search engines and AI tools read you accurately.",
   },
 ];
 
 const deliverables = [
-  "Custom Next.js & React High-Performance Architecture",
-  "Full Responsive UI/UX Systems (Desktop, Tablet, Mobile)",
+  "Custom Next.js & React Web Application",
+  "Full Responsive UI/UX Design (Desktop, Tablet, Mobile)",
   "Headless CMS Integration (Contentful, Sanity, or Strapi)",
   "Complete Technical Schema Markup & Meta Tag Structure",
-  "Core Web Vitals 95+ Performance Audit Guarantee",
+  "Core Web Vitals & Mobile Speed Optimization Audit",
   "Google Analytics 4 & Custom Conversion Attribution Tracking",
 ];
 
@@ -62,25 +62,25 @@ const process = [
     desc: "Our rule: nothing gets designed that can't be found, and nothing gets found that can't convert. We research what your customers search for before planning a single page.",
   },
   {
-    title: "ARCHITECTURE",
-    desc: "We map out the information hierarchy, buying journey questions, and technical URL schema.",
+    title: "PLANNING",
+    desc: "We map out the information hierarchy, buying journey questions, and clean URL structure.",
   },
   {
     title: "INTERFACE DESIGN",
-    desc: "We craft custom, high-trust visual designs and interactive component systems with Swiss grid discipline.",
+    desc: "We craft custom, high-trust visual designs and interactive component libraries with clean grid discipline.",
   },
   {
-    title: "ENGINEERING",
-    desc: "We build clean, accessible, ultra-fast Next.js code with headless CMS integration.",
+    title: "DEVELOPMENT",
+    desc: "We build clean, accessible, fast Next.js code with headless CMS integration.",
   },
   {
-    title: "VERIFICATION & LAUNCH",
-    desc: "Rigorous testing across screen resolutions, network throttles, and Core Web Vitals before public release.",
+    title: "TESTING & LAUNCH",
+    desc: "Thorough testing across mobile screens, slow connections, and Core Web Vitals before launch.",
   },
 ];
 
 const measure = [
-  "Google Core Web Vitals (LCP < 1.2s, FID 0, CLS 0)",
+  "Google Core Web Vitals (LCP, INP, CLS)",
   "Inquiry form conversion rate and lead qualification ratio",
   "Organic crawl rate and AI answer engine indexation",
   "Zero downtime and lightning-fast global asset delivery",
@@ -109,7 +109,7 @@ const faqs = [
   },
 ];
 
-const flowNodes = ["RESEARCH", "ARCHITECTURE", "PROTOTYPE", "NEXT.JS CODE", "CONVERSION"];
+const flowNodes = ["RESEARCH", "STRUCTURE", "PROTOTYPE", "NEXT.JS CODE", "CONVERSION"];
 
 export default function WebDevelopmentServicePage() {
   return (
@@ -132,7 +132,7 @@ export default function WebDevelopmentServicePage() {
               Web Design & Next.js Systems<span className="text-[#3B5B72]">.</span>
             </h1>
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed max-w-3xl mb-10">
-              We engineer ultra-fast digital experiences built on Next.js, headless CMS architecture, and meticulous UI/UX that transform passive browsers into qualified commercial enquiries.
+              We build fast websites on Next.js with optional headless CMS and thoughtful UI/UX that turn visitors into qualified enquiries.
             </p>
             <Link
               href="/contact"
@@ -217,7 +217,7 @@ export default function WebDevelopmentServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  HOW WE WORK
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (

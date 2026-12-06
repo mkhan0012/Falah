@@ -62,12 +62,12 @@ export async function GET(request: Request) {
     const info = await transporter.sendMail({
       from: `"Vyoma Media System" <${user}>`,
       to: targetEmail,
-      subject: "⚡ Live Test Email: Titan Mail is Working!",
+      subject: "Live Test Email: Titan Mail is Working!",
       text: `Hello! If you received this email in your inbox, your Titan Mail configuration for Vyoma Media is 100% active and working.\n\nServer: ${host}\nPort: ${port}\nSent at: ${new Date().toISOString()}`,
       html: `
         <div style="font-family: sans-serif; color: #172B3A; max-width: 500px; padding: 24px; border: 1px solid #7899B0; border-radius: 12px;">
-          <h2 style="color: #172B3A; margin-top: 0;">⚡ Titan Mail Verified!</h2>
-          <p>If you are reading this email in your Titan inbox, your website intake configuration is <strong>100% active and functional</strong>.</p>
+          <h2 style="color: #172B3A; margin-top: 0;">Titan Mail Verified!</h2>
+          <p>If you are reading this email in your Titan inbox, your website intake configuration is <strong>active and working</strong>.</p>
           <p style="font-size: 13px; color: #7899B0; font-family: monospace;">Server: ${host} | Port: ${port} | User: ${user}</p>
         </div>
       `,

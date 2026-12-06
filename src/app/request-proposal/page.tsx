@@ -7,7 +7,6 @@ import {
   ArrowRight,
   ArrowLeft,
   Check,
-  Sparkles,
   RotateCcw,
   Home,
 } from "lucide-react";
@@ -38,10 +37,10 @@ function RfpForm() {
 
   const needsOptions = [
     "Brand Positioning & Identity",
-    "High-Converting Web System",
+    "High-Converting Website",
     "Technical SEO & GEO",
     "Performance Marketing & Ads",
-    "Full-Funnel Growth Architecture",
+    "Full-Funnel Growth Retainer",
     "Creative Direction & Motion",
     "Other Custom Solution",
   ];
@@ -151,14 +150,14 @@ function RfpForm() {
         </div>
 
         <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#7899B0]/30 bg-white text-[#172B3A] font-mono text-xs uppercase tracking-widest font-semibold mb-4 shadow-sm">
-          <Sparkles className="w-3.5 h-3.5 text-[#D3A56C]" /> Request Transmitted
+          Request Sent
         </span>
 
         <h3 className="text-2xl md:text-4xl font-display font-extrabold text-[#172B3A] mb-3 uppercase tracking-tight">
           Proposal Inquiry Received.
         </h3>
         <p className="text-[#30383D] font-sans text-sm md:text-base leading-relaxed mb-8">
-          Thank you for providing your project parameters. A partner at VYOMA Media will review your requirements and formulate a bespoke strategic brief within 24 hours.
+          Thank you for sharing your project details. A partner at VYOMA Media will review your requirements and prepare a tailored proposal within 24 hours.
         </p>
 
         <div className="p-6 rounded-2xl bg-[#DCE6EB]/40 border border-[#7899B0]/25 text-left mb-8 space-y-3 font-mono text-xs">
@@ -522,7 +521,7 @@ function RfpForm() {
           className="inline-flex items-center gap-2 bg-[#172B3A] text-white px-8 py-3.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider hover:bg-[#20394c] transition-all disabled:opacity-40 disabled:cursor-not-allowed shadow-md"
         >
           {isSubmitting
-            ? "TRANSMITTING..."
+            ? "SENDING..."
             : step === 4
             ? "SUBMIT PROPOSAL REQUEST"
             : "CONTINUE"}
@@ -539,8 +538,7 @@ export default function RequestProposalPage() {
       <div className="container mx-auto max-w-4xl relative z-10">
         <div className="mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#7899B0]/30 bg-white text-[#172B3A] font-mono text-xs uppercase tracking-widest mb-6 font-semibold shadow-sm">
-            <Sparkles className="w-3.5 h-3.5 text-[#D3A56C]" />
-            <span>STRUCTURED REQUEST FOR PROPOSAL</span>
+            <span>REQUEST FOR PROPOSAL</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-extrabold leading-[0.98] tracking-tight uppercase text-[#172B3A]">
@@ -549,7 +547,7 @@ export default function RequestProposalPage() {
           </h1>
 
           <p className="mt-4 text-[#30383D] font-sans text-base md:text-lg max-w-xl leading-relaxed">
-            Tell us about your brand vision, target commercial outcomes, and timeline. Our leadership team will review your specifications and formulate a bespoke architecture proposal within 24 hours.
+            Tell us about your brand goals, target business outcomes, and timeline. Our team will review your requirements and prepare a clear proposal within 24 hours.
           </p>
         </div>
 

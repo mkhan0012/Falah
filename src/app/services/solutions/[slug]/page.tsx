@@ -1,7 +1,7 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, ArrowRight, CheckCircle2, ChevronRight, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, ArrowRight, CheckCircle2, ChevronRight } from "lucide-react";
 import ServiceSelector from "@/components/sections/ServiceSelector";
 import { solutions } from "@/data/solutions";
 
@@ -49,7 +49,6 @@ export default async function SolutionPage({ params }: Props) {
           {/* Hero Header */}
           <div className="mb-20 md:mb-28 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-              <Sparkles size={12} className="text-[#D3A56C]" />
               <span>{solution.category}</span>
             </div>
 
@@ -86,7 +85,7 @@ export default async function SolutionPage({ params }: Props) {
           <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-6 sm:p-8 mb-20 md:mb-24 overflow-x-auto custom-scrollbar shadow-sm">
             <div className="min-w-max flex items-center gap-4 md:gap-6 justify-start lg:justify-center">
               <span className="text-xs font-mono font-semibold tracking-widest text-[#172B3A] uppercase shrink-0">
-                ✦ {solution.flowLabel}
+                {solution.flowLabel}
               </span>
               {solution.flowNodes.map((node, i) => (
                 <div key={node} className="flex items-center gap-4 md:gap-6 shrink-0">
@@ -110,7 +109,7 @@ export default async function SolutionPage({ params }: Props) {
                   AUDIENCE CALIBRATION
                 </h2>
                 <h3 className="text-2xl sm:text-3xl font-display font-bold text-[#172B3A] mb-8 leading-tight">
-                  This architecture is engineered for teams that:
+                  This service is built for teams that:
                 </h3>
                 <ul className="flex flex-col gap-5">
                   {solution.situations.map((item, i) => (

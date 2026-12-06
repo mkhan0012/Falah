@@ -53,7 +53,7 @@ export default function ExitIntentPopup() {
 
         <div className="flex flex-col gap-6">
           <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-accent uppercase">
-            <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-accent" />
             BEFORE YOU GO
           </div>
 
@@ -81,7 +81,7 @@ export default function ExitIntentPopup() {
               onClick={closePopup}
               className="text-xs font-mono tracking-widest text-background/40 hover:text-background/80 uppercase transition-colors"
             >
-              No thanks, I don&apos;t want more traffic
+              No thanks
             </button>
           </div>
         </div>

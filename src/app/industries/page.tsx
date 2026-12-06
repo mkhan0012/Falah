@@ -1,6 +1,6 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Sparkles, Building2, Stethoscope, Factory, Film, Landmark, ShoppingBag } from "lucide-react";
+import { ArrowUpRight, Building2, Stethoscope, Factory, Film, Landmark, ShoppingBag } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Sectors & Industries | VYOMA Media",
@@ -17,7 +17,7 @@ const industries = [
     href: "/industries/healthcare",
     icon: Stethoscope,
     badge: "Clinical Compliance & Medical Ethics",
-    desc: "Patients search at vulnerable moments. We build content that informs and reassures without exaggerated promises, adhering strictly to medical advertising norms, with frictionless doctor consultation booking.",
+    desc: "Patients search at vulnerable moments. We build content that informs and reassures without exaggerated promises, adhering strictly to medical advertising norms, with straightforward doctor consultation booking.",
     tone: "Reassurance, Clinical Accuracy, Compassion",
   },
   {
@@ -25,8 +25,8 @@ const industries = [
     href: "/industries/real-estate",
     icon: Building2,
     badge: "RERA-Aligned & Transparent",
-    desc: "A home is bought as a future, not just a square-foot floor plan. We tell that architectural story through search, imagery, and ultra-fast landing pages, planned strictly around RERA registration and disclosure norms.",
-    tone: "Architectural Aspiration, Elegance, Security",
+    desc: "A home is bought as a future, not just a square-foot floor plan. We tell that architectural story through search, imagery, and fast landing pages, planned strictly around RERA registration and disclosure norms.",
+    tone: "Architectural Focus, Clarity, Trust",
   },
   {
     title: "INDUSTRIAL & B2B MANUFACTURING",
@@ -41,15 +41,15 @@ const industries = [
     href: "/services/branding",
     icon: ShoppingBag,
     badge: "Repeat Purchase Equity",
-    desc: "We build recognition that turns into repeat demand, so your name feels familiar, organic discoverability is effortless, and the buying experience feels intuitive.",
-    tone: "Brand Distinctiveness, Delight, Frictionless Flow",
+    desc: "We build recognition that turns into repeat demand, so your name feels familiar, organic discoverability is clear, and the buying experience feels intuitive.",
+    tone: "Brand Distinctiveness, Clarity, Smooth Checkout",
   },
   {
     title: "POLITICAL & PUBLIC INTEREST",
     href: "/contact",
     icon: Landmark,
     badge: "ECI Norms & Verified Transparency",
-    desc: "We build clear, truthful messaging and high-concurrency digital architecture, planned around Election Commission and platform guidelines, with your compliance team approving every publication.",
+    desc: "We build clear, truthful messaging and high-traffic campaign websites, planned around Election Commission and platform guidelines, with your compliance team approving every publication.",
     tone: "Conviction, Integrity, Broad Public Clarity",
   },
   {
@@ -68,7 +68,6 @@ export default function IndustriesPage() {
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
         <div className="mb-20 md:mb-24">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
             <span>SECTOR EXPERTISE · HYDERABAD & GLOBAL</span>
           </div>
 

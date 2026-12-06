@@ -2,11 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const options = [
   { problem: "MY BRAND LOOKS OUTDATED", service: "BRAND POSITIONING & DESIGN", route: "/services/branding" },
-  { problem: "MY WEBSITE DOESN'T CONVERT", service: "NEXT.JS WEB ARCHITECTURE", route: "/services/web-development" },
+  { problem: "MY WEBSITE DOESN'T CONVERT", service: "NEXT.JS WEB DEVELOPMENT", route: "/services/web-development" },
   { problem: "PEOPLE CAN'T FIND ME ON GOOGLE", service: "TECHNICAL & LOCAL SEO", route: "/services/seo" },
   { problem: "I NEED MORE QUALIFIED ENQUIRIES", service: "ORGANIC GROWTH SYSTEMS", route: "/services/digital-marketing" },
   { problem: "I WANT TO BUILD FOUNDER REPUTATION", service: "EXECUTIVE PERSONAL BRANDING", route: "/services/personal-branding" },
@@ -22,14 +22,13 @@ export default function ServiceSelector() {
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px]">
         <div className="max-w-2xl mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-4 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
-            <span>INTENT ROUTER</span>
+            <span>WHERE TO START</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight text-[#172B3A] uppercase">
             NOT SURE WHERE TO START?
           </h2>
           <p className="text-sm sm:text-base font-sans text-[#30383D] mt-3">
-            Select your primary commercial bottleneck to review our tailored strategic architecture.
+            Select your primary business bottleneck to review our recommended service focus.
           </p>
         </div>
 

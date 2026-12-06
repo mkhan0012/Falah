@@ -46,7 +46,7 @@ export const solutions: SolutionData[] = [
     ],
     process: [
       { title: "AUDIT", desc: "We map how AI platforms currently answer questions in your industry and where your brand appears." },
-      { title: "STRUCTURE", desc: "We restructure your content architecture around entities, claims, and verifiable facts." },
+      { title: "STRUCTURE", desc: "We organize your site content clearly around entities, claims, and verifiable facts." },
       { title: "OPTIMIZE", desc: "We implement schema markup, E-E-A-T signals, and citation-friendly formatting." },
       { title: "MONITOR", desc: "We track AI citations across ChatGPT, Gemini, Perplexity, and Google AI Overviews." },
       { title: "REFINE", desc: "We continuously adapt strategies as AI platforms evolve their sourcing algorithms." }
@@ -78,10 +78,10 @@ export const solutions: SolutionData[] = [
       "Need to dominate local search results in their target market"
     ],
     whatWeDo: [
-      { title: "TECHNICAL SEO", desc: "We fix site architecture, core web vitals, crawlability, and indexation issues that prevent search engines from understanding your site." },
+      { title: "TECHNICAL SEO", desc: "We fix site structure, Core Web Vitals, crawlability, and indexation issues that prevent search engines from understanding your site." },
       { title: "ON-PAGE OPTIMIZATION", desc: "We align your page titles, meta descriptions, headings, and content with actual search intent and keyword opportunities." },
       { title: "CONTENT STRATEGY", desc: "We build topic clusters and pillar content that establish your authority on subjects your audience actively searches for." },
-      { title: "LOCAL SEO", desc: "We optimize your Google Business Profile, local citations, and location-based content for regional market dominance." }
+      { title: "LOCAL SEO", desc: "We optimize your Google Business Profile, local citations, and location-based content for regional search visibility." }
     ],
     deliverables: [
       "Comprehensive Technical SEO Audit",
@@ -93,7 +93,7 @@ export const solutions: SolutionData[] = [
     process: [
       { title: "AUDIT", desc: "We analyze your site's technical health, content gaps, backlink profile, and current search performance." },
       { title: "STRATEGY", desc: "We define keyword priorities, content roadmaps, and technical remediation plans." },
-      { title: "OPTIMIZE", desc: "We implement technical fixes, optimize existing pages, and restructure content architecture." },
+      { title: "OPTIMIZE", desc: "We implement technical fixes, optimize existing pages, and clean up site structure." },
       { title: "PUBLISH", desc: "We create and deploy search-focused content targeting high-value keyword opportunities." },
       { title: "MEASURE", desc: "We track rankings, impressions, organic traffic, and ultimately, business leads from search." }
     ],
@@ -405,8 +405,8 @@ export const solutions: SolutionData[] = [
     ],
     whatWeDo: [
       { title: "KEYWORD STRATEGY", desc: "We identify high-intent, high-conversion keywords while building comprehensive negative keyword lists to eliminate waste." },
-      { title: "CAMPAIGN ARCHITECTURE", desc: "We structure campaigns, ad groups, and match types for maximum relevance and quality score." },
-      { title: "AD COPYWRITING", desc: "We write compelling search ads with strategic messaging, extensions, and landing page alignment." },
+      { title: "CAMPAIGN STRUCTURE", desc: "We structure campaigns, ad groups, and match types for clear relevance and high quality scores." },
+      { title: "AD COPYWRITING", desc: "We write clear search ads with strategic messaging, extensions, and landing page alignment." },
       { title: "BID MANAGEMENT", desc: "We optimize bidding strategies using automated and manual techniques to maximize conversions at target costs." }
     ],
     deliverables: [
@@ -418,7 +418,7 @@ export const solutions: SolutionData[] = [
     ],
     process: [
       { title: "RESEARCH", desc: "We analyze search demand, competitor ads, and your conversion potential for each keyword cluster." },
-      { title: "BUILD", desc: "We architect campaign structures, write ad copy, and set up comprehensive tracking." },
+      { title: "BUILD", desc: "We build campaign structures, write ad copy, and set up conversion tracking." },
       { title: "LAUNCH", desc: "We deploy campaigns with controlled budgets and close monitoring." },
       { title: "OPTIMIZE", desc: "We refine keywords, bids, ad copy, and audiences based on real conversion data." },
       { title: "SCALE", desc: "We expand successful campaigns to capture more demand while maintaining efficiency." }
@@ -463,7 +463,7 @@ export const solutions: SolutionData[] = [
       "Weekly Optimization & Monthly Reporting"
     ],
     process: [
-      { title: "STRATEGY", desc: "We define campaign objectives, audience segments, and funnel architecture." },
+      { title: "STRATEGY", desc: "We define campaign objectives, audience segments, and funnel structure." },
       { title: "CREATE", desc: "We produce platform-native ad creatives and compelling copy variations." },
       { title: "LAUNCH", desc: "We deploy campaigns with structured testing frameworks across audiences and creatives." },
       { title: "OPTIMIZE", desc: "We analyze performance daily, scaling winners and cutting underperformers." },
@@ -680,7 +680,7 @@ export const solutions: SolutionData[] = [
       "Are launching a new business and need a complete brand identity",
       "Have outgrown their current visual identity and need a rebrand",
       "Have an inconsistent brand presence across digital and physical touchpoints",
-      "Want to command premium pricing through elevated brand perception",
+      "Want to command stronger pricing through better brand perception",
       "Need a cohesive brand system that scales across all applications"
     ],
     whatWeDo: [
@@ -777,10 +777,10 @@ export const solutions: SolutionData[] = [
       "Need a high-speed, mobile-first website built on modern technology"
     ],
     whatWeDo: [
-      { title: "UX RESEARCH", desc: "We study your users, map their journeys, and design information architecture that guides visitors to action." },
-      { title: "UI DESIGN", desc: "We create stunning high-fidelity designs in Figma — every page, component, and interaction designed pixel-perfectly." },
-      { title: "DEVELOPMENT", desc: "We build custom websites using modern frameworks (Next.js, React) for maximum performance and flexibility." },
-      { title: "OPTIMIZATION", desc: "We optimize for speed, accessibility, SEO, and conversion — ensuring your site performs as beautifully as it looks." }
+      { title: "UX RESEARCH", desc: "We study your users, map their journeys, and organize site navigation that guides visitors to action." },
+      { title: "UI DESIGN", desc: "We create clear, high-fidelity designs in Figma—every page and component designed with care." },
+      { title: "DEVELOPMENT", desc: "We build custom websites using modern frameworks (Next.js, React) for speed and flexibility." },
+      { title: "OPTIMIZATION", desc: "We optimize for speed, accessibility, SEO, and conversion so your site works reliably for every visitor." }
     ],
     deliverables: [
       "UX Research & Sitemap",
@@ -791,10 +791,10 @@ export const solutions: SolutionData[] = [
     ],
     process: [
       { title: "DISCOVER", desc: "We understand your business goals, target users, and content requirements." },
-      { title: "ARCHITECT", desc: "We map out site structure, wireframes, and user flow diagrams." },
+      { title: "PLAN", desc: "We map out site structure, wireframes, and user flow diagrams." },
       { title: "DESIGN", desc: "We create the complete visual design with interactive prototypes for your review." },
-      { title: "BUILD", desc: "We develop the website using clean, performant code and modern frameworks." },
-      { title: "LAUNCH", desc: "We test across devices, deploy, and ensure everything runs flawlessly." }
+      { title: "BUILD", desc: "We develop the website using clean, fast code and modern frameworks." },
+      { title: "LAUNCH", desc: "We test across devices, deploy, and confirm everything runs smoothly." }
     ],
     measure: [
       "Page load speed and Core Web Vitals scores",
@@ -813,15 +813,15 @@ export const solutions: SolutionData[] = [
     slug: "graphic-motion-design",
     category: "CREATIVE",
     title: "Graphic & Motion Design",
-    description: "We create visually compelling graphics and motion design — from social media assets and presentations to animated explainers and brand videos — that elevate your brand presence.",
+    description: "We create clear graphic and motion design—from social media assets and presentations to animated explainers and brand videos—that strengthen your brand presence.",
     flowLabel: "VISUAL DESIGN:",
     flowNodes: ["CONCEPT", "DESIGN", "ANIMATE", "DELIVER"],
     situations: [
       "Need professional graphic design for marketing and communications",
       "Want animated explainer videos or motion graphics for their brand",
-      "Have presentations that need to look as premium as their business",
+      "Have presentations that need to look as strong as their business",
       "Need consistent visual content across digital and print channels",
-      "Want to elevate their social media presence with designed content"
+      "Want to improve their social media presence with well-designed content"
     ],
     whatWeDo: [
       { title: "GRAPHIC DESIGN", desc: "We design social media graphics, infographics, brochures, pitch decks, and marketing collateral." },
@@ -870,7 +870,7 @@ export const solutions: SolutionData[] = [
       "Need professional audio editing and mastering for existing content"
     ],
     whatWeDo: [
-      { title: "PODCAST PRODUCTION", desc: "We handle end-to-end podcast production — concept development, recording, editing, mixing, and distribution strategy." },
+      { title: "PODCAST PRODUCTION", desc: "We handle full podcast production—concept development, recording, editing, mixing, and distribution strategy." },
       { title: "SONIC BRANDING", desc: "We create audio logos, brand jingles, notification sounds, and sonic signatures that make your brand instantly recognizable." },
       { title: "VOICEOVER PRODUCTION", desc: "We source professional voice talent and produce broadcast-quality voiceovers for ads, explainers, and IVR systems." },
       { title: "AUDIO ADVERTISING", desc: "We produce audio ads for Spotify, podcast networks, and radio — from script writing to final mastered deliverables." }

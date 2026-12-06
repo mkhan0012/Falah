@@ -3,7 +3,6 @@ import Link from "next/link";
 import { 
   ArrowUpRight, 
   CheckCircle2, 
-  Sparkles, 
   MapPin, 
   ArrowRight
 } from "lucide-react";
@@ -15,7 +14,7 @@ import { generateLocalBusinessSchema, generateBreadcrumbSchema } from "@/lib/seo
 export const metadata: Metadata = {
   title: "Web Design Company in Hyderabad | Custom Next.js Development | VYOMA Media",
   description:
-    "VYOMA Media is an elite web design company in Hyderabad. We build sub-second, conversion-engineered Next.js websites for enterprises, tech firms, and luxury brands.",
+    "VYOMA Media is a web design company in Hyderabad. We build fast, conversion-focused Next.js websites for growing enterprises, tech firms, and real estate brands.",
   keywords: [
     "web design company Hyderabad",
     "web design Hyderabad",
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Web Design Company in Hyderabad | VYOMA Media",
     description:
-      "We design and engineer high-speed Next.js web applications focused on buyer psychology, sub-second latency, and qualified lead conversion.",
+      "We design and develop fast Next.js web applications focused on clear buyer journeys, Core Web Vitals, and qualified lead conversion.",
     url: "https://vyomamedia.co.in/web-design-company-hyderabad",
     siteName: "Vyoma Media",
     locale: "en_IN",
@@ -43,7 +42,7 @@ export default function WebDesignHyderabad() {
   const localSchema = generateLocalBusinessSchema({
     title: "VYOMA Media — Web Design Company in Hyderabad",
     description:
-      "Premier web design and Next.js engineering company based in Hyderabad, building sub-second commercial digital experiences.",
+      "Web design and Next.js development company in Hyderabad building fast, commercial digital experiences.",
     url: "https://vyomamedia.co.in/web-design-company-hyderabad",
   });
 
@@ -73,32 +72,32 @@ export default function WebDesignHyderabad() {
       { "@type": "AdministrativeArea", name: "Telangana" },
     ],
     description:
-      "Bespoke web design, high-craft UI/UX architecture, and modern Next.js serverless engineering engineered for fast mobile rendering and high lead conversion.",
+      "Custom web design, clean UI/UX structure, and modern Next.js development built for fast mobile loading and reliable lead conversion.",
   };
 
   const hyderabadHubs = [
     {
       area: "HITEC City & Madhapur",
-      desc: "B2B SaaS platforms, deep tech enterprises, and venture-backed startups needing high-speed frontend architecture.",
+      desc: "B2B SaaS platforms, tech companies, and funded startups needing a fast, reliable frontend.",
     },
     {
       area: "Financial District & Gachibowli",
-      desc: "Corporate headquarters, asset management institutions, and fintech entities requiring bank-grade security and prestige design.",
+      desc: "Corporate headquarters, asset management firms, and fintech entities requiring clear security and trust signals.",
     },
     {
       area: "Jubilee Hills & Banjara Hills",
-      desc: "Luxury real estate developers, aesthetic healthcare clinics, and premier lifestyle brands seeking editorial aesthetics.",
+      desc: "Real estate developers, specialty healthcare clinics, and consumer brands seeking clean editorial design.",
     },
     {
       area: "Secunderabad & Sanathnagar",
-      desc: "Industrial engineering exporters, heavy manufacturing conglomerates, and commercial logistics firms modernizing sales pipelines.",
+      desc: "Industrial exporters, heavy manufacturers, and logistics firms modernizing online enquiry flows.",
     },
   ];
 
   const processSteps = [
     {
       step: "01",
-      title: "Commercial Intent & Information Architecture",
+      title: "Commercial Intent & Site Structure",
       desc: "We analyze buyer psychology, category competitors, and conversion pathways before opening Figma. Every page has a single commercial objective.",
     },
     {
@@ -113,8 +112,8 @@ export default function WebDesignHyderabad() {
     },
     {
       step: "04",
-      title: "Core Web Vitals & GEO Technical Launch",
-      desc: "Rigorous 100/100 Lighthouse audits, schema verification, security header hardening, and analytics attribution setup.",
+      title: "Core Web Vitals & SEO Launch",
+      desc: "PageSpeed checks, schema setup, security headers, and enquiry analytics configuration.",
     },
   ];
 
@@ -152,8 +151,7 @@ export default function WebDesignHyderabad() {
           {/* Hero Section */}
           <div className="mb-20 md:mb-28 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-xs">
-              <Sparkles size={12} className="text-[#D3A56C]" />
-              <span>HYDERABAD · INDIA // NEXT.JS DIGITAL SYSTEMS</span>
+              <span>HYDERABAD · INDIA · NEXT.JS WEB DESIGN</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[0.98]">
@@ -161,7 +159,7 @@ export default function WebDesignHyderabad() {
             </h1>
 
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed mb-10 max-w-3xl">
-              We design and engineer high-speed Next.js web applications focused on buyer psychology, sub-second latency, and qualified lead conversion for Hyderabad enterprises and global brands.
+              We design and build fast Next.js web applications focused on clear buyer journeys, Core Web Vitals, and qualified lead conversion for Hyderabad companies and global brands.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -186,12 +184,12 @@ export default function WebDesignHyderabad() {
           {/* Quick Metrics Bar */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs mb-20">
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">100/100</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">Core Web Vitals</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">Next.js</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">Modern React Framework</div>
             </div>
             <div className="p-4 md:border-r border-[#7899B0]/15">
-              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">&lt; 0.8s</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">First Contentful Paint</div>
+              <div className="text-2xl sm:text-3xl font-display font-black text-[#D3A56C]">1.4 s</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">Mobile FCP (Live Test)</div>
             </div>
             <div className="p-4 border-r border-[#7899B0]/15 last:border-none">
               <div className="text-2xl sm:text-3xl font-display font-black text-[#172B3A]">0%</div>
@@ -199,7 +197,7 @@ export default function WebDesignHyderabad() {
             </div>
             <div className="p-4">
               <div className="text-2xl sm:text-3xl font-display font-black text-[#3B5B72]">SSR + ISR</div>
-              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">Next.js Edge Delivery</div>
+              <div className="text-xs font-mono uppercase text-[#3B5B72] font-semibold tracking-wider mt-1">Fast Page Delivery</div>
             </div>
           </div>
 
@@ -207,7 +205,7 @@ export default function WebDesignHyderabad() {
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] font-semibold uppercase tracking-wider mb-4">
-                COMMERCIAL ARCHITECTURE COMPARISON
+                WEB PLATFORM COMPARISON
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
                 Why Hyderabad Businesses Choose Custom Next.js Over WordPress.
@@ -228,11 +226,11 @@ export default function WebDesignHyderabad() {
                 <ul className="space-y-4 text-sm text-[#30383D]">
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>Sub-second TTFB:</strong> Hosted on global serverless edges with automated image compression and zero render-blocking scripts.</span>
+                    <span><strong>Fast Edge Delivery:</strong> Hosted on edge servers with automated image optimization and minimal render-blocking scripts.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
-                    <span><strong>100% Bespoke Code:</strong> Written in modular TypeScript and Tailwind CSS, tailored directly to your commercial conversion flow.</span>
+                    <span><strong>100% Custom Code:</strong> Written in modular TypeScript and Tailwind CSS, tailored directly to your buyer conversion flow.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-[#172B3A] shrink-0 mt-0.5" />
@@ -290,7 +288,7 @@ export default function WebDesignHyderabad() {
                 <div key={step.step} className="p-7 rounded-3xl bg-white border border-[#7899B0]/25 shadow-xs flex flex-col justify-between">
                   <div>
                     <div className="text-xs font-mono font-bold text-[#D3A56C] uppercase tracking-widest mb-4">
-                      PHASE // {step.step}
+                      PHASE {step.step}
                     </div>
                     <h3 className="font-display font-bold text-lg text-[#172B3A] mb-3 leading-snug">
                       {step.title}
@@ -315,7 +313,7 @@ export default function WebDesignHyderabad() {
                 Web Systems Built for Hyderabad’s Flagship Sectors.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                Whether you are a B2B SaaS startup in Madhapur or a legacy industrial manufacturing enterprise in Secunderabad, we build the digital infrastructure that elevates your commercial credibility.
+                Whether you are a B2B SaaS startup in Madhapur or a legacy industrial manufacturing company in Secunderabad, we build websites that sharpen your commercial credibility.
               </p>
             </div>
 
@@ -345,7 +343,7 @@ export default function WebDesignHyderabad() {
                   A High-Speed Website Is Only 1 Part of the Equation.
                 </h3>
                 <p className="text-sm sm:text-base text-[#DCE6EB] leading-relaxed">
-                  Combine your custom web design with our proprietary search engine dominance and category brand positioning for compounding market leadership.
+                  Pair your custom web design with focused SEO and clear brand positioning for lasting organic growth.
                 </p>
               </div>
 
@@ -359,7 +357,7 @@ export default function WebDesignHyderabad() {
                       Digital Marketing Hyderabad →
                     </h4>
                     <p className="text-xs text-[#DCE6EB] font-sans">
-                      Escape rented ads with compounding organic acquisition systems.
+                      Reduce rented ad dependency with owned organic acquisition channels.
                     </p>
                   </div>
                   <div className="mt-4 flex justify-end">
@@ -376,7 +374,7 @@ export default function WebDesignHyderabad() {
                       SEO Agency Hyderabad →
                     </h4>
                     <p className="text-xs text-[#DCE6EB] font-sans">
-                      Drive compounding organic pipeline from Google & AI search.
+                      Generate steady organic enquiries from Google & AI search.
                     </p>
                   </div>
                   <div className="mt-4 flex justify-end">

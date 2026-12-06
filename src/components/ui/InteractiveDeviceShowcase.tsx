@@ -3,7 +3,7 @@
 import { useState, useRef, MouseEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Laptop, Smartphone, ExternalLink, Sparkles, ArrowRight } from "lucide-react";
+import { Laptop, Smartphone, ExternalLink, ArrowRight } from "lucide-react";
 
 interface ShowcaseProject {
   id: string;
@@ -16,9 +16,9 @@ interface ShowcaseProject {
   mobileImage: string;
   liveUrl: string;
   slug: string;
-  metrics: {
-    speed: string;
-    gain: string;
+  isConcept: boolean;
+  details: {
+    focus: string;
     deliverables: string;
   };
 }
@@ -29,16 +29,17 @@ const showcaseProjects: ShowcaseProject[] = [
     name: "Bharat Hydraulics",
     client: "BHARAT HYDRAULICS",
     sector: "Industrial / Manufacturing",
-    thesis: "FROM WORKSHOP → DIGITAL SYSTEM",
-    description: "Transformed an offline precision manufacturing enterprise into an organized digital catalog with direct technical procurement RFP routing.",
+    thesis: "FROM WORKSHOP TO DIGITAL CATALOGUE",
+    description:
+      "Organized an industrial manufacturer's capabilities into a clear, searchable website with direct quote and WhatsApp enquiry flows.",
     desktopImage: "/images/mockups/bharat.jpg",
     mobileImage: "/images/mockups/bharat-mobile.jpg",
     liveUrl: "https://www.bharathydraulics.site/",
     slug: "bharat-hydraulics",
-    metrics: {
-      speed: "0.38s Next.js Load",
-      gain: "+340% Organic Inbound RFPs",
-      deliverables: "Next.js App Router · Technical Catalog · SEO Architecture",
+    isConcept: false,
+    details: {
+      focus: "Client Project · Industrial B2B Website & SEO",
+      deliverables: "Next.js App Router · Product Catalogue · Technical SEO",
     },
   },
   {
@@ -46,15 +47,16 @@ const showcaseProjects: ShowcaseProject[] = [
     name: "NovaZen Healthcare",
     client: "NOVAZEN BIOTECH",
     sector: "Pharmaceutical / Clinics",
-    thesis: "FROM PRODUCT → TRUST",
-    description: "Architected clinical trust architecture and patient consultation scheduling strictly aligned with medical advertising norms.",
+    thesis: "FROM PRODUCT TO TRUST",
+    description:
+      "Concept website exploring clear clinical information and patient-friendly consultation booking.",
     desktopImage: "/images/mockups/novazen.jpg",
     mobileImage: "/images/mockups/novazen-mobile.jpg",
     liveUrl: "https://novazen.vercel.app/",
     slug: "novazen",
-    metrics: {
-      speed: "100/100 Core Web Vitals",
-      gain: "Zero Ad Spend Dependency",
+    isConcept: true,
+    details: {
+      focus: "Concept Project · Healthcare & Pharma UI",
       deliverables: "Clinical Information Hierarchy · Patient Privacy · Schema",
     },
   },
@@ -62,17 +64,18 @@ const showcaseProjects: ShowcaseProject[] = [
     id: "velora",
     name: "Velora Luxury Real Estate",
     client: "VELORA ESTATES",
-    sector: "Ultra-Luxury Real Estate",
-    thesis: "FROM PROPERTY → DESIRE",
-    description: "Engineered an editorial architectural showcase replacing transactional listing cliches with private viewing consultation funnels.",
+    sector: "Real Estate",
+    thesis: "FROM PROPERTY TO DESIRE",
+    description:
+      "Concept website exploring calm architectural storytelling and straightforward private viewing enquiries.",
     desktopImage: "/images/mockups/velora.jpg",
     mobileImage: "/images/mockups/velora-mobile.jpg",
     liveUrl: "https://velora-alpha-eight.vercel.app/",
     slug: "velora",
-    metrics: {
-      speed: "Sub-Second Spatial UI",
-      gain: "High-Ticket Private Inbound",
-      deliverables: "Architectural Visual Systems · VIP Scheduling · RERA Compliance",
+    isConcept: true,
+    details: {
+      focus: "Concept Project · Real Estate Showcase",
+      deliverables: "Visual Direction · Floor Plan Flow · Enquiry Form",
     },
   },
 ];
@@ -80,8 +83,7 @@ const showcaseProjects: ShowcaseProject[] = [
 export default function InteractiveDeviceShowcase() {
   const [selectedProjectId, setSelectedProjectId] = useState<string>("bharat");
   const [deviceMode, setDeviceMode] = useState<"desktop" | "mobile">("desktop");
-  
-  // Parallax Tilt State
+
   const [tilt, setTilt] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -91,13 +93,12 @@ export default function InteractiveDeviceShowcase() {
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
     if (!cardRef.current) return;
     const rect = cardRef.current.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5; // -0.5 to 0.5
-    const y = (e.clientY - rect.top) / rect.height - 0.5; // -0.5 to 0.5
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
 
-    // Max 10 deg rotation
     setTilt({
-      x: -(y * 14),
-      y: x * 14,
+      x: -(y * 10),
+      y: x * 10,
     });
   };
 
@@ -112,7 +113,7 @@ export default function InteractiveDeviceShowcase() {
 
   return (
     <div className="w-full space-y-8 font-sans">
-      {/* Top Controller Bar: Client Selector & Device Switcher */}
+      {/* Top Controller Bar */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-4 p-3 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
         {/* Project Selector Pills */}
         <div className="flex flex-wrap items-center gap-1.5 w-full lg:w-auto">
@@ -131,12 +132,21 @@ export default function InteractiveDeviceShowcase() {
               >
                 <span className="text-[10px] opacity-60">0{idx + 1}</span>
                 <span>{proj.name}</span>
+                {proj.isConcept && (
+                  <span
+                    className={`text-[9px] px-1.5 py-0.5 rounded font-semibold ${
+                      isSelected ? "bg-[#FEB005]/20 text-[#FEB005]" : "bg-[#DCE6EB] text-[#172B3A]"
+                    }`}
+                  >
+                    Concept Project
+                  </span>
+                )}
               </button>
             );
           })}
         </div>
 
-        {/* Device Switcher (Desktop vs Mobile) */}
+        {/* Device Switcher */}
         <div className="flex items-center gap-1 bg-[#F1F3F1] p-1 rounded-xl border border-[#7899B0]/20 self-end lg:self-auto shrink-0">
           <button
             type="button"
@@ -146,11 +156,10 @@ export default function InteractiveDeviceShowcase() {
                 ? "bg-white text-[#172B3A] shadow-xs"
                 : "text-[#3B5B72] hover:text-[#172B3A]"
             }`}
-            aria-label="View on MacBook Pro"
+            aria-label="Desktop preview"
           >
             <Laptop size={14} />
-            <span className="hidden sm:inline">MacBook Pro M3</span>
-            <span className="sm:hidden">Desktop</span>
+            <span>Desktop</span>
           </button>
           <button
             type="button"
@@ -160,39 +169,26 @@ export default function InteractiveDeviceShowcase() {
                 ? "bg-white text-[#172B3A] shadow-xs"
                 : "text-[#3B5B72] hover:text-[#172B3A]"
             }`}
-            aria-label="View on iPhone 16 Pro"
+            aria-label="Mobile preview"
           >
             <Smartphone size={14} />
-            <span className="hidden sm:inline">iPhone 16 Pro</span>
-            <span className="sm:hidden">Mobile</span>
+            <span>Mobile</span>
           </button>
         </div>
       </div>
 
-      {/* 3D Interactive Mockup Stage */}
+      {/* Mockup Stage */}
       <div
         className="relative w-full rounded-3xl bg-gradient-to-b from-[#172B3A] to-[#111e28] p-6 sm:p-10 md:p-14 overflow-hidden border border-[#7899B0]/30 shadow-2xl flex flex-col items-center justify-center min-h-[460px] md:min-h-[580px]"
         style={{ perspective: "1400px" }}
       >
-        {/* Atmospheric Ambient Lighting Gradients */}
-        <div className="absolute top-0 -left-1/4 w-96 h-96 rounded-full bg-[#7899B0]/15 blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 -right-1/4 w-96 h-96 rounded-full bg-[#D3A56C]/10 blur-3xl pointer-events-none" />
-
-        {/* Architectural Grid Watermark */}
-        <div
-          className="absolute inset-0 opacity-[0.04] pointer-events-none"
-          style={{
-            backgroundImage: "radial-gradient(#F1F3F1 1px, transparent 1px)",
-            backgroundSize: "24px 24px",
-          }}
-        />
-
         {/* Header HUD inside the Stage */}
         <div className="w-full flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-8 z-10">
           <div className="space-y-1">
             <div className="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.2em] text-[#D3A56C] font-semibold">
-              <Sparkles size={12} />
-              <span>{activeProject.thesis}</span>
+              <span>{activeProject.isConcept ? "CONCEPT PROJECT" : "CLIENT PROJECT"}</span>
+              <span>·</span>
+              <span>{activeProject.sector}</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-display font-extrabold text-[#F1F3F1] uppercase">
               {activeProject.name}
@@ -206,165 +202,105 @@ export default function InteractiveDeviceShowcase() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-mono text-[#F1F3F1] transition-all hover:border-[#D3A56C]"
             >
-              <span>Verified Deployment ↗</span>
+              <span>{activeProject.isConcept ? "Open Concept Demo ↗" : "Open Live Website ↗"}</span>
               <ExternalLink size={12} className="text-[#93B2C8]" />
             </a>
           </div>
         </div>
 
-        {/* 3D Parallax Tilt Device Frame */}
+        {/* Device Frame */}
         <div
           ref={cardRef}
           onMouseMove={handleMouseMove}
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
-          className="relative z-10 w-full max-w-4xl flex items-center justify-center cursor-grab active:cursor-grabbing transition-transform duration-200 ease-out"
+          className="relative z-10 w-full max-w-4xl flex items-center justify-center transition-transform duration-200 ease-out"
           style={{
             transform: `rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)`,
             transformStyle: "preserve-3d",
           }}
         >
           {deviceMode === "desktop" ? (
-            /* ========================================================
-               DESKTOP: MacBook Pro M3 Spatial Chassis
-               ======================================================== */
             <div className="relative w-full max-w-[820px] transition-all duration-500">
-              {/* Screen Shell */}
               <div className="relative bg-[#0d1419] rounded-t-2xl sm:rounded-t-3xl pt-3 px-3 sm:pt-4 sm:px-4 border-t-2 border-x-2 border-[#455866]/40 shadow-[0_30px_90px_rgba(0,0,0,0.7)]">
-                {/* Camera Housing Notch */}
-                <div className="absolute top-1 left-1/2 -translate-x-1/2 w-16 h-3 bg-black rounded-b-md z-30 flex items-center justify-center">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#172B3A] border border-white/20" />
-                </div>
-
-                {/* Display Screen with Image */}
                 <div className="relative aspect-[16/10] w-full rounded-t-lg sm:rounded-t-xl overflow-hidden bg-black border border-white/10">
                   <Image
                     src={activeProject.desktopImage}
-                    alt={`${activeProject.name} desktop interface deployment`}
+                    alt={`${activeProject.name} desktop preview`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 820px"
-                    className="object-cover object-top transition-transform duration-700 ease-out hover:scale-[1.02]"
+                    className="object-cover object-top"
                     priority
                   />
-
-                  {/* Dynamic Glare Reflection */}
                   {isHovering && (
                     <div
-                      className="absolute inset-0 pointer-events-none mix-blend-overlay opacity-30 transition-opacity duration-300"
+                      className="absolute inset-0 pointer-events-none mix-blend-overlay opacity-25 transition-opacity duration-300"
                       style={{
-                        background: `radial-gradient(circle at ${(tilt.y + 10) * 5}% ${(-tilt.x + 10) * 5}%, rgba(255,255,255,0.7) 0%, transparent 60%)`,
+                        background: `radial-gradient(circle at ${(tilt.y + 10) * 5}% ${(-tilt.x + 10) * 5}%, rgba(255,255,255,0.6) 0%, transparent 60%)`,
                       }}
                     />
                   )}
-
-                  {/* Live Floating Badge over Screen */}
-                  <div className="absolute bottom-3 left-3 z-20 pointer-events-none hidden sm:inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-mono text-[#F1F3F1]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#D3A56C] animate-pulse" />
-                    <span>{activeProject.metrics.speed}</span>
-                  </div>
                 </div>
               </div>
-
-              {/* MacBook Bottom Base / Chin / Trackpad Notch */}
               <div className="relative h-4 sm:h-5 bg-gradient-to-b from-[#243542] via-[#1a2832] to-[#0f171d] rounded-b-xl sm:rounded-b-2xl border-b border-x border-[#455866]/40 shadow-xl flex items-start justify-center">
                 <div className="w-20 sm:w-28 h-1.5 bg-[#0a0f13] rounded-b-md" />
               </div>
             </div>
           ) : (
-            /* ========================================================
-               MOBILE: iPhone 16 Pro Titanium Spatial Chassis
-               ======================================================== */
             <div className="relative w-[280px] sm:w-[320px] transition-all duration-500 my-2">
-              {/* Outer Titanium Chassis Frame */}
               <div className="relative bg-[#0d1419] rounded-[48px] p-3.5 border-4 border-[#455866]/50 shadow-[0_30px_90px_rgba(0,0,0,0.8)]">
-                {/* Side Button Accents */}
-                <div className="absolute -left-1.5 top-24 w-1 h-10 bg-[#344654] rounded-l-md" />
-                <div className="absolute -left-1.5 top-36 w-1 h-10 bg-[#344654] rounded-l-md" />
-                <div className="absolute -right-1.5 top-28 w-1 h-14 bg-[#344654] rounded-r-md" />
-
-                {/* Display Screen */}
                 <div className="relative aspect-[9/19.5] w-full rounded-[38px] overflow-hidden bg-black border border-white/10">
-                  {/* Dynamic Island Cutout */}
-                  <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-20 h-5 bg-black rounded-full z-30 flex items-center justify-between px-2.5">
-                    <div className="w-2 h-2 rounded-full bg-[#172B3A] border border-white/10" />
-                    <div className="w-1.5 h-1.5 rounded-full bg-blue-500/60" />
-                  </div>
-
-                  {/* Mobile Screen Mockup */}
                   <Image
                     src={activeProject.mobileImage}
-                    alt={`${activeProject.name} mobile responsive design`}
+                    alt={`${activeProject.name} mobile preview`}
                     fill
                     sizes="320px"
-                    className="object-cover object-top transition-transform duration-700 ease-out hover:scale-[1.03]"
+                    className="object-cover object-top"
                   />
-
-                  {/* Dynamic Glare Reflection */}
-                  {isHovering && (
-                    <div
-                      className="absolute inset-0 pointer-events-none mix-blend-overlay opacity-30 transition-opacity duration-300"
-                      style={{
-                        background: `radial-gradient(circle at ${(tilt.y + 10) * 5}% ${(-tilt.x + 10) * 5}%, rgba(255,255,255,0.7) 0%, transparent 60%)`,
-                      }}
-                    />
-                  )}
-
-                  {/* Floating Metric Badge */}
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 pointer-events-none w-[90%] text-center py-1.5 px-2 rounded-xl bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-mono text-[#DCE6EB]">
-                    <span>{activeProject.metrics.speed}</span>
-                  </div>
                 </div>
               </div>
             </div>
           )}
         </div>
-
-        {/* Tactile Interaction Hint */}
-        <div className="mt-8 z-10 text-center">
-          <span className="text-[11px] font-mono text-[#93B2C8] uppercase tracking-wider flex items-center justify-center gap-1.5">
-            <Sparkles size={12} className="text-[#FEB005]" />
-            <span>Move cursor over device for 3D parallax spatial inspection</span>
-          </span>
-        </div>
       </div>
 
-      {/* Case Study Context & Deliverable Breakdown Bar */}
+      {/* Context Breakdown Bar */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
           <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
-            CORE GAIN // BUSINESS OUTCOME
+            PROJECT TYPE
           </span>
           <p className="text-sm sm:text-base font-display font-bold text-[#172B3A]">
-            {activeProject.metrics.gain}
+            {activeProject.details.focus}
           </p>
         </div>
 
         <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
           <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
-            ENGINEERING & PERFORMANCE
+            WHAT WAS BUILT
           </span>
           <p className="text-sm sm:text-base font-display font-bold text-[#172B3A]">
-            {activeProject.metrics.speed}
+            {activeProject.details.deliverables}
           </p>
         </div>
 
         <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs flex items-center justify-between">
           <div>
             <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
-              FULL ARCHITECTURE AUDIT
+              DETAILS
             </span>
             <Link
               href={`/work/${activeProject.slug}`}
               className="text-xs sm:text-sm font-mono font-bold text-[#172B3A] hover:text-[#3B5B72] uppercase tracking-wider inline-flex items-center gap-1 transition-colors"
             >
-              <span>Explore Case Study</span>
+              <span>{activeProject.isConcept ? "View Concept Case Study" : "Read Case Study"}</span>
               <ArrowRight size={14} />
             </Link>
           </div>
           <Link
             href={`/work/${activeProject.slug}`}
             className="w-9 h-9 rounded-full bg-[#172B3A] text-white flex items-center justify-center hover:bg-[#3B5B72] transition-colors shadow-xs"
-            aria-label={`Open ${activeProject.name} case study`}
+            aria-label={`Open ${activeProject.name}`}
           >
             <ArrowRight size={16} />
           </Link>

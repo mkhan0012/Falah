@@ -79,15 +79,26 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
     }
 
     // 2. Strict validation & bounds
-    if (!data.name || !data.email || !data.message) {
-      return { success: false, error: "Missing required fields." };
+    const isSummit = (data.source || "").toLowerCase().includes("summit");
+
+    if (isSummit) {
+      if (!data.name || !data.phone || !data.website) {
+        return { success: false, error: "Please enter your name, WhatsApp number, and website or Instagram link." };
+      }
+      if (!data.message) {
+        data.message = `Invest Telangana summit audit request for ${data.website}`;
+      }
+    } else {
+      if (!data.name || !data.email || !data.message) {
+        return { success: false, error: "Missing required fields." };
+      }
     }
 
     if (data.name.length > 100) {
       return { success: false, error: "Name must be under 100 characters." };
     }
 
-    if (!isValidEmail(data.email)) {
+    if (data.email && !isValidEmail(data.email)) {
       return { success: false, error: "Please enter a valid email address." };
     }
 
@@ -132,7 +143,10 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
       }
     }
 
-    const emailLimit = rateLimit(`email:${data.email.toLowerCase()}`, 3, 60000);
+    const limitKey = data.email
+      ? `email:${data.email.toLowerCase()}`
+      : `phone:${(data.phone || data.name).toLowerCase()}`;
+    const emailLimit = rateLimit(limitKey, 3, 60000);
     if (!emailLimit.success) {
       return { success: false, error: "Too many requests. Please wait a minute before trying again.", rateLimited: true };
     }
@@ -140,7 +154,11 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
     // 4. Official Company Destination Email
     const officialCompanyEmail = process.env.CONTACT_EMAIL || siteConfig.contact.email || "info@vyomamedia.co.in";
     const isRfp = (data.source || "").toLowerCase().includes("rfp") || (data.source || "").toLowerCase().includes("proposal");
-    const submissionType = isRfp ? "RFP Proposal Request" : "Start a Project Brief";
+    const submissionType = isSummit
+      ? "summit"
+      : isRfp
+      ? "RFP Proposal Request"
+      : "Start a Project Brief";
 
     const SMTP_HOST = process.env.SMTP_HOST || 'smtpout.secureserver.net';
     const SMTP_PORT = process.env.SMTP_PORT || 465;
@@ -148,7 +166,7 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
     const SMTP_PASS = process.env.SMTP_PASS;
 
     if (!SMTP_USER || !SMTP_PASS) {
-      console.warn('⚠️ SMTP credentials not configured (SMTP_USER / SMTP_PASS). Submission logged to fallback storage.');
+      console.warn('SMTP credentials not configured (SMTP_USER / SMTP_PASS). Submission logged to fallback storage.');
       console.log(`[${submissionType.toUpperCase()}] From: ${data.name} <${data.email}> | Company: ${data.company || 'N/A'} | Target: ${officialCompanyEmail}`);
       await saveFailedSubmission('contact', { ...data, destinationEmail: officialCompanyEmail, submissionType });
       return { success: true, simulated: true };
@@ -175,14 +193,16 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
     const mailOptions = {
       from: `"Vyoma Media Intake" <${SMTP_USER}>`,
       to: officialCompanyEmail,
-      replyTo: data.email,
-      subject: `[${submissionType.toUpperCase()}] ${sanitizeHeader(data.name)} [${sanitizeHeader(data.company || 'Independent')}]`,
-      text: `TYPE: ${submissionType}\n\nClient Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone || 'N/A'}\nCompany: ${data.company || 'N/A'}\nWebsite: ${data.website || 'N/A'}\nScope / Services: ${data.needs.join(', ') || 'N/A'}\nBudget / Capital: ${data.budget || 'N/A'}\nTimeline: ${data.timeline || 'N/A'}\n\nStrategic Brief / Message:\n${data.message}`,
+      ...(data.email ? { replyTo: data.email } : {}),
+      subject: isSummit
+        ? `[summit] Free Audit: ${sanitizeHeader(data.name)} [${sanitizeHeader(data.company || 'Delegate')}]`
+        : `[${submissionType.toUpperCase()}] ${sanitizeHeader(data.name)} [${sanitizeHeader(data.company || 'Independent')}]`,
+      text: `TYPE: ${submissionType}\n\nClient Name: ${data.name}\nEmail: ${data.email || 'N/A'}\nPhone / WhatsApp: ${data.phone || 'N/A'}\nCompany: ${data.company || 'N/A'}\nWebsite / Instagram: ${data.website || 'N/A'}\nScope / Services: ${data.needs.join(', ') || 'N/A'}\nBudget / Capital: ${data.budget || 'N/A'}\nTimeline: ${data.timeline || 'N/A'}\n\nNotes:\n${data.message}`,
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #172B3A; max-width: 620px; line-height: 1.6; margin: 0 auto; border: 1px solid #7899B0; border-radius: 12px; overflow: hidden;">
           <div style="background-color: #172B3A; color: #F1F3F1; padding: 24px 28px;">
             <span style="font-size: 11px; font-family: monospace; letter-spacing: 0.1em; color: #D3A56C; text-transform: uppercase; font-weight: bold;">
-              ${isRfp ? "★ RFP / REQUEST FOR PROPOSAL" : "✦ NEW PROJECT INQUIRY // START A PROJECT"}
+              ${isSummit ? "SUMMIT · FREE ONLINE PRESENCE AUDIT" : isRfp ? "RFP / REQUEST FOR PROPOSAL" : "NEW PROJECT INQUIRY"}
             </span>
             <h1 style="margin: 8px 0 0; font-size: 22px; color: #F1F3F1; font-weight: bold; letter-spacing: -0.02em;">
               ${escapeHtml(data.name)} ${data.company ? `— ${escapeHtml(data.company)}` : ""}
@@ -197,7 +217,7 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
               </tr>
               <tr>
                 <td style="padding: 8px 0; color: #7899B0; font-weight: 600;">Work Email:</td>
-                <td style="padding: 8px 0;"><a href="mailto:${escapeHtml(data.email)}" style="color: #172B3A; font-weight: bold; text-decoration: underline;">${escapeHtml(data.email)}</a></td>
+                <td style="padding: 8px 0;">${data.email ? `<a href="mailto:${escapeHtml(data.email)}" style="color: #172B3A; font-weight: bold; text-decoration: underline;">${escapeHtml(data.email)}</a>` : "Not provided"}</td>
               </tr>
               <tr>
                 <td style="padding: 8px 0; color: #7899B0; font-weight: 600;">Phone / WhatsApp:</td>
@@ -247,8 +267,8 @@ export async function submitContact(rawInput: ContactFormData | FormData) {
       console.log(`[SMTP SUCCESS] Dispatched email ID: ${sendResult.messageId} to ${officialCompanyEmail}`);
     } catch (emailError: unknown) {
       const err = emailError as { code?: string; message?: string; response?: string };
-      console.error("❌ SMTP Error while sending contact email:", err.message || emailError);
-      console.error("❌ Error Code:", err.code, "Response:", err.response);
+      console.error("SMTP Error while sending contact email:", err.message || emailError);
+      console.error("Error Code:", err.code, "Response:", err.response);
       await saveFailedSubmission('contact', { ...data, destinationEmail: officialCompanyEmail, submissionType, error: err.message });
       return { success: true, fallback: true };
     }

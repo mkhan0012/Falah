@@ -61,7 +61,7 @@ export default function SelectedWork({ limit }: { limit?: number }) {
         <div ref={headerRef} className="mb-20 md:mb-32 grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
           <div className="md:col-span-8">
             <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-4 block">
-              PORTFOLIO // SELECTED WORK
+              PORTFOLIO · SELECTED WORK
             </span>
             <h2 className="text-5xl md:text-[5rem] font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
               SELECTED WORK
@@ -149,7 +149,7 @@ function CaseStudyDisplay({ project, index }: { project: Project; index: number 
           </div>
 
           <div className="pb-6">
-            <h4 className="text-[10px] font-mono tracking-widest uppercase text-graphite/60 mb-2">SYSTEM ARCHITECTURE</h4>
+            <h4 className="text-[10px] font-mono tracking-widest uppercase text-graphite/60 mb-2">WHAT WE BUILT</h4>
             <p className="text-base text-graphite/80 font-sans leading-relaxed">
               {project.description}
             </p>

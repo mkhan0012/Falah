@@ -5,7 +5,7 @@ import gsap from "gsap";
 
 const tickerItems = [
   "BRAND STRATEGY",
-  "UI/UX ARCHITECTURE",
+  "UI/UX DESIGN",
   "GENERATIVE ENGINE OPTIMIZATION (GEO)",
   "TECHNICAL SEO",
   "PERFORMANCE CREATIVE",
@@ -44,7 +44,7 @@ export default function KineticTicker() {
               <span className="text-xs sm:text-sm font-mono font-medium tracking-[0.2em] text-[#9CA3AF] hover:text-[#D4FF00] transition-colors cursor-default">
                 {item}
               </span>
-              <span className="text-[#D4FF00] text-xs select-none">✦</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#D4FF00] select-none" />
             </div>
           ))}
 
@@ -54,7 +54,7 @@ export default function KineticTicker() {
               <span className="text-xs sm:text-sm font-mono font-medium tracking-[0.2em] text-[#9CA3AF] hover:text-[#D4FF00] transition-colors cursor-default">
                 {item}
               </span>
-              <span className="text-[#D4FF00] text-xs select-none">✦</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#D4FF00] select-none" />
             </div>
           ))}
         </div>

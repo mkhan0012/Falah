@@ -13,13 +13,13 @@ export default function ProjectPageClient({ params }: { params: { slug: string }
   if (!project) {
     return (
       <div className="min-h-screen bg-cloud-white text-deep-atmosphere flex flex-col items-center justify-center px-6 text-center">
-        <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-4">
-          404 // CASE STUDY
-        </span>
-        <h1 className="text-3xl sm:text-5xl font-display font-bold mb-6 uppercase">Case Study Not Found</h1>
-        <p className="text-graphite/80 max-w-md mb-8 font-sans">
-          The requested case study could not be located in our production archive.
-        </p>
+          <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-4">
+            404 · CASE STUDY
+          </span>
+          <h1 className="text-3xl sm:text-5xl font-display font-bold mb-6 uppercase">Case Study Not Found</h1>
+          <p className="text-graphite/80 max-w-md mb-8 font-sans">
+            The requested case study could not be found.
+          </p>
         <Link 
           href="/work" 
           className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-deep-atmosphere text-white font-mono text-xs font-bold uppercase tracking-wider hover:bg-sky-slate transition-all shadow-md"
@@ -41,11 +41,11 @@ export default function ProjectPageClient({ params }: { params: { slug: string }
       return (
         <div className="min-h-screen bg-cloud-white text-deep-atmosphere flex flex-col items-center justify-center px-6 text-center">
           <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-4">
-            STATUS // PACKAGING ARCHIVE
+            CASE STUDY IN PROGRESS
           </span>
-          <h1 className="text-3xl sm:text-5xl font-display font-bold mb-6 uppercase">Case Study Packaging</h1>
+          <h1 className="text-3xl sm:text-5xl font-display font-bold mb-6 uppercase">Case Study Coming Soon</h1>
           <p className="text-graphite/80 max-w-md mb-8 font-sans">
-            We are finalizing the verified architecture breakdown for {project.client}.
+            We are preparing the project breakdown for {project.client}.
           </p>
           <Link 
             href="/work" 

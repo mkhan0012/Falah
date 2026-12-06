@@ -1,11 +1,11 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Healthcare & Life Sciences | VYOMA Media",
   description:
-    "Balancing clinical compliance and medical trust with high-converting modern digital experiences in Hyderabad. Compliant, reassuring, and discoverable.",
+    "Balancing clinical compliance and medical trust with clear modern websites in Hyderabad. Compliant, reassuring, and discoverable.",
   alternates: {
     canonical: "https://vyomamedia.co.in/industries/healthcare",
   },
@@ -24,8 +24,7 @@ export default function HealthcareIndustryPage() {
 
         <div className="mb-20 md:mb-24">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
-            <span>CLINICAL TRUST & ETHICAL COMPLIANCE</span>
+            <span>CLINICAL TRUST &amp; ETHICAL COMPLIANCE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[1.02]">
@@ -33,7 +32,7 @@ export default function HealthcareIndustryPage() {
           </h1>
 
           <p className="text-lg sm:text-2xl text-[#30383D] max-w-3xl font-sans leading-relaxed">
-            Patients search at anxious moments. We build content that informs and reassures without promising unsubstantiated outcomes, strictly respecting medical council advertising norms, with frictionless consultation booking.
+            Patients search at anxious moments. We build content that informs and reassures without promising unsubstantiated outcomes, strictly respecting medical council advertising norms, with straightforward consultation booking.
           </p>
         </div>
 
@@ -76,7 +75,7 @@ export default function HealthcareIndustryPage() {
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Frictionless, High-Privacy Consultation Scheduling</span>
+                <span>Straightforward, Privacy-First Consultation Scheduling</span>
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />

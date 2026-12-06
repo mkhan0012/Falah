@@ -5,7 +5,7 @@ import gsap from "gsap";
 
 const capabilities = [
   "BRAND STRATEGY", "UI/UX DESIGN", "TECHNICAL SEO", 
-  "CONVERSION OPTIMIZATION", "CONTENT ARCHITECTURE", 
+  "CONVERSION OPTIMIZATION", "CONTENT STRATEGY", 
   "PERFORMANCE MARKETING", "WEB DEVELOPMENT"
 ];
 
@@ -43,7 +43,7 @@ export default function CapabilitiesTicker() {
               <span className="text-sm md:text-base font-primary font-medium text-ivory/80 uppercase tracking-[0.2em] hover:text-vermilion transition-colors cursor-default">
                 {item}
               </span>
-              <span className="text-vermilion text-xs md:text-sm">✦</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-vermilion" />
             </div>
           ))}
           {/* Duplicate set for seamless looping */}
@@ -52,7 +52,7 @@ export default function CapabilitiesTicker() {
               <span className="text-sm md:text-base font-primary font-medium text-ivory/80 uppercase tracking-[0.2em] hover:text-vermilion transition-colors cursor-default">
                 {item}
               </span>
-              <span className="text-vermilion text-xs md:text-sm">✦</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-vermilion" />
             </div>
           ))}
         </div>

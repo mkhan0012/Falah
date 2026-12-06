@@ -78,10 +78,15 @@ export default function WorkGallery() {
 
                 {/* Info Side */}
                 <div className="lg:w-5/12 flex flex-col gap-6 w-full order-1 lg:order-2">
-                  <div className="flex items-center gap-3 text-xs font-mono text-graphite/60">
+                  <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-graphite/60">
                     <span className="text-sky-slate font-bold">{formattedIndex}</span>
                     <span>/</span>
                     <span className="uppercase tracking-widest">{project.category}</span>
+                    {project.isConcept && (
+                      <span className="px-2.5 py-0.5 rounded-full bg-mist-blue/70 text-deep-atmosphere text-[10px] font-bold uppercase tracking-wider">
+                        Concept Project
+                      </span>
+                    )}
                   </div>
                   
                   <h3 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere leading-none uppercase">

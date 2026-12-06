@@ -34,8 +34,8 @@ const whatWeDo = [
     desc: "Articles, case studies, and application guides written to answer what buyers actually search for.",
   },
   {
-    title: "DISTRIBUTION ARCHITECTURE",
-    desc: "Syndicating your core insights across search, newsletters, LinkedIn, and specialized sector networks.",
+    title: "CHANNEL DISTRIBUTION",
+    desc: "Sharing your core insights across search, newsletters, LinkedIn, and relevant industry networks.",
   },
 ];
 
@@ -43,7 +43,7 @@ const deliverables = [
   "Comprehensive Topic Cluster Map & Editorial Calendar",
   "High-Resolution Visual Assets & Social Creative Master Templates",
   "Long-Form Technical Buying Guides & Buyer Persona FAQs",
-  "Campaign Visual Architecture (Posters, Carousels, Deck Assets)",
+  "Campaign Visuals (Posters, Carousels, Deck Assets)",
   "Quarterly Content Attribution & Organic Engagement Reports",
 ];
 
@@ -58,15 +58,15 @@ const process = [
   },
   {
     title: "CRAFT",
-    desc: "We write and design with premium editorial care: calm for health, aspirational for property, sharp for industry.",
+    desc: "We write and design with care: calm for healthcare, warm for property, sharp for manufacturing.",
   },
   {
     title: "DISTRIBUTE",
-    desc: "We publish and syndicate across owned and search channels to maximize lifetime discoverability.",
+    desc: "We publish and share across owned and search channels to build steady long-term visibility.",
   },
   {
     title: "EVALUATE",
-    desc: "We judge performance on qualified enquiries and commercial outcomes, never vanity metrics.",
+    desc: "We measure performance by qualified enquiries and business results, never empty vanity metrics.",
   },
 ];
 
@@ -204,7 +204,7 @@ export default function SocialMediaServicePage() {
               {/* How it works */}
               <section className="bg-white rounded-3xl border border-[#7899B0]/25 p-8 sm:p-10 shadow-sm">
                 <h2 className="text-xs font-mono font-bold tracking-widest text-[#3B5B72] mb-6 uppercase">
-                  PROCESS ARCHITECTURE
+                  HOW WE WORK
                 </h2>
                 <div className="flex flex-col border-l-2 border-[#7899B0]/25 ml-2">
                   {process.map((step, i) => (
@@ -283,10 +283,10 @@ export default function SocialMediaServicePage() {
 
                 <div className="p-6 rounded-3xl bg-[#172B3A] text-white border border-[#7899B0]/30 shadow-md">
                   <div className="font-mono text-xs uppercase tracking-widest text-[#D3A56C] font-semibold mb-2">
-                    COMPOUNDING NARRATIVE
+                    LASTING VISIBILITY
                   </div>
                   <p className="text-xs text-[#DCE6EB] leading-relaxed mb-4">
-                    Tactical posts expire in 24 hours. Evergreen search content and authoritative thought leadership compound for years.
+                    Short-term posts fade in 24 hours. Well-researched search articles and useful case studies keep working for years.
                   </p>
                   <Link
                     href="/contact"

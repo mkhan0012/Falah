@@ -7,37 +7,37 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "Everyone says they do branding, web, and SEO. What makes VYOMA Media different?",
     answer:
-      "Many agencies offer everything, but they often build growth around paid ads that stop when the budget does. We build around owned visibility: your brand positioning, high-performing Next.js website, and organic search presence, so results keep compounding without paying for every click.",
+      "Many agencies offer everything, but they often build growth around paid ads that stop when the budget does. We focus on owned channels: your brand positioning, fast Next.js website, and organic search presence, so results keep building without paying for every click.",
   },
   {
     question: "Do you run paid advertising campaigns too?",
     answer:
-      "Where paid media makes strategic sense—such as supporting a major launch, property pre-registration, or time-sensitive film release—yes. But we never make rented ad platforms the primary foundation of your growth.",
+      "Where paid media makes strategic sense—such as supporting a major launch, property pre-registration, or time-sensitive release—yes. But we never make rented ad platforms the primary foundation of your growth.",
   },
   {
     question: "What is the difference between brand positioning and digital marketing?",
     answer:
-      "Branding decides who you are, how you look, and why customers should choose you over alternatives. Digital marketing, including SEO and content architecture, gets that brand in front of the right buyers. Each is far more effective when built as one connected system.",
+      "Branding decides who you are, how you look, and why customers should choose you over alternatives. Digital marketing, including SEO and content strategy, gets that brand in front of the right buyers. Each is far more effective when built together.",
   },
   {
     question: "How long does organic SEO take to show measurable traction?",
     answer:
-      "Organic search compounds over time. Early technical fixes and structured content enhancements can show movement within a few months, but category dominance and high-difficulty keyword rankings take longer. We establish transparent, honest expectations at the start of every project.",
+      "Organic search builds over time. Early technical fixes and structured content updates can show movement within a few months, while competitive category keywords take longer. We set honest, realistic timelines at the start of every project.",
   },
   {
     question: "Will our business show up in AI search tools like ChatGPT and Perplexity?",
     answer:
-      "No agency can guarantee third-party algorithmic placement. What we do is engineer clear semantic architecture, entity schema markup, and verifiable technical facts—which is exactly what Google AI Overviews, Perplexity, and LLM answer engines rely on to discover and cite sources.",
+      "No agency can guarantee third-party AI placement. What we do is structure your site clearly with entity schema markup and verifiable technical facts—which is what Google AI Overviews, Perplexity, and LLM search tools rely on when citing sources.",
   },
   {
     question: "Can you create multi-lingual content in Telugu, Hindi, and Urdu?",
     answer:
-      "Yes. Headquartered in Hyderabad, we create localized, native search content in English, Telugu, Hindi, and Urdu to match how regional decision-makers and local communities actually search.",
+      "Yes. Headquartered in Hyderabad, we create localized search content in English, Telugu, Hindi, and Urdu to match how regional decision-makers and local communities actually search.",
   },
   {
     question: "What do we need to prepare before starting a project?",
     answer:
-      "Just your commercial objectives, current challenges, and an idea of who you want to reach. Our senior strategists handle the competitive research, intent modeling, and technical blueprint to tell you exactly where to begin.",
+      "Just your business objectives, current challenges, and an idea of who you want to reach. Our team handles the competitive research, search intent analysis, and technical plan to show you where to begin.",
   },
 ];
 
@@ -47,27 +47,27 @@ export const webDesignFaqs: FaqItem[] = [
   {
     question: "What makes VYOMA Media's web design in Hyderabad different from traditional agencies?",
     answer:
-      "Unlike agencies that use sluggish WordPress templates or drag-and-drop page builders that score poorly on Google, we engineer custom Next.js web applications with clean TypeScript code, sub-second load times (100/100 Core Web Vitals), and native schema markup tailored for Hyderabad businesses seeking global-grade digital authority.",
+      "Unlike agencies that rely on heavy WordPress templates or page builders that load slowly on mobile, we build custom Next.js websites with clean TypeScript code, fast page loads, and clear schema markup tailored for Hyderabad businesses.",
   },
   {
     question: "How much does a custom website cost in Hyderabad?",
     answer:
-      "Our bespoke web development engagements typically start at ₹1.5L for targeted growth systems and scale based on complexity, custom web applications, multi-stakeholder portals, and headless CMS integrations. We provide transparent, fixed-scope proposals with zero hidden costs.",
+      "Our custom web development engagements typically start at ₹1.5L for focused business sites and scale based on complexity, custom web features, multi-stakeholder portals, and headless CMS integrations. We provide clear, fixed-scope proposals with no hidden costs.",
   },
   {
     question: "How long does it take to design and launch a custom Next.js website?",
     answer:
-      "A standard bespoke website deployment takes between 4 to 8 weeks. This covers thorough discovery, strategic positioning, UI/UX architecture in Figma, Next.js engineering, performance auditing, technical SEO, and pre-launch testing.",
+      "A standard custom website launch takes between 4 to 8 weeks. This covers discovery, positioning, UI/UX design in Figma, Next.js development, performance testing, technical SEO, and QA.",
   },
   {
     question: "Will our new website be optimized for mobile phones and Google Core Web Vitals?",
     answer:
-      "Yes. Every website we build is mobile-first, tested across iOS Safari and Android Chrome, and guaranteed to hit 95+ performance scores on Google PageSpeed Insights with sub-second Time to First Byte (TTFB).",
+      "Yes. Every website we build is mobile-first, tested across iOS Safari and Android Chrome, and tuned for Google PageSpeed Insights and Core Web Vitals.",
   },
   {
     question: "Can you migrate our existing WordPress or PHP website to Next.js without losing SEO rankings?",
     answer:
-      "Absolutely. We execute rigorous URL mapping, 301 redirect pipelines, and semantic schema preservation to ensure your existing search equity is maintained and boosted during the transition.",
+      "Yes. We map existing URLs, set up 301 redirects, and preserve structured schema data so your existing search rankings are protected during the transition.",
   },
 ];
 
@@ -75,27 +75,27 @@ export const seoFaqs: FaqItem[] = [
   {
     question: "How does VYOMA Media help Hyderabad businesses rank on Page 1 of Google?",
     answer:
-      "We don't rely on generic keyword stuffing or low-quality link schemes. We combine technical SEO architecture (sub-second Next.js speed, structured data, canonical hygiene) with deep topical authority content and hyper-local Hyderabad GEO targeting to dominate high-intent commercial search queries.",
+      "We don't rely on generic keyword stuffing or low-quality link schemes. We combine technical SEO (fast Next.js builds, structured data, clean canonicals) with focused topical content and local Hyderabad targeting to rank for commercial search queries.",
   },
   {
     question: "What is Generative Engine Optimization (GEO) and why does it matter?",
     answer:
-      "Modern buyers search on ChatGPT, Perplexity, and Google AI Overviews in addition to traditional search. GEO is the practice of optimizing your brand's digital entity footprint, citations, and semantic data so AI engines reference and recommend your company as the category authority.",
+      "Buyers increasingly use ChatGPT, Perplexity, and Google AI Overviews alongside traditional search. GEO is the practice of organizing your brand's online facts, citations, and structured data so AI tools reference your company accurately.",
   },
   {
     question: "How long does it take to see organic SEO results in Hyderabad?",
     answer:
-      "Technical optimizations and local map pack enhancements frequently show noticeable ranking movement within 60 to 90 days. Competitive category head terms typically achieve dominant page-one authority within 4 to 6 months of compounding topical publishing.",
+      "Technical fixes and Google Business Profile updates often show noticeable ranking movement within 60 to 90 days. Competitive category terms typically build steady rankings within 4 to 6 months of consistent publishing.",
   },
   {
     question: "Do you target specific tech and business districts in Hyderabad like HITEC City and Gachibowli?",
     answer:
-      "Yes. We engineer hyper-localized search clusters targeting high-density commercial hubs across Hyderabad including HITEC City, Gachibowli, Financial District, Jubilee Hills, Banjara Hills, Madhapur, and Secunderabad.",
+      "Yes. We build local search campaigns targeting key business hubs across Hyderabad including HITEC City, Gachibowli, Financial District, Jubilee Hills, Banjara Hills, Madhapur, and Secunderabad.",
   },
   {
     question: "What kind of reporting do we receive?",
     answer:
-      "We track business pipeline, qualified inquiries, and organic revenue attribution—not just meaningless vanity metrics. You receive monthly executive reporting detailing search impressions, keyword rankings, and inbound lead conversion.",
+      "We track inquiries, pipeline contribution, and organic conversions rather than surface-level vanity metrics. You receive monthly reports covering search impressions, keyword rankings, and inbound leads.",
   },
 ];
 
@@ -103,12 +103,12 @@ export const brandingFaqs: FaqItem[] = [
   {
     question: "What is the difference between a graphic designer and a strategic branding studio?",
     answer:
-      "A graphic designer creates a logo or visual asset based on personal taste. As a strategic branding studio, VYOMA Media conducts category research, competitive moat analysis, and customer psychology to define your singular commercial positioning, creating a cohesive visual and verbal system that commands pricing power.",
+      "A graphic designer creates a logo or visual asset based on personal taste. At Vyoma Media, we start with category research, see how you compare with competitors, and define one clear idea that sets you apart before designing your visual and verbal system.",
   },
   {
     question: "What is included in a VYOMA Media branding engagement?",
     answer:
-      "Our branding engagements include category positioning, core thesis mapping, monogram and logo mark creation, typography systems, bespoke color palettes, brand guidelines, tone of voice documentation, and digital asset templates.",
+      "Our branding engagements include category positioning, messaging direction, monogram and logo mark creation, typography, custom color palettes, brand guidelines, tone of voice notes, and digital asset templates.",
   },
   {
     question: "Do you handle multilingual branding for regional markets in Telangana and Andhra Pradesh?",
@@ -118,7 +118,7 @@ export const brandingFaqs: FaqItem[] = [
   {
     question: "How do you align our brand identity with our digital website?",
     answer:
-      "Because we unite brand strategy, editorial design, and Next.js technology under one roof, your visual identity translates seamlessly into interactive web experiences with zero handover friction or diluted design intent.",
+      "Because we unite brand strategy, editorial design, and Next.js development under one roof, your visual identity translates cleanly into interactive web experiences without agency handoff delays.",
   },
 ];
 
@@ -126,32 +126,32 @@ export const digitalMarketingFaqs: FaqItem[] = [
   {
     question: "Why choose VYOMA Media as your digital marketing agency in Hyderabad?",
     answer:
-      "Most agencies in Hyderabad trap clients in a 'rented traffic treadmill'—burning monthly ad budgets on Meta and Google Ads that produce zero pipeline the moment spending stops. VYOMA Media builds owned digital acquisition assets: sub-second Next.js web engines, compounding organic SEO, Generative Engine Optimization (GEO) for AI search, and category-defining brand equity that lowers customer acquisition cost quarter after quarter.",
+      "Most agencies in Hyderabad trap clients in a 'rented traffic treadmill'—burning monthly ad budgets on Meta and Google Ads that stop delivering leads the moment spending stops. VYOMA Media builds owned digital acquisition channels: fast Next.js websites, steady organic SEO, Generative Engine Optimization (GEO) for AI search, and brand equity that helps lower customer acquisition cost over time.",
   },
   {
-    question: "What digital marketing services do you deliver for Hyderabad enterprises?",
+    question: "What digital marketing services do you deliver for Hyderabad businesses?",
     answer:
-      "Our full-spectrum growth architecture covers: 1) Technical & Organic SEO, 2) Generative Engine Optimization (GEO) for citations in ChatGPT and Perplexity, 3) High-Conversion Next.js Web Engineering, 4) Strategic Brand Positioning & Narrative, 5) Multi-lingual Regional Content (Telugu, Hindi, English), and 6) Multi-Touch Attribution & Pipeline Tracking.",
+      "Our full-funnel work covers: 1) Technical & Organic SEO, 2) Generative Engine Optimization (GEO) for citations in ChatGPT and Perplexity, 3) High-Conversion Next.js Web Development, 4) Strategic Brand Positioning & Messaging, 5) Multi-lingual Regional Content (Telugu, Hindi, English), and 6) Attribution & Pipeline Tracking.",
   },
   {
-    question: "Do you focus on key Hyderabad commercial corridors like HITEC City and Gachibowli?",
+    question: "Do you focus on key Hyderabad commercial hubs like HITEC City and Gachibowli?",
     answer:
-      "Yes. We strategically engineer campaigns for high-density commercial hubs across Hyderabad including HITEC City, Gachibowli, Financial District, Madhapur, Jubilee Hills, Banjara Hills, Kokapet, and Begumpet. Whether targeting B2B SaaS buyers in the IT corridor or luxury consumers in Jubilee Hills, our architecture captures high-intent local search demand.",
+      "Yes. We run location-focused campaigns across Hyderabad including HITEC City, Gachibowli, Financial District, Madhapur, Jubilee Hills, Banjara Hills, Kokapet, and Begumpet. Whether targeting B2B software buyers in the IT corridor or retail consumers in Jubilee Hills, our pages capture high-intent local search demand.",
   },
   {
     question: "How do you measure and report digital marketing ROI?",
     answer:
-      "We eliminate vanity metrics like clicks and impressions. We measure what actually moves enterprise valuation: qualified organic inquiries, pipeline velocity, cost per acquisition (CAC) efficiency, and multi-touch search revenue attribution. You receive transparent monthly executive briefings with verifiable business data.",
+      "We focus on commercial metrics over surface-level clicks and impressions: qualified organic inquiries, sales pipeline speed, cost per acquisition (CAC), and search attribution. You receive clear monthly reports tied to real business outcomes.",
   },
   {
     question: "How does Generative Engine Optimization (GEO) work alongside traditional digital marketing?",
     answer:
-      "Search behavior has evolved beyond traditional blue links. When decision-makers ask AI tools like ChatGPT, Perplexity, or Google Gemini for 'best B2B solutions in Hyderabad' or 'top commercial partners', GEO ensures your brand is indexed with rich semantic entities, authoritative citations, and verifiable facts that AI models quote directly.",
+      "Search behavior has evolved beyond traditional blue links. When buyers ask AI tools like ChatGPT, Perplexity, or Google Gemini for top vendors in Hyderabad, GEO structures your site with clear entity schema, accurate facts, and credible citations so AI tools reference your brand accurately.",
   },
   {
     question: "How long does it take to see measurable growth from an organic digital marketing campaign?",
     answer:
-      "Technical fixes, conversion rate optimization, and local map pack enhancements frequently drive inbound inquiry lifts within 45 to 60 days. Comprehensive topical authority and competitive commercial keyword dominance across Hyderabad typically compound into exponential, self-sustaining returns within 3 to 6 months.",
+      "Technical fixes, conversion improvements, and local map pack updates often drive measurable lead lifts within 45 to 60 days. Broader topical authority and competitive commercial rankings across Hyderabad typically build steady momentum within 3 to 6 months.",
   },
 ];
 

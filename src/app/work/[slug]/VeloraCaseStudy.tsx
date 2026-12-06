@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { Project } from "@/data/projects";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ExternalLink, ArrowRight, Sparkles, Building2, Compass, Key } from "lucide-react";
+import { ArrowLeft, ExternalLink, ArrowRight, Building2, Compass, Key } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import CaseStudyNav from "@/components/sections/CaseStudyNav";
@@ -81,8 +81,7 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
 
         <div className="fade-up max-w-5xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <Sparkles size={12} />
-            <span>CASE STUDY // 03 ✦ ULTRA-LUXURY REAL ESTATE & HOSPITALITY</span>
+            <span>CONCEPT PROJECT · REAL ESTATE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
@@ -108,10 +107,10 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
             <span className="text-sm font-semibold text-deep-atmosphere font-sans">10 Weeks to Launch</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Concept</span>
+            <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Project Type</span>
             <span className="text-sm font-semibold text-deep-atmosphere font-mono flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-sky-slate animate-pulse"></span>
-              From Property → Desire
+              <span className="w-2 h-2 rounded-full bg-sky-slate" />
+              Concept Project
             </span>
           </div>
         </div>
@@ -165,18 +164,18 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
             </p>
           </div>
 
-          {/* 04 THE VYOMA ARCHITECTURE */}
+          {/* 04 THE VYOMA APPROACH */}
           <div className="fade-up rounded-3xl bg-white border-2 border-sky-slate/40 shadow-xs p-8 sm:p-10 flex flex-col justify-between">
             <div>
               <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase block mb-6">
-                04 / THE VYOMA ARCHITECTURE
+                04 / THE VYOMA APPROACH
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold tracking-tight mb-4 text-deep-atmosphere">
                 Sell the feeling before the floor plan.
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              We transformed the digital experience into an editorial art publication. Immersive full-screen imagery, atmospheric typography, and discreet VIP appointment scheduling replace transactional listing pressure.
+              We framed the digital experience like an editorial lookbook. Full-screen imagery, clean typography, and private appointment booking replace aggressive listing clutter.
             </p>
           </div>
 
@@ -188,13 +187,13 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
         <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px]">
           <div className="max-w-3xl mx-auto text-center mb-16 fade-up">
             <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-3 block">
-              05 / THE ACQUISITION SYSTEM
+              05 / BUYER JOURNEY
             </span>
             <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
               The Immersive Property Journey.
             </h2>
             <p className="text-sm sm:text-base text-graphite/80 mt-4 font-sans">
-              A 5-stage sequential experience architected to move qualified buyers from emotional curiosity to private acquisition.
+              A 5-stage browsing sequence designed to move interested buyers from first look to private viewing request.
             </p>
           </div>
 
@@ -384,7 +383,7 @@ export default function VeloraCaseStudy({ project }: { project: Project }) {
             <div>
               <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">VIP Viewing Funnel</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Discreet, high-touch consultation appointment workflows specifically architected for family offices, verified investors, and private buyers.
+                Discreet, straightforward private viewing enquiry workflows built for property buyers and family offices.
               </p>
             </div>
           </div>

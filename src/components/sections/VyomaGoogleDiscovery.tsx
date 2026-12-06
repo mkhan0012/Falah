@@ -66,7 +66,7 @@ export default function VyomaGoogleDiscovery() {
         {/* Campaign Header Badge */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#0B1736]/10 mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-[#0B1736]/10 text-xs font-mono font-bold tracking-widest uppercase text-[#0B1736] shadow-xs">
-            <span className="w-2 h-2 rounded-full bg-[#FEB005] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#FEB005]" />
             <span>THE VYOMA DISCOVERY REALITY CHECK</span>
           </div>
 
@@ -146,7 +146,7 @@ export default function VyomaGoogleDiscovery() {
                     Be found.
                   </h3>
                   <p className="text-sm text-[#30383D]/80 mt-0.5">
-                    Compounding organic search dominance, Google Maps 3-Pack authority, and Generative Engine Optimization (GEO).
+                    Strong Google search rankings, Google Maps visibility, and clear answers in AI search tools.
                   </p>
                 </div>
               </div>
@@ -161,7 +161,7 @@ export default function VyomaGoogleDiscovery() {
                     Be trusted.
                   </h3>
                   <p className="text-sm text-[#30383D]/80 mt-0.5">
-                    Sub-second Next.js engineering, bespoke editorial UI/UX, verified reviews, and cohesive visual identity.
+                    A fast Next.js website, clean design, real customer reviews, and a consistent brand identity.
                   </p>
                 </div>
               </div>
@@ -286,7 +286,7 @@ export default function VyomaGoogleDiscovery() {
                                 : "text-emerald-700"
                             }`}
                           >
-                            {activeTab === "before" ? "outdated" : "100/100 Next.js"}
+                            {activeTab === "before" ? "outdated" : "fast & mobile-ready"}
                           </span>
                         </div>
                       </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Activity, Building2, Factory, ShoppingBag, Landmark, Film, ShieldCheck, Sparkles, ArrowUpRight } from "lucide-react";
+import { Activity, Building2, Factory, ShoppingBag, Landmark, Film, ShieldCheck, ArrowUpRight } from "lucide-react";
 import TransitionLink from "@/components/ui/TransitionLink";
 
 const industries = [
@@ -14,7 +14,7 @@ const industries = [
     description:
       "We build content that informs and reassures without promising clinical outcomes, since healthcare advertising is strictly regulated, and we make consultation booking intuitive.",
     rules: "Medical ethics & clinic advertising regulations",
-    speed: "Sub-second doctor directories & tele-consult flows",
+    speed: "Fast doctor directories & tele-consult flows",
   },
   {
     id: "real-estate",
@@ -24,7 +24,7 @@ const industries = [
     link: "/industries/real-estate",
     headline: "A home is bought as a future, not a floor plan.",
     description:
-      "We tell that architectural story through search, imagery, and ultra-fast landing pages, planned strictly around RERA registration and disclosure norms.",
+      "We tell that architectural story through search, imagery, and fast landing pages, planned strictly around RERA registration and disclosure norms.",
     rules: "RERA registration & mandatory disclosure compliance",
     speed: "Fast-loading 3D render & master plan galleries",
   },
@@ -38,7 +38,7 @@ const industries = [
     description:
       "We build the engineering credibility, technical specification content, and search presence that make you the supplier enterprise procurement teams shortlist.",
     rules: "Technical specification accuracy & ISO traceability",
-    speed: "Instant spec sheets & CAD/BOM download architecture",
+    speed: "Fast spec sheets & CAD/BOM download pages",
   },
   {
     id: "consumer-brands",
@@ -48,9 +48,9 @@ const industries = [
     link: "/services/branding",
     headline: "Recognition that turns into repeat demand.",
     description:
-      "We build recognition that turns into repeat demand, so your name feels familiar, discoverability is effortless, and the purchase feels natural.",
-    rules: "Consumer protection & frictionless checkout clarity",
-    speed: "Sub-second mobile performance & instant checkout",
+      "We build recognition that turns into repeat demand, so your name feels familiar, discoverability is clear, and the purchase feels natural.",
+    rules: "Consumer protection & transparent checkout clarity",
+    speed: "Fast mobile pages & streamlined checkout",
   },
   {
     id: "politics",
@@ -85,7 +85,6 @@ export default function VyomaIndustries() {
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
-            <Sparkles size={13} className="text-[#D3A56C]" />
             <span>SECTOR-SPECIFIC EXPERTISE</span>
           </div>
 

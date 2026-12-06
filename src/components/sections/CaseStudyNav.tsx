@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 interface CaseStudyNavProps {
   nextProjectSlug: string;
@@ -13,8 +13,7 @@ export default function CaseStudyNav({ nextProjectSlug, nextProjectName }: CaseS
         <div className="rounded-3xl bg-white border border-mist-blue shadow-xs p-8 sm:p-14 lg:p-20 text-center flex flex-col items-center relative overflow-hidden group hover:border-sky-slate/40 transition-all duration-500">
           
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cloud-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-8 uppercase tracking-widest font-semibold">
-            <Sparkles size={12} />
-            <span>CONTINUE EXPLORING // CASE STUDY PIPELINE</span>
+            <span>MORE WORK</span>
           </div>
 
           <Link 

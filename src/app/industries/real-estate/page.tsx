@@ -1,11 +1,11 @@
 ﻿import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Real Estate & Property Developments | VYOMA Media",
   description:
-    "Selling the future, not just a floor plan. High-converting digital presence and organic search for property developers in Hyderabad. RERA-compliant and aspirational.",
+    "Selling the future, not just a floor plan. High-converting websites and organic search for property developers in Hyderabad. RERA-compliant and credible.",
   alternates: {
     canonical: "https://vyomamedia.co.in/industries/real-estate",
   },
@@ -24,8 +24,7 @@ export default function RealEstateIndustryPage() {
 
         <div className="mb-20 md:mb-24">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-[11px] font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-sm">
-            <Sparkles size={12} className="text-[#D3A56C]" />
-            <span>ASPIRATIONAL PROPERTY & RERA COMPLIANCE</span>
+            <span>PROPERTY POSITIONING &amp; RERA COMPLIANCE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[1.02]">
@@ -33,14 +32,14 @@ export default function RealEstateIndustryPage() {
           </h1>
 
           <p className="text-lg sm:text-2xl text-[#30383D] max-w-3xl font-sans leading-relaxed">
-            A home is bought as a future, not a floor plan. We tell that architectural story through search, imagery, and ultra-fast landing pages, planned strictly around RERA registration and disclosure norms.
+            A home is bought as a future, not a floor plan. We tell that architectural story through search, imagery, and fast landing pages, planned strictly around RERA registration and disclosure norms.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-[#7899B0]/20 pt-16 mb-24">
           <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 sm:p-12 space-y-6 shadow-sm">
             <h2 className="text-2xl sm:text-3xl font-display font-bold text-[#172B3A]">
-              HOW WE ELEVATE PROPERTY BRANDS.
+              HOW WE SUPPORT PROPERTY BRANDS.
             </h2>
             <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
               A family asks: can I trust this developer before putting our lifetime savings into a home? A developer needs aspiration and transparent legitimacy. We engineer digital flagships and search presence that answer what prospective homebuyers genuinely care about—connectivity, neighborhood infrastructure, layout viability, and verifiable construction milestones.
@@ -84,7 +83,7 @@ export default function RealEstateIndustryPage() {
               </li>
               <li className="flex items-center gap-4 border-b border-[#7899B0]/20 pb-4">
                 <CheckCircle2 size={18} className="text-[#3B5B72] shrink-0" />
-                <span>Sub-Second Mobile Landing Pages for High-Converting Ad Traffic</span>
+                <span>Fast Mobile Landing Pages for Property Ad Traffic</span>
               </li>
             </ul>
           </div>

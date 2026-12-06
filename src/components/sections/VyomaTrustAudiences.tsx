@@ -44,7 +44,7 @@ export default function VyomaTrustAudiences() {
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
-            <span>MULTI-STAKEHOLDER GOVERNANCE</span>
+            <span>WHO READS YOUR WEBSITE</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold tracking-tight text-[#172B3A] leading-tight">

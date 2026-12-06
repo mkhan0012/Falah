@@ -2,7 +2,7 @@
 
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { Search, Loader2, TrendingUp, BarChart3, AlertCircle, CheckCircle2, Sparkles, ArrowRight } from "lucide-react";
+import { Search, Loader2, TrendingUp, BarChart3, AlertCircle, CheckCircle2, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import EmptyState from "@/components/ui/EmptyState";
 
@@ -122,7 +122,7 @@ function KeywordToolInner() {
         {/* Header Section */}
         <div className="max-w-4xl mx-auto mb-16 md:mb-20 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-xs font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <Sparkles size={12} /> PROPRIETARY SEO INTELLIGENCE TOOL
+            FREE SEO KEYWORD TOOL
           </div>
           
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 leading-[1.05] uppercase">
@@ -200,8 +200,8 @@ function KeywordToolInner() {
             {isSearching ? (
               <div className="flex flex-col items-center justify-center py-24 text-graphite/60 space-y-4">
                 <Loader2 size={44} className="animate-spin text-sky-slate" />
-                <p className="font-mono text-xs tracking-widest uppercase animate-pulse">
-                  Scanning SERP Citations & AI Answer Intent...
+                <p className="font-mono text-xs tracking-widest uppercase">
+                  Checking keyword suggestions and search intent...
                 </p>
               </div>
             ) : results ? (
@@ -303,7 +303,7 @@ function KeywordToolInner() {
                       Ready to dominate these keyword territories?
                     </h4>
                     <p className="text-sm text-graphite/80 max-w-xl">
-                      Get a comprehensive architectural audit of your organic search footprint and AI engine citations.
+                      Get a clear audit of your current organic search presence and AI answer citations.
                     </p>
                   </div>
                   <Link

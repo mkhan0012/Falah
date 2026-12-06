@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { 
   ArrowUpRight, 
-  Sparkles, 
   BrainCircuit, 
   MapPin, 
   ArrowRight,
@@ -23,7 +22,7 @@ import {
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in Hyderabad | Organic Growth & Attribution | VYOMA Media",
   description:
-    "VYOMA Media is an elite digital marketing agency in Hyderabad. We build compounding organic search, brand attribution, and high-converting acquisition systems in HITEC City & Gachibowli.",
+    "VYOMA Media is a digital marketing agency in Hyderabad focused on organic search, brand attribution, and conversion-focused websites across HITEC City & Gachibowli.",
   keywords: [
     "digital marketing agency hyderabad",
     "digital marketing company in hyderabad",
@@ -42,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency in Hyderabad | VYOMA Media",
     description:
-      "Stop renting attention on paid ad treadmills. We engineer compounding organic digital marketing, Next.js web applications, and AI search discoverability for Hyderabad enterprises.",
+      "Stop relying solely on paid ads. We build organic digital marketing, fast Next.js websites, and AI search discoverability for Hyderabad businesses.",
     url: "https://vyomamedia.co.in/digital-marketing-agency-hyderabad",
     siteName: "Vyoma Media",
     locale: "en_IN",
@@ -54,7 +53,7 @@ export default function DigitalMarketingAgencyHyderabad() {
   const localSchema = generateLocalBusinessSchema({
     title: "VYOMA Media — Digital Marketing Agency in Hyderabad",
     description:
-      "Premier digital marketing agency in Hyderabad delivering compounding organic search visibility, high-speed Next.js web systems, and Generative Engine Optimization (GEO).",
+      "Digital marketing agency in Hyderabad delivering steady organic search visibility, fast Next.js websites, and Generative Engine Optimization (GEO).",
     url: "https://vyomamedia.co.in/digital-marketing-agency-hyderabad",
   });
 
@@ -88,25 +87,25 @@ export default function DigitalMarketingAgencyHyderabad() {
       { "@type": "AdministrativeArea", name: "Telangana" },
     ],
     description:
-      "Comprehensive digital marketing architecture for Hyderabad businesses: Technical SEO, Generative Engine Optimization (GEO), high-conversion web development, brand narrative, and closed-loop revenue attribution.",
+      "Full-funnel digital marketing for Hyderabad businesses: Technical SEO, Generative Engine Optimization (GEO), high-conversion web development, brand positioning, and closed-loop enquiry tracking.",
   };
 
   const hyderabadHubs = [
     {
       area: "HITEC City & Madhapur",
-      desc: "B2B SaaS, cloud architecture, and IT enterprise marketing engineered to capture high-intent procurement searches and venture-backed inquiries.",
+      desc: "B2B SaaS, cloud platforms, and IT services marketing built to capture high-intent commercial searches and buyer enquiries.",
     },
     {
       area: "Financial District & Gachibowli",
-      desc: "Commercial growth systems for wealth management, global capability centres (GCCs), executive consulting, and modern commercial offices.",
+      desc: "Commercial growth systems for wealth management, global capability centres (GCCs), consulting firms, and modern offices.",
     },
     {
       area: "Jubilee Hills & Banjara Hills",
-      desc: "High-net-worth customer acquisition for luxury real estate, healthcare clinics, multi-speciality hospital networks, and premium lifestyle brands.",
+      desc: "Local customer acquisition for luxury real estate, healthcare clinics, multi-speciality hospital networks, and consumer brands.",
     },
     {
       area: "Kokapet, Neopolis & Nanakramguda",
-      desc: "High-value lead generation and aspirational brand storytelling for ultra-luxury residential towers and commercial property developers.",
+      desc: "Lead generation and editorial brand storytelling for residential towers and commercial property developers.",
     },
   ];
 
@@ -114,26 +113,26 @@ export default function DigitalMarketingAgencyHyderabad() {
     {
       num: "01",
       icon: TrendingUp,
-      title: "Compounding Organic SEO",
-      desc: "Zero-cost-per-click inbound traffic. We build topical content architectures and technical search graphs that rank on Google Page 1 and generate inbound pipeline month after month.",
+      title: "Consistent Organic SEO",
+      desc: "Search traffic without paying per click. We build organized topic clusters and clean technical SEO so buyers find you on Google month after month.",
     },
     {
       num: "02",
       icon: BrainCircuit,
       title: "Generative Engine Optimization (GEO)",
-      desc: "When enterprise decision-makers prompt ChatGPT, Perplexity, or Gemini for recommended vendors in Hyderabad, our semantic data architecture ensures your company is cited as the authority.",
+      desc: "When decision-makers ask ChatGPT, Perplexity, or Gemini for recommended vendors in Hyderabad, structured facts and clear schema help AI tools cite your company accurately.",
     },
     {
       num: "03",
       icon: Zap,
-      title: "High-Conversion Web Systems",
-      desc: "Traffic without conversion is vanity spend. We engineer bespoke Next.js web applications with 100/100 Core Web Vitals that turn qualified visitors into signed enterprise proposals.",
+      title: "High-Conversion Websites",
+      desc: "Traffic without conversion wastes budget. We build fast Next.js websites tuned for Core Web Vitals that turn visitors into qualified enquiries.",
     },
     {
       num: "04",
       icon: BarChart3,
-      title: "Closed-Loop Attribution & CAC Reduction",
-      desc: "No fluff metrics or inflated impressions. We track qualified opportunities, cost per customer acquisition, and verified pipeline revenue across all digital touchpoints.",
+      title: "Clear Enquiry Tracking",
+      desc: "No fluff metrics or inflated impressions. We track qualified enquiries, cost per lead, and real enquiry sources across your site.",
     },
   ];
 
@@ -175,8 +174,7 @@ export default function DigitalMarketingAgencyHyderabad() {
           {/* Hero Section */}
           <div className="mb-20 md:mb-28 max-w-5xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#172B3A] mb-6 uppercase tracking-widest font-semibold shadow-xs">
-              <Sparkles size={12} className="text-[#D3A56C]" />
-              <span>HYDERABAD · INDIA // DIGITAL MARKETING & OWNED ACQUISITION</span>
+              <span>HYDERABAD · INDIA · DIGITAL MARKETING &amp; ORGANIC GROWTH</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight text-[#172B3A] mb-8 uppercase leading-[0.98]">
@@ -184,7 +182,7 @@ export default function DigitalMarketingAgencyHyderabad() {
             </h1>
 
             <p className="text-lg sm:text-2xl text-[#30383D] font-sans leading-relaxed mb-10 max-w-3xl">
-              Stop renting attention on perpetual paid ad treadmills. We engineer compounding organic search, brand attribution, and high-converting Next.js web systems that build permanent digital equity for Hyderabad businesses.
+              Stop relying entirely on rented paid ads. We build steady organic search, clear brand attribution, and conversion-focused Next.js websites that become long-term assets for Hyderabad businesses.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -250,29 +248,29 @@ export default function DigitalMarketingAgencyHyderabad() {
                   <li className="flex items-start gap-3">
                     <span className="text-[#D3A56C] font-mono font-bold mt-0.5">✕</span>
                     <div>
-                      <strong className="text-[#172B3A] block">Perpetual Ad Spend Dependency:</strong>
-                      Customer acquisition cost (CAC) increases every quarter as bidding competition rises in Hyderabad.
+                      <strong className="text-[#172B3A] block">Ongoing Ad Spend Dependency:</strong>
+                      Customer acquisition cost (CAC) rises as bidding competition increases in Hyderabad.
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-[#D3A56C] font-mono font-bold mt-0.5">✕</span>
                     <div>
                       <strong className="text-[#172B3A] block">Zero Residual Equity:</strong>
-                      The moment you pause ad payments, lead flow instantly drops to zero.
+                      The moment you pause ad payments, lead flow drops immediately.
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-[#D3A56C] font-mono font-bold mt-0.5">✕</span>
                     <div>
-                      <strong className="text-[#172B3A] block">Vanity Metrics Over Revenue:</strong>
-                      Monthly reports filled with impressions and clicks that never show up in your corporate bank account.
+                      <strong className="text-[#172B3A] block">Clicks Over Real Pipeline:</strong>
+                      Monthly reports filled with impressions and clicks that rarely translate into qualified enquiries.
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-[#D3A56C] font-mono font-bold mt-0.5">✕</span>
                     <div>
-                      <strong className="text-[#172B3A] block">Sluggish WordPress Templates:</strong>
-                      Driving expensive traffic to bloated websites that take 4+ seconds to load on mobile.
+                      <strong className="text-[#172B3A] block">Bloated Page Templates:</strong>
+                      Sending paid traffic to heavy sites stuffed with plugins that struggle on mobile connections.
                     </div>
                   </li>
                 </ul>
@@ -288,36 +286,36 @@ export default function DigitalMarketingAgencyHyderabad() {
                     <li className="flex items-start gap-3">
                       <ShieldCheck size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
                       <div>
-                        <strong className="text-white block">Compounding Organic Asset Value:</strong>
-                        Top-ranking search pages continue delivering qualified B2B leads month after month with zero cost-per-click.
+                        <strong className="text-white block">Owned Organic Asset Value:</strong>
+                        Top-ranking search pages continue delivering qualified B2B leads month after month without per-click ad spend.
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
                       <ShieldCheck size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
                       <div>
-                        <strong className="text-white block">Declining Customer Acquisition Cost (CAC):</strong>
-                        As topical search authority grows, blended customer acquisition cost steadily declines over time.
+                        <strong className="text-white block">Lower Blended Acquisition Cost:</strong>
+                        As organic search rankings grow, overall customer acquisition cost improves over time.
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
                       <ShieldCheck size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
                       <div>
                         <strong className="text-white block">Generative Engine Optimization (GEO):</strong>
-                        Direct citations and brand recommendations when high-value clients query ChatGPT, Perplexity, and Gemini.
+                        Clear citations and brand mentions when buyers ask ChatGPT, Perplexity, and Gemini for recommendations.
                       </div>
                     </li>
                     <li className="flex items-start gap-3">
                       <ShieldCheck size={18} className="text-[#D3A56C] shrink-0 mt-0.5" />
                       <div>
-                        <strong className="text-white block">Sub-Second Next.js Conversion Speed:</strong>
-                        Instantaneous mobile rendering that captures maximum buyer intent before visitors bounce.
+                        <strong className="text-white block">Fast Next.js Mobile Experience:</strong>
+                        Lightweight pages tuned for Core Web Vitals so visitors act instead of bouncing.
                       </div>
                     </li>
                   </ul>
                 </div>
                 <div className="pt-6 border-t border-white/10 mt-6">
                   <span className="text-xs font-mono text-[#93B2C8] uppercase tracking-wider block">
-                    THE VYOMA GUARANTEE: Everything we build remains 100% your commercial property.
+                    FULL OWNERSHIP: Everything we build belongs 100% to your company.
                   </span>
                 </div>
               </div>
@@ -328,13 +326,13 @@ export default function DigitalMarketingAgencyHyderabad() {
           <div className="border-t border-[#7899B0]/25 pt-16 pb-20">
             <div className="max-w-3xl mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono text-[#3B5B72] uppercase tracking-wider mb-4">
-                PROPRIETARY METHODOLOGY
+                OUR METHODOLOGY
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-[#172B3A] tracking-tight mb-4">
-                The 4-Pillar Digital Marketing Architecture.
+                Our 4-Pillar Digital Marketing Approach.
               </h2>
               <p className="text-base sm:text-lg text-[#30383D] leading-relaxed">
-                We synthesize deep technical SEO, generative AI visibility, editorial brand storytelling, and modern web engineering into an interconnected acquisition machine.
+                We combine technical SEO, AI search readiness, clear brand positioning, and fast web development into one coordinated system.
               </p>
             </div>
 
@@ -346,7 +344,7 @@ export default function DigitalMarketingAgencyHyderabad() {
                     <div>
                       <div className="flex items-center justify-between mb-4">
                         <span className="text-xs font-mono font-bold text-[#D3A56C] uppercase tracking-widest">
-                          PILLAR // {pillar.num}
+                          PILLAR {pillar.num}
                         </span>
                         <div className="w-8 h-8 rounded-lg bg-[#F1F3F1] flex items-center justify-center text-[#172B3A]">
                           <IconComponent size={16} />
@@ -406,7 +404,7 @@ export default function DigitalMarketingAgencyHyderabad() {
                   Digital Marketing Multiplies When Connected to Code & Brand.
                 </h3>
                 <p className="text-sm sm:text-base text-[#DCE6EB] leading-relaxed">
-                  Explore how our specialized web design, SEO, and brand positioning studios integrate seamlessly with your digital marketing campaigns.
+                  Explore how our web design, SEO, and brand positioning teams work together alongside your digital marketing campaigns.
                 </p>
               </div>
 
@@ -437,7 +435,7 @@ export default function DigitalMarketingAgencyHyderabad() {
                       Web Design Hyderabad →
                     </h4>
                     <p className="text-xs text-[#DCE6EB] font-sans">
-                      Sub-second custom Next.js websites built for high conversion.
+                      Fast custom Next.js websites built for conversion.
                     </p>
                   </div>
                   <div className="mt-4 flex justify-end">

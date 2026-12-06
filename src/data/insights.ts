@@ -20,11 +20,11 @@ export const insights: Insight[] = [
     content: `
       <p>Most businesses treat a website as a digital brochure. They redesign it every three years, update the team photos, and hope it generates leads. But in a competitive landscape, a generic website is invisible.</p>
       <p>What you actually need is a digital presence system.</p>
-      <p>A digital presence system connects your brand positioning, your website architecture, your content, and your SEO strategy into a single cohesive engine designed to build trust and capture demand.</p>
+      <p>A digital presence system connects your brand positioning, your site structure, your content, and your SEO strategy into one cohesive approach designed to build trust and capture demand.</p>
       <h3>The Problem with "Just a Website"</h3>
-      <p>If your website looks exactly like your competitors', says the same things, and offers the same generic promises, you are competing purely on price. A premium brand cannot afford to look like a commodity.</p>
+      <p>If your website looks exactly like your competitors', says the same things, and offers the same generic promises, you are competing purely on price. A strong brand cannot afford to look like a commodity.</p>
       <h3>Building a System</h3>
-      <p>We approach digital presence differently at Vyoma Media. We don&apos;t just build pages; we build conversion pathways. Every decision, from the typography to the technical SEO architecture, is made to elevate your authority.</p>
+      <p>We approach digital presence differently at Vyoma Media. We don&apos;t just build pages; we build clear buyer journeys. Every decision, from typography to technical SEO, is made to strengthen your credibility.</p>
     `
   },
   {
@@ -58,7 +58,7 @@ export const insights: Insight[] = [
       <p>Traffic without trust is useless.</p>
       <h3>Semantic Search and Brand Authority</h3>
       <p>Modern search engines don&apos;t just look for keywords; they look for entities, authority, and user experience. If your website ranks high but looks terrible, users will bounce, and your rankings will inevitably drop.</p>
-      <p>This is why SEO must be integrated with Brand and Design. An authoritative brand naturally earns links, generates branded searches, and keeps users engagedâ€”all critical signals for sustained search visibility.</p>
+      <p>This is why SEO must be integrated with Brand and Design. An authoritative brand naturally earns links, generates branded searches, and keeps users engaged—all critical signals for sustained search visibility.</p>
     `
   },
   {

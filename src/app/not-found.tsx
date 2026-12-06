@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function NotFound() {
   return (
     <main className="min-h-screen flex flex-col items-center justify-center text-center px-6 md:px-12 bg-cloud-white text-deep-atmosphere selection:bg-sky-slate selection:text-white pt-32 pb-24 relative overflow-hidden font-sans">
       <div className="max-w-3xl w-full relative z-10 space-y-8">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-xs font-mono text-sky-slate uppercase tracking-widest font-semibold shadow-xs">
-          <Sparkles size={12} /> ERROR 404 // ROUTE NOT FOUND
+          ERROR 404 · PAGE NOT FOUND
         </div>
 
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere leading-[1.02] uppercase">
@@ -14,7 +14,7 @@ export default function NotFound() {
         </h1>
 
         <p className="text-base sm:text-xl font-sans text-graphite/80 max-w-xl mx-auto leading-relaxed">
-          The requested system route does not exist or may have been reorganized into our growth architecture.
+          The page you&apos;re looking for does not exist or may have moved to a new URL.
         </p>
         
         {/* Quick Route Cards */}
@@ -23,7 +23,7 @@ export default function NotFound() {
             href="/"
             className="p-4 rounded-2xl bg-white border border-mist-blue hover:border-sky-slate/40 text-left transition-all group shadow-xs hover:shadow-md"
           >
-            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">01 // HOME</div>
+            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">01 · HOME</div>
             <div className="text-sm font-display font-bold text-deep-atmosphere group-hover:text-sky-slate flex items-center justify-between">
               Return Home <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
             </div>
@@ -33,9 +33,9 @@ export default function NotFound() {
             href="/services"
             className="p-4 rounded-2xl bg-white border border-mist-blue hover:border-sky-slate/40 text-left transition-all group shadow-xs hover:shadow-md"
           >
-            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">02 // CAPABILITIES</div>
+            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">02 · SERVICES</div>
             <div className="text-sm font-display font-bold text-deep-atmosphere group-hover:text-sky-slate flex items-center justify-between">
-              Explore Systems <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              Explore Services <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
             </div>
           </Link>
 
@@ -43,9 +43,9 @@ export default function NotFound() {
             href="/keyword-tool"
             className="p-4 rounded-2xl bg-white border border-mist-blue hover:border-sky-slate/40 text-left transition-all group shadow-xs hover:shadow-md"
           >
-            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">03 // FREE TOOL</div>
+            <div className="text-xs font-mono text-sky-slate font-semibold mb-1">03 · FREE TOOL</div>
             <div className="text-sm font-display font-bold text-deep-atmosphere group-hover:text-sky-slate flex items-center justify-between">
-              SEO Intelligence <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              SEO Keyword Tool <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
             </div>
           </Link>
         </div>

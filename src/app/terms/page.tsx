@@ -20,14 +20,14 @@ export default function TermsPage() {
           <section className="space-y-4 rounded-3xl bg-white border border-mist-blue p-8 sm:p-10 shadow-xs">
             <h2 className="text-xl font-display font-bold uppercase text-deep-atmosphere">1. Agreement to Terms</h2>
             <p>
-              By accessing or using <strong>vyomamedia.co.in</strong>, you agree to be bound by these Terms of Service. If you do not agree with these terms, you are prohibited from using this website or engaging our proprietary tools.
+              By accessing or using <strong>vyomamedia.co.in</strong>, you agree to be bound by these Terms of Service. If you do not agree with these terms, you should not use this website or its tools.
             </p>
           </section>
 
           <section className="space-y-4 rounded-3xl bg-white border border-mist-blue p-8 sm:p-10 shadow-xs">
             <h2 className="text-xl font-display font-bold uppercase text-deep-atmosphere">2. Intellectual Property</h2>
             <p>
-              All original visual identities, motion designs, web codebases, editorial copy, and proprietary frameworks created by Vyoma Media remain our intellectual property protected by copyright and international intellectual property laws.
+              All original visual identities, motion designs, web codebases, editorial copy, and original frameworks created by Vyoma Media remain our intellectual property protected by copyright and international intellectual property laws.
             </p>
             <p>
               Client case studies, trademarks, and brand assets displayed on this site are property of their respective owners and showcased under client engagement agreements.

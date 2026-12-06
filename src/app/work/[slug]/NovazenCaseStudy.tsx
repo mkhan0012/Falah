@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { Project } from "@/data/projects";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ExternalLink, ArrowRight, ShieldCheck, Cpu, FileText, Sparkles } from "lucide-react";
+import { ArrowLeft, ExternalLink, ArrowRight, ShieldCheck, Cpu, FileText } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import CaseStudyNav from "@/components/sections/CaseStudyNav";
@@ -83,8 +83,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
 
         <div className="fade-up max-w-5xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-slate/30 text-[11px] font-mono text-sky-slate mb-6 uppercase tracking-widest font-semibold shadow-xs">
-            <Sparkles size={12} />
-            <span>CASE STUDY // 02 ✦ PHARMACEUTICAL & CLINICAL BIOTECH</span>
+            <span>CONCEPT PROJECT · PHARMACEUTICAL &amp; HEALTHCARE</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold tracking-tight text-deep-atmosphere mb-6 uppercase">
@@ -110,10 +109,10 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
             <span className="text-sm font-semibold text-deep-atmosphere font-sans">6 Weeks to Production</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Concept</span>
+            <span className="text-[10px] font-mono text-sky-slate uppercase tracking-wider font-bold">Project Type</span>
             <span className="text-sm font-semibold text-deep-atmosphere font-mono flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-sky-slate animate-pulse"></span>
-              From Product → Trust
+              <span className="w-2 h-2 rounded-full bg-sky-slate" />
+              Concept Project
             </span>
           </div>
         </div>
@@ -148,7 +147,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              NovaZen develops precision pharmaceutical therapies and medical formulations. They possess verified clinical science, but required a digital identity that commands immediate credibility in enterprise partner negotiations.
+              NovaZen is a concept build exploring how a pharmaceutical brand can present clinical information clearly while keeping the tone calm and trustworthy.
             </p>
           </div>
 
@@ -163,22 +162,22 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              Pharmaceutical information is inherently dense, subject to strict regulatory oversight. The challenge was displaying complex pharmacology and compliance dossiers without causing cognitive fatigue or feeling sterile.
+              Pharmaceutical information is inherently dense, subject to strict regulatory oversight. The challenge was displaying complex pharmacology and compliance dossiers clearly without overwhelming busy doctors and buyers.
             </p>
           </div>
 
-          {/* 04 THE VYOMA ARCHITECTURE */}
+          {/* 04 THE VYOMA APPROACH */}
           <div className="fade-up rounded-3xl bg-white border-2 border-sky-slate/40 shadow-xs p-8 sm:p-10 flex flex-col justify-between">
             <div>
               <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase block mb-6">
-                04 / THE VYOMA ARCHITECTURE
+                04 / THE VYOMA APPROACH
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-bold tracking-tight mb-4 text-deep-atmosphere">
-                Make complexity feel effortless.
+                Make complexity easy to scan.
               </h3>
             </div>
             <p className="text-sm sm:text-base text-graphite/80 font-sans leading-relaxed mt-6 pt-6 border-t border-mist-blue">
-              We designed an authoritative, typographic hierarchy system. By pairing clean editorial surfaces with crisp typography and subtle clinical accents, clinical dossiers were transformed into intuitive conversion pathways.
+              We designed a clean typographic hierarchy pairing legible layouts with structured product tables so clinical dossiers are easy to review before requesting samples or licensing details.
             </p>
           </div>
 
@@ -190,13 +189,13 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
         <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px]">
           <div className="max-w-3xl mx-auto text-center mb-16 fade-up">
             <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-3 block">
-              05 / THE TRUST ENGINE
+              05 / INFORMATION LAYERS
             </span>
             <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
-              The Three-Tier Clinical Trust Stack.
+              Three-Tier Clinical Content Structure.
             </h2>
             <p className="text-sm sm:text-base text-graphite/80 mt-4 font-sans">
-              Transforming raw pharmacological data into institutional commercial partnership confidence.
+              Turning dense pharmacological data into clear product pages for B2B buyers.
             </p>
           </div>
 
@@ -204,7 +203,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
             
             {/* Base Layer */}
             <div className="layer-base w-full bg-cloud-white border border-mist-blue p-6 sm:p-8 rounded-2xl shadow-xs relative z-10 flex flex-col items-center text-center hover:border-sky-slate/40 transition-all">
-              <span className="text-[10px] font-mono font-medium text-graphite/60 mb-2 uppercase tracking-widest">LAYER 01 // FOUNDATION</span>
+              <span className="text-[10px] font-mono font-medium text-graphite/60 mb-2 uppercase tracking-widest">01 · FOUNDATION</span>
               <span className="text-lg sm:text-xl font-display font-bold text-deep-atmosphere">Technical Science & Clinical Data</span>
               <span className="text-xs text-graphite/70 mt-1 font-sans">Lab trials, bioavailability metrics & regulatory filings</span>
             </div>
@@ -213,7 +212,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
 
             {/* Mid Layer */}
             <div className="layer-mid w-[92%] bg-white border border-sky-slate/30 p-6 sm:p-8 rounded-2xl shadow-xs relative z-20 flex flex-col items-center text-center hover:border-sky-slate/60 transition-all">
-              <span className="text-[10px] font-mono font-medium text-sky-slate mb-2 uppercase tracking-widest">LAYER 02 // STRUCTURE</span>
+              <span className="text-[10px] font-mono font-medium text-sky-slate mb-2 uppercase tracking-widest">02 · STRUCTURE</span>
               <span className="text-lg sm:text-xl font-display font-bold text-deep-atmosphere">Accessible Typographic Hierarchy</span>
               <span className="text-xs text-graphite/70 mt-1 font-sans">Readable dossiers, clear disclaimers & responsive data tables</span>
             </div>
@@ -222,8 +221,8 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
 
             {/* Top Layer */}
             <div className="layer-top w-[84%] bg-deep-atmosphere text-white p-6 sm:p-8 rounded-2xl shadow-md relative z-30 flex flex-col items-center text-center">
-              <span className="text-[10px] font-mono font-bold text-sky-slate mb-2 uppercase tracking-widest">LAYER 03 // ACTION</span>
-              <span className="text-xl sm:text-2xl font-display font-bold text-white">Enterprise Trust & Commercial Inquiries</span>
+              <span className="text-[10px] font-mono font-bold text-sky-slate mb-2 uppercase tracking-widest">03 · ACTION</span>
+              <span className="text-xl sm:text-2xl font-display font-bold text-white">B2B Trust & Commercial Inquiries</span>
               <span className="text-xs text-white/80 mt-1 font-sans font-medium">Hospital networks, pharmaceutical distributors & global licensing</span>
             </div>
 
@@ -319,14 +318,14 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
         </div>
       </section>
 
-      {/* 09 ARCHITECTURAL DELIVERABLES */}
+      {/* 09 DELIVERABLES */}
       <div className="container mx-auto px-5 sm:px-6 md:px-12 py-24 md:py-36 max-w-[1360px] relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16 fade-up">
           <span className="text-xs font-mono font-bold tracking-widest text-sky-slate uppercase mb-3 block">
-            09 / SYSTEM DELIVERABLES
+            09 / DELIVERABLES
           </span>
           <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight text-deep-atmosphere">
-            Verified Clinical Architecture & Deployed Assets.
+            Clinical Information Design &amp; Layout.
           </h2>
         </div>
 
@@ -341,7 +340,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
             <div>
               <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">Clinical Information Clarity</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Multi-tier scientific hierarchy presenting bioavailability, active ingredients, and clinical trials without cognitive fatigue or sterile layout compromises.
+                Multi-tier hierarchy presenting bioavailability, active ingredients, and clinical trials in a scannable, readable layout.
               </p>
             </div>
           </div>
@@ -356,7 +355,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
             <div>
               <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">Regulatory Dossier Access</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Streamlined documentation pathways enabling hospital procurement officers and institutional evaluators to review technical compliance documentation.
+                Clear document downloads helping hospital procurement officers and compliance reviewers inspect technical documentation quickly.
               </p>
             </div>
           </div>
@@ -371,7 +370,7 @@ export default function NovazenCaseStudy({ project }: { project: Project }) {
             <div>
               <h4 className="font-display text-xl font-bold text-deep-atmosphere mb-3">High-Integrity Web Platform</h4>
               <p className="text-sm text-graphite/80 leading-relaxed font-sans">
-                Engineered with Next.js App Router for instant load speeds, complete responsive typography scaling, and verified enterprise security headers.
+                Engineered with Next.js App Router for fast loading, clear typography on mobile and desktop, and standard security headers.
               </p>
             </div>
           </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import TransitionLink from "@/components/ui/TransitionLink";
-import { ArrowRight, ArrowUpRight, Sparkles, CheckCircle2, ChevronRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CheckCircle2, ChevronRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 export default function VyomaGrowthSystem() {
@@ -16,8 +16,7 @@ export default function VyomaGrowthSystem() {
         {/* Section Header */}
         <div className="max-w-3xl mb-16 sm:mb-20 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono font-bold uppercase tracking-widest text-[#172B3A] shadow-sm">
-            <Sparkles size={13} className="text-[#D3A56C]" />
-            <span>OPERATIONAL METHODOLOGY</span>
+            <span>HOW EVERYTHING CONNECTS</span>
           </div>
 
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-[#172B3A] leading-tight">
@@ -26,7 +25,7 @@ export default function VyomaGrowthSystem() {
           </h2>
 
           <p className="text-base sm:text-xl text-[#30383D] leading-relaxed font-sans">
-            A beautiful website is useless if nobody finds it. A loud campaign is wasted money if it lands on a weak experience. We connect research, brand identity, modern web engineering, and organic search into one self-reinforcing commercial engine.
+            A good website does not help if nobody finds it. Ad campaigns waste money if the website looks weak. We connect research, brand identity, web design, and SEO into one system built to bring steady enquiries.
           </p>
 
           <div className="pt-2">
@@ -157,10 +156,10 @@ export default function VyomaGrowthSystem() {
             <div className="lg:col-span-5 rounded-2xl bg-[#DCE6EB]/40 border border-[#7899B0]/20 p-6 sm:p-8 space-y-6">
               <div className="flex items-center justify-between pb-3 border-b border-[#7899B0]/20">
                 <span className="text-xs font-mono font-bold tracking-widest text-[#172B3A] uppercase">
-                  VERIFIED DELIVERABLES
+                  WHAT YOU GET
                 </span>
                 <span className="text-[10px] font-mono text-[#3B5B72] uppercase font-bold">
-                  STAGE {current.step} OUTPUT
+                  STAGE {current.step}
                 </span>
               </div>
 
@@ -184,8 +183,8 @@ export default function VyomaGrowthSystem() {
                 </div>
                 <p className="text-xs text-[#30383D] font-mono">
                   {selectedStage === 0 && "→ Strategy feeds positioning directly into Brand identity rules."}
-                  {selectedStage === 1 && "→ Brand guidelines inform the UI/UX architecture and web design."}
-                  {selectedStage === 2 && "→ Digital platform is architected specifically for SEO & indexing."}
+                  {selectedStage === 1 && "→ Brand guidelines inform the UI/UX structure and web design."}
+                  {selectedStage === 2 && "→ Digital platform is structured specifically for SEO & indexing."}
                   {selectedStage === 3 && "→ Organic rankings generate steady pipeline for Growth attribution."}
                   {selectedStage === 4 && "→ Closed-loop data loops back into ongoing Strategy refinement."}
                 </p>
@@ -197,9 +196,9 @@ export default function VyomaGrowthSystem() {
         {/* Methodology Flow Indicator Ribbon */}
         <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-[#172B3A] text-[#F1F3F1] flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-2 h-2 rounded-full bg-[#D3A56C] animate-ping" />
+            <div className="w-2 h-2 rounded-full bg-[#D3A56C]" />
             <span className="text-xs font-mono tracking-widest uppercase font-bold text-[#DCE6EB]">
-              STRATEGIC METHODOLOGY:
+              HOW THE STAGES FLOW:
             </span>
           </div>
 
