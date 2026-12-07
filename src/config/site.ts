@@ -39,12 +39,27 @@ export const siteConfig = {
     areaAddress: "Hyderabad, Telangana, India",
     googleBusinessUrl: "",
   },
-  // Founder details (populate bio sentence & photo path once provided by Zain)
+  // Founder details (populate bio sentence once provided by Zain)
   founder: {
     name: "Zain",
     role: "Founder, Vyoma Media",
-    photo: "", // Place square photo in public/images/founder.jpg and set "/images/founder.jpg"
+    photo: "/images/founder.jpg",
     bioBackground: "", // One sentence on Zain's background across healthcare, real estate and trade
+  },
+  // Cofounder details
+  cofounder: {
+    name: "Moshin Khan",
+    role: "Co-Founder, Vyoma Media",
+    photo: "/images/moshin-khan.jpg",
+    linkedin: "",
+    tagline: "WEB ARCHITECTURE · TECHNICAL SEO · ORGANIC SYSTEMS",
+    summary:
+      "Hi, I'm Moshin Khan, Co-Founder of Vyoma Media in Hyderabad. I oversee web engineering, technical SEO, and search strategy—making sure every brand we shape is backed by a fast website that ranks on Google and brings enquiries.",
+    story: [
+      "I co-founded Vyoma Media with Zain after seeing the same pattern across growing businesses in India: teams paid one vendor for a logo, another for a slow template website, and an agency for monthly ads—yet still disappeared when customers searched for them on Google.",
+      "Instead of separating creative direction from engineering, we built Vyoma Media so brand positioning, Next.js development, and search visibility are planned together from day one. Every layout, page speed decision, and service page is structured around how real buyers search, compare, and decide to enquire.",
+      "From healthcare clinics and real estate developers to industrial manufacturers, I work hands-on from the first research call through launch—so you keep full ownership of your website, your content, and an organic presence that compounds over time.",
+    ],
   },
   // Real Google PageSpeed Insights metrics (mobile) — from live report on 7 Dec 2026
   pageSpeed: {
