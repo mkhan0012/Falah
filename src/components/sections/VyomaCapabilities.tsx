@@ -115,11 +115,11 @@ export default function VyomaCapabilities() {
   const [activeTab, setActiveTab] = useState("strategy");
 
   return (
-    <section className="relative py-24 sm:py-32 bg-[#F1F3F1] border-b border-[#7899B0]/25 overflow-hidden font-sans">
+    <section className="relative py-24 sm:py-32 bg-white border-b border-[#7899B0]/25 overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-xs">
             <span>FOUR CORE DISCIPLINES</span>
           </div>
 
@@ -145,7 +145,7 @@ export default function VyomaCapabilities() {
                 className={`flex items-center gap-2.5 px-6 py-3 rounded-full font-mono text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
                   isActive
                     ? "bg-[#172B3A] text-white shadow-md"
-                    : "bg-white text-[#30383D] border border-[#7899B0]/25 hover:border-[#172B3A]"
+                    : "bg-[#F8FAFC] text-[#30383D] border border-[#7899B0]/25 hover:border-[#172B3A]"
                 }`}
               >
                 <Icon size={15} className={isActive ? "text-[#D3A56C]" : "text-[#3B5B72]"} />
@@ -164,7 +164,7 @@ export default function VyomaCapabilities() {
             return (
               <div
                 key={cat.id}
-                className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 sm:p-12 shadow-sm animate-in fade-in duration-300"
+                className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 p-8 sm:p-12 shadow-xs animate-in fade-in duration-300"
               >
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-8 border-b border-[#7899B0]/20 mb-8">
                   <div className="flex items-center gap-4">
@@ -194,7 +194,7 @@ export default function VyomaCapabilities() {
                   {cat.items.map((item) => (
                     <div
                       key={item.title}
-                      className="p-6 rounded-2xl bg-[#DCE6EB]/30 border border-[#7899B0]/20 hover:border-[#172B3A] transition-colors space-y-3"
+                      className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 hover:border-[#172B3A] transition-colors space-y-3 shadow-xs"
                     >
                       <div className="flex items-center gap-2">
                         <span className="w-1.5 h-1.5 rounded-full bg-[#172B3A]" />

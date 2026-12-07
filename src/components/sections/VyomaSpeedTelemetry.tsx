@@ -227,7 +227,7 @@ export default function VyomaSpeedTelemetry() {
 
               <TransitionLink
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#7899B0] text-[#172B3A] font-mono text-xs font-bold uppercase tracking-wider hover:bg-white transition-all shadow-md shrink-0"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FEB005] text-[#0B1736] font-mono text-xs font-bold uppercase tracking-wider hover:bg-white transition-all shadow-md shrink-0"
               >
                 <span>REQUEST FREE SPEED AUDIT</span>
                 <Zap size={13} />

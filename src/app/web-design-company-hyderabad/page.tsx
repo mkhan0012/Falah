@@ -339,7 +339,7 @@ export default function WebDesignHyderabad() {
                 <span className="text-xs font-mono font-bold uppercase tracking-widest text-[#D3A56C] block mb-2">
                   THE CONNECTED SYSTEM
                 </span>
-                <h3 className="text-2xl sm:text-3xl font-display font-extrabold mb-3">
+                <h3 className="text-2xl sm:text-3xl font-display font-extrabold text-white mb-3">
                   A High-Speed Website Is Only 1 Part of the Equation.
                 </h3>
                 <p className="text-sm sm:text-base text-[#DCE6EB] leading-relaxed">

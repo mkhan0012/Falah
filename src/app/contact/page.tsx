@@ -328,7 +328,7 @@ export default function ContactPage() {
   const steps = [
     { num: "01", title: "YOU SHARE YOUR BRIEF", desc: "Tell us what your business does, what you want to achieve, and who you want to reach." },
     { num: "02", title: "WE CHECK SEARCH DEMAND", desc: "We review what your customers actually search for and how your current site performs." },
-    { num: "03", title: "30-MINUTE INTRO CALL", desc: "A focused conversation directly with Zain and the team working on your project." },
+    { num: "03", title: "30-MINUTE INTRO CALL", desc: "A focused conversation directly with Zain, Moshin Khan, and the team working on your project." },
     { num: "04", title: "CLEAR PROPOSAL", desc: "Written scope, timeline, pricing, and clear goals agreed up front." },
     { num: "05", title: "BUILD & LAUNCH", desc: "Strategy first, clean design, fast website, and search visibility built to last." },
   ];

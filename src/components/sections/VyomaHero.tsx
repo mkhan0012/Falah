@@ -81,20 +81,20 @@ export default function VyomaHero() {
 
               {/* Supporting Copy */}
               <p className="text-lg sm:text-xl md:text-2xl text-[#DCE6EB] leading-relaxed max-w-2xl font-sans hero-stagger">
-                We build brands, digital experiences and organic visibility that create lasting business value.
+                We build your brand, your website, and your Google ranking—so enquiries keep coming without paying for ads every month.
               </p>
             </div>
 
             {/* Plain-language Narrative */}
             <p className="text-sm sm:text-base text-[#93B2C8] max-w-xl leading-relaxed hero-stagger">
-              We build your brand, your website and your Google ranking, so enquiries keep coming without paying for ads every month.
+              Strategy, visual identity, custom Next.js development, and organic search visibility connected inside one senior-led Hyderabad studio.
             </p>
 
             {/* Primary & Secondary CTAs */}
             <div className="pt-2 flex flex-wrap items-center gap-4 sm:gap-5 hero-stagger">
               <TransitionLink
                 href="/contact"
-                className="inline-flex items-center gap-2.5 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#7899B0] text-[#172B3A] font-mono font-bold text-xs sm:text-sm tracking-wider uppercase transition-all shadow-[0_4px_25px_rgba(120,153,176,0.35)] hover:bg-[#F1F3F1] hover:shadow-[0_6px_30px_rgba(241,243,241,0.25)] group"
+                className="inline-flex items-center gap-2.5 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#FEB005] text-[#0B1736] font-mono font-bold text-xs sm:text-sm tracking-wider uppercase transition-all shadow-[0_4px_25px_rgba(254,176,5,0.28)] hover:bg-white hover:shadow-[0_6px_30px_rgba(255,255,255,0.25)] group"
               >
                 <span>START A PROJECT</span>
                 <ArrowUpRight
@@ -154,10 +154,10 @@ export default function VyomaHero() {
               </div>
               <div>
                 <div className="text-sm sm:text-base font-display font-bold text-[#FEB005]">
-                  Direct founder work
+                  Direct founder-led work
                 </div>
                 <div className="text-xs text-[#93B2C8] mt-0.5">
-                  Talk to the person doing the work
+                  Talk to the founders doing the work
                 </div>
               </div>
               <div>

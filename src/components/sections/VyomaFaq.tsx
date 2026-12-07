@@ -43,7 +43,7 @@ export default function VyomaFaq({
   };
 
   return (
-    <section className="relative py-24 sm:py-32 bg-[#F1F3F1] border-b border-[#7899B0]/25 overflow-hidden font-sans">
+    <section className="relative py-24 sm:py-32 bg-white border-b border-[#7899B0]/25 overflow-hidden font-sans">
       {/* Dynamic JSON-LD FAQ Schema for Google SERP Accordions */}
       <script
         type="application/ld+json"
@@ -55,7 +55,7 @@ export default function VyomaFaq({
           {/* Left Column: Header & Direct Help Contact */}
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-xs">
                 <HelpCircle size={13} className="text-[#D3A56C]" />
                 <span>{badge}</span>
               </div>
@@ -70,7 +70,7 @@ export default function VyomaFaq({
             </div>
 
             {/* Direct Consultation Box */}
-            <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-7 space-y-4 shadow-sm">
+            <div className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 p-7 space-y-4 shadow-xs">
               <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase text-[#172B3A]">
                 <MessageSquare size={15} className="text-[#3B5B72]" />
                 <span>HAVE A SPECIFIC QUESTION?</span>
@@ -100,7 +100,7 @@ export default function VyomaFaq({
                   className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                     isOpen
                       ? "bg-white border-[#172B3A] shadow-md"
-                      : "bg-white/80 border-[#7899B0]/25 hover:border-[#172B3A] hover:bg-white"
+                      : "bg-[#F8FAFC] border-[#7899B0]/25 hover:border-[#172B3A] hover:bg-white"
                   }`}
                 >
                   <button

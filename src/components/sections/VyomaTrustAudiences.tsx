@@ -39,11 +39,11 @@ const audiences = [
 
 export default function VyomaTrustAudiences() {
   return (
-    <section className="relative py-24 sm:py-32 bg-[#F1F3F1] border-b border-[#7899B0]/25 overflow-hidden font-sans">
+    <section className="relative py-24 sm:py-32 bg-white border-b border-[#7899B0]/25 overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-xs">
             <span>WHO READS YOUR WEBSITE</span>
           </div>
 
@@ -64,7 +64,7 @@ export default function VyomaTrustAudiences() {
             return (
               <div
                 key={aud.role}
-                className="rounded-3xl bg-white border border-[#7899B0]/25 hover:border-[#172B3A] p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 group shadow-sm hover:shadow-[0_12px_36px_rgba(23,43,58,0.08)]"
+                className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 hover:border-[#172B3A] p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 group shadow-xs hover:shadow-[0_12px_36px_rgba(23,43,58,0.08)]"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between pb-3 border-b border-[#7899B0]/20">
@@ -108,7 +108,7 @@ export default function VyomaTrustAudiences() {
         </div>
 
         {/* Bottom Banner */}
-        <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-[#30383D] font-sans">
             <strong className="text-[#172B3A]">Different audiences make decisions differently.</strong> We adapt the creative tone, information hierarchy, and technical rigor to match how your specific market decides.
           </p>

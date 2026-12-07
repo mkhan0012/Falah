@@ -114,7 +114,7 @@ export default function InteractiveDeviceShowcase() {
   return (
     <div className="w-full space-y-8 font-sans">
       {/* Top Controller Bar */}
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-4 p-3 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
+      <div className="flex flex-col lg:flex-row items-center justify-between gap-4 p-3 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 shadow-xs">
         {/* Project Selector Pills */}
         <div className="flex flex-wrap items-center gap-1.5 w-full lg:w-auto">
           {showcaseProjects.map((proj, idx) => {
@@ -266,7 +266,7 @@ export default function InteractiveDeviceShowcase() {
 
       {/* Context Breakdown Bar */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
+        <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 shadow-xs">
           <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
             PROJECT TYPE
           </span>
@@ -275,7 +275,7 @@ export default function InteractiveDeviceShowcase() {
           </p>
         </div>
 
-        <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs">
+        <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 shadow-xs">
           <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
             WHAT WAS BUILT
           </span>
@@ -284,7 +284,7 @@ export default function InteractiveDeviceShowcase() {
           </p>
         </div>
 
-        <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 shadow-xs flex items-center justify-between">
+        <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 shadow-xs flex items-center justify-between">
           <div>
             <span className="text-[10px] font-mono uppercase tracking-widest text-[#3B5B72] font-bold block mb-1">
               DETAILS

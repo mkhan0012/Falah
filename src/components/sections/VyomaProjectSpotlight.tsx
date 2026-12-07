@@ -11,11 +11,11 @@ export default function VyomaProjectSpotlight() {
   const bharat = projects.find((p) => p.slug === "bharat-hydraulics") || projects[0];
 
   return (
-    <section className="relative py-24 sm:py-32 bg-[#F1F3F1] border-b border-[#7899B0]/25 overflow-hidden font-sans">
+    <section className="relative py-24 sm:py-32 bg-white border-b border-[#7899B0]/25 overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-xs">
             <span>CLIENT WORK SPOTLIGHT</span>
           </div>
 
@@ -56,7 +56,7 @@ export default function VyomaProjectSpotlight() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-12">
           {/* Left Column: Challenge & What We Built */}
           <div className="lg:col-span-7 space-y-8 flex flex-col justify-between">
-            <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 space-y-4 shadow-sm">
+            <div className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 p-8 space-y-4 shadow-xs">
               <div className="flex items-center justify-between pb-3 border-b border-[#7899B0]/20">
                 <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#172B3A]">
                   THE PROBLEM
@@ -71,7 +71,7 @@ export default function VyomaProjectSpotlight() {
               </p>
             </div>
 
-            <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 space-y-6 shadow-sm">
+            <div className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 p-8 space-y-6 shadow-xs">
               <div className="flex items-center justify-between pb-3 border-b border-[#7899B0]/20">
                 <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#172B3A]">
                   WHAT WE BUILT
@@ -231,7 +231,7 @@ export default function VyomaProjectSpotlight() {
         </div>
 
         {/* Other Projects Preview Bar */}
-        <div className="p-6 rounded-2xl bg-white border border-[#7899B0]/25 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+        <div className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/25 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xs">
           <div className="space-y-1">
             <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#3B5B72] font-bold">
               CLIENT WORK &amp; CONCEPT DEMOS

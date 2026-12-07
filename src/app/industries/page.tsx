@@ -126,7 +126,7 @@ export default function IndustriesPage() {
             <span className="text-xs font-mono uppercase tracking-widest text-[#D3A56C] font-bold">
               INDUSTRY SCOPING
             </span>
-            <h3 className="text-2xl sm:text-3xl font-display font-bold">
+            <h3 className="text-2xl sm:text-3xl font-display font-bold text-white">
               DOES YOUR INDUSTRY DEMAND DEEP REGULATORY CARE?
             </h3>
             <p className="text-sm text-[#DCE6EB]">
@@ -135,7 +135,7 @@ export default function IndustriesPage() {
           </div>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#7899B0] text-[#172B3A] font-mono text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors shrink-0"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FEB005] text-[#0B1736] font-mono text-xs font-bold uppercase tracking-wider hover:bg-white transition-colors shrink-0"
           >
             START AN INDUSTRY AUDIT <ArrowUpRight size={14} />
           </Link>

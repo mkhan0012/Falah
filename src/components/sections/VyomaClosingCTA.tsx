@@ -40,7 +40,7 @@ export default function VyomaClosingCTA() {
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
             <TransitionLink
               href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#7899B0] hover:bg-[#F1F3F1] text-[#172B3A] font-mono font-bold text-sm tracking-wider uppercase transition-all shadow-[0_4px_30px_rgba(120,153,176,0.35)] group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#FEB005] hover:bg-white text-[#0B1736] font-mono font-bold text-sm tracking-wider uppercase transition-all shadow-[0_4px_30px_rgba(254,176,5,0.28)] group"
             >
               <span>START A PROJECT</span>
               <ArrowUpRight

@@ -4,11 +4,11 @@ import { ShieldAlert, RefreshCw, Layers } from "lucide-react";
 
 export default function VyomaBelief() {
   return (
-    <section className="relative py-24 sm:py-32 bg-[#F1F3F1] border-b border-[#7899B0]/25 overflow-hidden font-sans">
+    <section className="relative py-24 sm:py-32 bg-white border-b border-[#7899B0]/25 overflow-hidden font-sans">
       <div className="container mx-auto px-5 sm:px-6 md:px-12 max-w-[1360px] relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#7899B0]/30 text-xs font-mono uppercase tracking-widest text-[#172B3A] font-semibold shadow-xs">
             <span>WHAT WE BELIEVE</span>
           </div>
 
@@ -27,7 +27,7 @@ export default function VyomaBelief() {
         {/* The Split Paradigm: Rented Attention vs. Owned Attention */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           {/* Card 1: Rented Attention */}
-          <div className="rounded-3xl bg-white border border-[#7899B0]/25 p-8 sm:p-10 relative overflow-hidden flex flex-col justify-between group shadow-sm hover:shadow-md transition-all">
+          <div className="rounded-3xl bg-[#F8FAFC] border border-[#7899B0]/25 p-8 sm:p-10 relative overflow-hidden flex flex-col justify-between group shadow-sm hover:shadow-md transition-all">
             <div className="space-y-6">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-mono uppercase tracking-widest text-[#30383D] font-bold flex items-center gap-2">
@@ -107,7 +107,7 @@ export default function VyomaBelief() {
         </div>
 
         {/* The VYOMA Rule Callout Banner */}
-        <div className="rounded-2xl bg-white border border-[#7899B0]/30 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm">
+        <div className="rounded-2xl bg-[#F8FAFC] border border-[#7899B0]/30 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
           <div className="space-y-1 max-w-2xl">
             <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#3B5B72] font-bold">
               OUR SIMPLE RULE

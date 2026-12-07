@@ -88,7 +88,7 @@ export default function ServicesPage() {
             <span className="text-[10px] font-mono text-[#D3A56C] uppercase font-bold tracking-widest">
               ONE CONNECTED SYSTEM
             </span>
-            <h3 className="text-2xl sm:text-4xl font-display font-bold">
+            <h3 className="text-2xl sm:text-4xl font-display font-bold text-white">
               LET’S BUILD SOMETHING THAT LASTS.
             </h3>
             <p className="text-sm sm:text-base text-[#DCE6EB]">
@@ -97,7 +97,7 @@ export default function ServicesPage() {
           </div>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#7899B0] hover:bg-white text-[#172B3A] text-xs font-mono font-bold tracking-wider uppercase transition-all shadow-md shrink-0"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FEB005] hover:bg-white text-[#0B1736] text-xs font-mono font-bold tracking-wider uppercase transition-all shadow-md shrink-0"
           >
             START A PROJECT <ArrowUpRight size={15} />
           </Link>
